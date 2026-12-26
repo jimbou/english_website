@@ -1,0 +1,768 @@
+@num: 3
+@title: The Drowned Library
+@tagline: Forty metres under the sea there is a library with a door that nobody has opened. The instructions are carved on it in a language that nobody can read. You two are going to learn it.
+@color: #5a3b82
+@@T 0 | Before you start: the language of Orrin
+This is linguistics as a treasure hunt. The boys work out a real, consistent (invented) language from fragments. Each has half of the evidence. To explain what they've found, they must talk about nouns, objects, tenses and word order **in English**, which is grammar study without a grammar lesson. In Sessions 6 and 7 they invent languages of their own.
+
+:::keyflow The complete grammar of Orrin (secret)
+**Word order:** verb – subject – object. {{o:see child fish+ne}} = The child sees the fish.
+**Object:** the thing that receives the action ends in **-ne**. **Plural:** **-ti**, before -ne. **Owner:** **-sa**: {{o:book king+sa}} = the king's book.
+**Adjectives** come after the noun: {{o:fish+ne big}} = the big fish (object).
+**Tense** goes in front of the verb: **ta-** past, **le-** future, nothing for now. **ki-** makes an order: {{o:open+ki door+ne}} = Open the door!
+**Not** is {{o:not}}, straight after the verb. **Questions** end in {{o:ask}}.
+**How do you know?** The verb ends in **-ka** (I saw it myself), **-mu** (somebody told me) or **-ro** (I'm guessing).
+There is no *the* or *a*, and there is no verb *be*. No exceptions anywhere.
+:::
+:::words
+koru | king
+lami | child
+siko | fish
+tepa | book
+munu | door
+ralo | sea
+pili | key
+nasu | bird
+same | mother
+loki | moon
+tumo | stone
+kesi | lamp
+salo | diver
+lita | see
+pano | open
+somu | hide
+reka | carry
+nima | eat
+kilu | sing
+mote | fear
+tiro | find
+sapu | break
+mola | big
+sena | old
+piri | small
+rasi | golden
+nulo | silent
+nako, lure, misa, peto, sulo, rima | 1, 2, 3, 4, 5, 6
+:::
+| | Session | Puzzle | Main English work |
+|---|---|---|---|
+| 1 | Eight wet sentences | word order | explaining a rule |
+| 2 | The shapes | the writing system | giving precise descriptions |
+| 3 | Yesterday and tomorrow | tense, plural, *not* | comparing English and Chinese |
+| 4 | How do you know? | who broke the lamp? | *apparently, must have, is said to* |
+| 5 | Six is a hand | numbers | large numbers, reasoning aloud |
+| 6 | Make a language | their own rules | writing a grammar guide |
+| 7 | Break his language | solving each other's puzzle | questions, feedback |
+| 8 | The door | the inscription | argument, story ending |
+
+The story runs through two diaries: Professor Marrow (Player A) and her diver, Tobias (Player B). They don't completely trust each other, and the diaries show why.
+
+@@T 1 | Eight wet sentences
+| Minutes | What happens |
+|---|---|
+| 15 | **Two diaries.** Read, close, tell |
+| 35 | **The tablets.** Four sentences each. Work out all the rules you can |
+| 15 | **Test yourselves:** the four new sentences (Table pack 1) |
+| 20 | **Write the rules** for someone who has never seen Orrin |
+| 5 | Slip Auction, three slips |
+
+## The tablets
+Each has four sentences with translations. They may read them aloud and spell words, but not show them. Together they need a list of words and a list of rules. Give them ten minutes before any help. Then, only if they are stuck: "Which word is *child*? Why does it sometimes look different?"
+:::key The four new sentences
+1. {{o:fear bird child+ne}} = The bird fears the child. 2. {{o:open fish door+ne big}} = The fish opens the big door. 3. {{o:eat king old fish+ne}} = The old king eats the fish. 4. "The big bird fears the old king" = {{o:fear bird big king+ne old}}
+:::
+## Write the rules
+They write **four rules in English** with one example each. The test: could a stranger translate sentence 4 with only this page? Words they'll need: *verb, noun, adjective, subject, object, ending, comes before, comes after*. Teach a word only when one of them is waving his hands about because he hasn't got it.
+
+:::box A good question to end with
+"In English, how do you know who eats whom? In Chinese? In Orrin?" (English and Chinese use order. Orrin uses the ending -ne, so *order could change* and you'd still know.)
+:::
+:::words
+tablet | a flat piece of stone with writing on it
+carve | cut words or pictures into stone or wood
+fragment | a small broken piece
+decipher | work out the meaning of difficult writing
+ending | letters added to the end of a word
+subject / object | who does it / who or what receives it
+pattern | something that repeats in a regular way
+exception | something that doesn't follow the rule
+:::
+
+@@A 1 | Eight wet sentences
+:::hand
+**From the diary of Professor Ilse Marrow · 3 March**
+We have found it. A building on the sea floor, forty metres down, with shelves cut into the walls. Shelves! Nobody builds shelves for fish. Tobias brought up four small stone tablets this morning. Each one has a sentence in the unknown language, and under it, thank goodness, the same sentence in old Greek, which I can read. The people called their city Orrin.
+Tobias says there is also a door, and that it is closed. He was strangely quiet about it. When I asked him what was wrong, he said that the door had writing on it in two different hands. I asked him what he meant by "two hands". He said: "One person was calm, Professor. The other one was in a hurry."
+:::
+## Your four tablets
+| Orrin | English |
+|---|---|
+| {{o:see child fish+ne}} | The child sees the fish. |
+| {{o:eat fish child+ne}} | The fish eats the child. |
+| {{o:open king door+ne}} | The king opens the door. |
+| {{o:see king fish+ne big}} | The king sees the big fish. |
+You may read them aloud and spell them. Don't show them. Your partner has four others.
+
+## Our dictionary so far
+:::space 40mm
+## The rules of Orrin, by us
+Four rules, one example each. A stranger must be able to use this page.
+:::lines 9
+
+@@B 1 | Eight wet sentences
+:::hand
+**Letter from Tobias Wren, diver, to his sister · 3 March**
+Dear Nell, It's cold and I'm happy. We found the library. The Professor walked up and down the boat all afternoon and forgot to eat. I brought up four stone tablets and I kept four more in my cabin, because she never asked me how many there were. I'll tell her tomorrow. I want to look at them first. Is that wrong?
+There's a big door down there. The writing at the top is beautiful, very deep and even; it must have taken weeks. But near the bottom, at about the height of my belt, someone has scratched more words with something sharp. The letters go up and down like a boat. Nell, I think that a child wrote them.
+:::
+## Your four tablets
+| Orrin | English |
+|---|---|
+| {{o:eat child fish+ne}} | The child eats the fish. |
+| {{o:open child door+ne old}} | The child opens the old door. |
+| {{o:see bird king+ne}} | The bird sees the king. |
+| {{o:fear king bird+ne}} | The king fears the bird. |
+You may read them aloud and spell them. Don't show them. Your partner has four others.
+
+## Our dictionary so far
+:::space 40mm
+## The rules of Orrin, by us
+Four rules, one example each. A stranger must be able to use this page.
+:::lines 9
+
+@@S 1 | Four new tablets
+No translations came with these. Use only what you know.
+:::cards 1 74pt
+**1.**  {{o:fear bird child+ne}}
+---
+**2.**  {{o:open fish door+ne big}}
+---
+**3.**  {{o:eat king old fish+ne}}
+---
+**4.**  Write this one in Orrin: *The big bird fears the old king.*
+:::
+
+@@T 2 | The shapes
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt, plus: each says one Orrin sentence, the other translates |
+| 30 | **How the letters work.** Blind description, then deduction |
+| 20 | **Six labels** from the library walls |
+| 25 | **Secret post.** Write a note in English sounds with Orrin letters |
+| 5 | Slip Auction, three slips |
+
+## How the letters work
+Every sign is one syllable: a **big shape** (the consonant) and **dots** (the vowel). Each boy has three words written in signs, but he may **not** draw them or show them. He describes: *It's a circle with a dot above it.* The other draws. When all six words are on the table, they find the system.
+:::key
+**Shapes:** k = one straight line · t = a T · s = a snake · m = two hills · n = one arch · l = a corner (L) · r = a circle · p = a triangle.
+**Dots:** a = above · i = on the right · u = below · o = on the left · e = two dots, both at the bottom.
+:::
+Let them predict signs they have never seen: "What will *pu* look like? How sure are you?" A writing system that lets you predict things is rarer than they think. Ask how English spelling compares (*though, tough, through, cough*).
+
+## Six labels
+Table pack 2. {{o:book+ti}} (books; **-ti** is new: let them guess) · {{o:lamp}} (lamp) · {{o:key king+sa}} (the king's key; **-sa** is new: let them guess) · {{o:sea}} (sea) · {{o:book child+sa}} (the child's book) · {{o:door silent}} (silent door; {{o:silent}} is new: tell them after they've guessed).
+
+## Secret post
+Orrin has no signs for b, d, f, g… and every syllable needs a vowel. So *Meet me at six* becomes something like *mi-ti mi ta si-ki-su* (no sign can begin with a vowel). (Good moment to notice what Chinese speakers and Orrin speakers do with English final consonants, and to practise saying *six, asked, helped* **without** adding a vowel.)
+:::words
+syllable | a part of a word with one vowel sound
+consonant / vowel | sounds like b, t, s / sounds like a, e, i
+arch | a curved shape, like a bridge
+curved / straight | bending like a circle / not bending
+above / below | higher than / lower than
+predict | say what will happen before it happens
+label | a piece of paper or writing that names a thing
+system | a set of parts that work together
+:::
+
+@@A 2 | The shapes
+:::hand
+**Marrow · 5 March**
+Tobias has given me four more tablets. He says he had "forgotten" them. Nobody forgets four stone tablets. I said thank you and nothing else.
+The writing is beautiful, and I was wrong about it. I thought that each picture was a word, as in ancient Egypt. But there are only about forty different signs, which is too few for words and too many for an alphabet. So each sign must be one **syllable**. Then I noticed that the big shapes repeat, and that it is only the dots that move. I haven't told Tobias. I want to see whether he notices.
+:::
+## Three words you can read
+**Describe** each sign so clearly that your partner can draw it. No showing, no drawing in the air.
+| Sound | Signs |
+|---|---|
+| koru (king) | {{g:king}} |
+| lami (child) | {{g:child}} |
+| tepa (book) | {{g:book}} |
+
+- *It's a … with a dot … / The dot is above / below / to the left of … / It looks like a …*
+## Your partner's three words (draw them here)
+:::space 38mm
+## The system
+Explain it in three or four sentences. Then draw a sign that neither of you has seen, and say why you're sure.
+:::lines 6
+## Secret post
+Write a short message in English with Orrin signs. What did you have to change?
+:::space 40mm
+
+@@B 2 | The shapes
+:::hand
+**Tobias · 5 March**
+Dear Nell, I gave her the other tablets. She said "thank you" in a voice like cold tea. I deserve it.
+I've been drawing the letters to help me sleep, and tonight I saw something. If you cover the dots with your thumb, there are only **eight** shapes. Eight! And the dots are only ever in the same few places. It's like a clock with the hands in different positions. I think the shape is one half of the sound and the dot is the other half. I'm only a diver, so I'll probably say nothing. She'd smile at me.
+:::
+## Three words you can read
+**Describe** each sign so clearly that your partner can draw it. No showing, no drawing in the air.
+| Sound | Signs |
+|---|---|
+| siko (fish) | {{g:fish}} |
+| munu (door) | {{g:door}} |
+| nasu (bird) | {{g:bird}} |
+
+- *It's a … with a dot … / The dot is above / below / to the left of … / It looks like a …*
+## Your partner's three words (draw them here)
+:::space 38mm
+## The system
+Explain it in three or four sentences. Then draw a sign that neither of you has seen, and say why you're sure.
+:::lines 6
+## Secret post
+Write a short message in English with Orrin signs. What did you have to change?
+:::space 40mm
+
+@@S 2 | Six labels
+These were cut into the library walls, next to six objects. What did each one say?
+
+**New words:** {{o:lamp}} = lamp · {{o:key}} = key · {{o:sea}} = sea. Four of the labels contain something else that's new. What could it mean?
+:::cards 2 100pt
+**1**
+{{g:book+ti}}
+---
+**2**
+{{g:lamp}}
+---
+**3**
+{{g:key king+sa}}
+---
+**4**
+{{g:sea}}
+---
+**5**
+{{g:book child+sa}}
+---
+**6**
+{{g:door silent}}
+:::
+
+@@T 3 | Yesterday and tomorrow
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 15 | Diaries |
+| 25 | **Time machine.** Past, future, plural, *not* |
+| 10 | Three new sentences |
+| 25 | **A complaint to the inventors of English** |
+| 5 | Slip Auction, three slips |
+
+## Time machine
+A has past and plural sentences; B has future and negative. Dictionary words they need are printed for both.
+:::key New sentences (Table pack 3)
+1. {{o:carry+ta not child+ti key+ti+ne}} = The children did not carry the keys. 2. {{o:see+le bird+ti moon+ne}} = The birds will see the moon. 3. "The birds will not find the child" = {{o:find+le not bird+ti child+ne}} 4. "The old mother hid the keys" = {{o:hide+ta mother old key+ti+ne}}
+:::
+**Then ask:** "In Orrin, how many past forms does *see* have? In English?" (*saw, seen, was seeing, had seen…*) "And in Chinese?" (了 and 过 do a different job: *finished*, *have ever*.) This is the moment where *I have went* and *Yesterday I go* stop being "mistakes" and become a difference between three systems.
+
+## A complaint to the inventors of English
+Each writes a formal letter of complaint, 120 words, to "The Committee for the English Language", about **one** thing that makes no sense (irregular verbs, spelling, *the*, phrasal verbs, *a pair of trousers*). It must be polite, give three examples and suggest an improvement. Then swap, and the partner answers **as the Committee**, defending the stupid rule. Encourage real invention: the best answers discover an actual reason.
+
+:::words
+irregular | not following the normal rule
+tense | the form of a verb that shows time
+complain / complaint | say you're unhappy / a statement of this
+committee | a group that makes decisions
+improve | make better
+make sense | be logical
+defend | speak in support of something
+inventor | a person who creates something new
+:::
+
+@@A 3 | Yesterday and tomorrow
+:::hand
+**Marrow · 8 March**
+I have been unfair. Tobias had worked out the writing system before I told him, and he said nothing, because he thought I would laugh. I would not have laughed. Perhaps I would have smiled. I understand now that this is the same thing.
+Today he asked a better question than any student of mine has ever asked. He pointed at a tablet and said: "How do you know *when* this happened?" I looked, and I realised that small words were stuck to the **front** of the verbs. I had thought they were decoration.
+:::
+## Your tablets
+| Orrin | English |
+|---|---|
+| {{o:see+ta child bird+ti+ne}} | The child saw the birds. |
+| {{o:carry+ta bird+ti key+ne}} | The birds carried the key. |
+| {{o:sing+ta bird}} | The bird sang. |
+| {{o:find+ta mother key+ti+ne}} | The mother found the keys. |
+## New rules (two of these are only in your partner's tablets)
+:::lines 5
+## A complaint
+Write to **The Committee for the English Language** about one thing in English that makes no sense. Be formal and polite, give three examples, suggest an improvement. 120 words.
+- *I am writing to complain about… / I fail to understand why… / I would be grateful if you could…*
+:::lines 13
+
+@@B 3 | Yesterday and tomorrow
+:::hand
+**Tobias · 8 March**
+Dear Nell, She knows that I know. She found my drawings under a coffee cup. I was waiting for the smile, but she just sat down and said, "Show me." We worked until two in the morning. She hasn't called me "young man" since.
+She thinks the library sank slowly. The people had time. So why did they leave the books? You don't leave your books unless you think you're coming back, or unless somebody won't let you take them. Also: some of the tablets have the word for *not* in them. It's tiny. If you miss it, you believe the exact opposite of the truth. I've decided to be more careful with small words in general.
+:::
+## Your tablets
+| Orrin | English |
+|---|---|
+| {{o:open+le mother door+ne}} | The mother will open the door. |
+| {{o:sing not bird}} | The bird isn't singing. |
+| {{o:find+le not king key+ne}} | The king will not find the key. |
+| {{o:see not child moon+ne}} | The child doesn't see the moon. |
+## New rules (two of these are only in your partner's tablets)
+:::lines 5
+## A complaint
+Write to **The Committee for the English Language** about one thing in English that makes no sense. Be formal and polite, give three examples, suggest an improvement. 120 words.
+- *I am writing to complain about… / I fail to understand why… / I would be grateful if you could…*
+:::lines 13
+
+@@S 3 | Time machine
+New words for both of you: {{o:hide}} (hide), {{o:carry}} (carry), {{o:moon}} (moon), {{o:old}} (old)
+:::cards 1 74pt
+**1.**  {{o:carry+ta not child+ti key+ti+ne}}
+---
+**2.**  {{o:see+le bird+ti moon+ne}}
+---
+**3.**  Write in Orrin: *The birds will not find the child.*
+---
+**4.**  Write in Orrin: *The old mother hid the keys.*
+:::
+
+@@T 4 | How do you know?
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 15 | Diaries: they discover three endings |
+| 25 | **Who broke the lamp?** Five statements; the grammar solves the crime |
+| 25 | **The rumour machine.** The same idea in English |
+| 15 | **Honest news.** Writing |
+
+## Three endings
+In Orrin you **cannot** say what happened without saying how you know. **-ka**: I saw it. **-mu**: somebody told me. **-ro**: I'm guessing. (Languages like this really exist: Turkish, Quechua and Tuyuca, for example. Tuyuca, in the Amazon, has five such endings.) A has examples of -ka and -ro; B has -ka and -mu.
+
+:::key Who broke the lamp? (Table pack 4)
+King: {{o:break+ta+ro child lamp+ne}} = The child broke the lamp, **I suppose**.
+Mother: {{o:break+ta+mu child lamp+ne}} = The child broke the lamp, **I'm told**.
+Old man: {{o:break+ta+mu child lamp+ne}} = the same: **he was told, too**.
+Diver: {{o:open+ta+ka child door+ne}} = The child opened the door; **I saw it**.
+Child: {{o:break+ta+ka bird lamp+ne}} = The bird broke the lamp; **I saw it**.
+Three people say the child did it, but **none of them saw it**. The only two eyewitness statements fit together: the child opened the door, a bird came in, the bird broke the lamp. Who told the mother and the old man? Perhaps the king, who was only guessing.
+:::
+Ask: "Three against one. Why doesn't that matter?"
+
+## The rumour machine
+English has no endings for this, but it has tools: *I saw… · apparently · I've heard that… · he's said to… · it seems that… · must have · might have · as far as I know*. Give one sentence: **"The cook dropped the birthday cake."** Boy 1 saw it. Boy 2 only heard about it. You found cake on the floor. Each says it honestly. Then use the eight rumour cards: whoever draws one must say it honestly from the point of view on the card.
+
+## Honest news
+Each writes 100 words about something that happened at school this week. Every sentence must show how he knows. The partner circles any sentence that **sounds** certain but isn't.
+:::words
+eyewitness | someone who saw it happen
+rumour | a story people repeat that may not be true
+apparently | I've heard or read this, but I didn't see it
+suppose | think something is probably true
+reliable | that you can trust
+certain | completely sure
+spread | go from person to person
+accuse (of) | say that somebody did something wrong
+:::
+
+@@A 4 | How do you know?
+:::hand
+**Marrow · 12 March**
+The verbs have something at the **end** as well, and it has nothing to do with time. I made a list. A fisherman describes the fish that he is holding: **-ka**. A man describes his own burnt hand: **-ka**. But a woman looks at wet footprints on the floor, and says who was there: **-ro**. She did not see anybody. She is working it out.
+I showed it to Tobias. He went quite pale and said: "So in this language you can't pretend." I said that you *could* pretend, but that everybody would hear exactly which lie you were telling.
+:::
+## Your tablets
+| Orrin | English | Who is speaking? |
+|---|---|---|
+| {{o:eat+ta+ka fish+ti book+ne}} | Fish ate the book. | a diver who watched it happen |
+| {{o:open+ta+ro child door+ne}} | A child opened the door. | a woman who has found small wet footprints |
+
+What do **-ka** and **-ro** mean? Your partner has another ending.
+:::lines 3
+## Honest news
+Write 100 words about something that happened at school this week. **Every sentence must show how you know.**
+- *I saw it myself. / Apparently, … / X is said to have … / It must have been …, because … / As far as I know, …*
+:::lines 11
+
+@@B 4 | How do you know?
+:::hand
+**Tobias · 12 March**
+Dear Nell, I finally told her that I think a child scratched the words at the bottom of the door. I should've told her on the first day. She wasn't angry. She just asked: "And how do you know that a child wrote it?" I said, "I don't *know*. It's low down and it's messy." And she smiled, a real one, and said: "Then you must use the other ending."
+It turns out that in Orrin the verb tells you where your information comes from. When people repeat something they were told, there's a special ending for it. Imagine our village if we had that! Aunt Maud would never be able to say anything again.
+:::
+## Your tablets
+| Orrin | English | Who is speaking? |
+|---|---|---|
+| {{o:see+ta+ka king moon+ne}} | The king saw the moon. | a guard who was standing next to him |
+| {{o:hide+ta+mu king key+ne}} | The king hid the key. | a man who heard it at the market |
+
+What do **-ka** and **-mu** mean? Your partner has another ending.
+:::lines 3
+## Honest news
+Write 100 words about something that happened at school this week. **Every sentence must show how you know.**
+- *I saw it myself. / Apparently, … / X is said to have … / It must have been …, because … / As far as I know, …*
+:::lines 11
+
+@@S 4 | Who broke the lamp?
+In the reading room of Orrin somebody has broken the great lamp. Five people speak. {{o:break}} = break. {{o:lamp}} = lamp.
+| Speaker | Statement |
+|---|---|
+| The king | {{o:break+ta+ro child lamp+ne}} |
+| The mother | {{o:break+ta+mu child lamp+ne}} |
+| An old man | {{o:break+ta+mu child lamp+ne}} |
+| A diver | {{o:open+ta+ka child door+ne}} |
+| The child | {{o:break+ta+ka bird lamp+ne}} |
+
+**Who did it? How do you know? What probably happened, step by step?**
+## Rumour cards
+Say it honestly, from the point of view on the card.
+:::cards 2 88pt
+### Mr Lin is leaving the school.
+Your cousin told you.
+---
+### Somebody has eaten your lunch.
+The box is empty. There's rice on Tom's shirt.
+---
+### The new game is terrible.
+You've read two reviews.
+---
+### It rained in the night.
+The street is wet this morning.
+---
+### Anna won the race.
+You were at the finish line.
+---
+### The old hotel has a ghost.
+Everybody in town says so.
+---
+### Your brother is at home.
+His shoes are by the door.
+---
+### There's a test tomorrow.
+You overheard two teachers, but the door was closed.
+:::
+
+@@T 5 | Six is a hand
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 15 | Diaries |
+| 30 | **The sums.** Work out the Orrin number system |
+| 20 | **Three locks.** Use it |
+| 15 | **Explain it to a six-year-old** (writing or speaking) |
+
+## The sums
+{{o:one}} is not translated anywhere. Each has three sums (× and + and = are printed normally). They need all six.
+:::key
+nako 1 · lure 2 · misa 3 · peto 4 · sulo 5 · **rima 6**. Orrin counts in **sixes**. *rima misa* = 6+3 = 9. *peto rima nako* = 4×6+1 = 25. Player A's sums alone also allow a system in twelves (lure 3, misa 4, peto 9, rima 12), so if A is suddenly certain, ask B to test it with his sums. Only one system fits all six (checked by computer).
+A way in: *nako + nako = lure* (B) and *lure × lure = peto* (A). Try lure = 2.
+:::
+Why six? Tobias has a theory about fingers. Ask why **we** count in tens, and where we still count in twelves and sixties (eggs, months, minutes).
+
+## Three locks (Table pack 5)
+:::key
+1. *lure rima lure* = **14**. 2. *misa rima* = **18**. 3. *sulo rima sulo* = **35**; "How old was the king when the library was finished?" *peto rima misa* = 27, and eight years later = **35**. Lock number: 14-18-35.
+:::
+Make them say every step aloud: *so, therefore, that means, it can't be, let's assume*. The other listens for any step he doesn't believe.
+
+## Explain it to a six-year-old
+Record it on a phone, one minute, no paper. Then listen: how many times did he say *so* and *then*? Second recording with at least three other linking words.
+:::words
+sum | an exercise with numbers
+multiply / times | × (*two times three is six*)
+equal | be the same as
+digit | one number sign (0–9)
+dozen | twelve
+therefore | for this reason
+assume | accept something is true to see what follows
+combination | the numbers that open a lock
+:::
+
+@@A 5 | Six is a hand
+:::hand
+**Marrow · 16 March**
+There are numbers on the door. I am embarrassed to say that I cannot read them. I tried counting in tens, as we do, and got nonsense: a king who was two hundred years old and a room with half a window.
+Tobias has gone down to measure the door again. He takes longer each time. I have begun to think that it is not the door that he is looking at.
+:::
+## Your three sums
+| | | | | |
+|---|---|---|---|---|
+| **lure** | × | **lure** | = | **peto** |
+| **lure** | × | **misa** | = | **rima** |
+| **misa** | × | **misa** | = | **rima misa** |
+
+Your partner has three others. What does each word mean? How does the system work after its biggest number?
+:::space 60mm
+## Explain it to a six-year-old
+Plan one minute of talking. Key words only.
+:::lines 4
+
+@@B 5 | Six is a hand
+:::hand
+**Tobias · 16 March**
+Dear Nell, I put my hand against the stone hand that's carved on the door, palm to palm, and mine didn't fit. I counted the fingers. Then I counted them again. Then I laughed so much that my mask filled with water.
+I haven't told the Professor yet, because I want to see her face. But I'll tell you: **don't count like us.** They had one more finger on that hand than we have. Or perhaps they just thought it looked better.
+:::
+## Your three sums
+| | | | | |
+|---|---|---|---|---|
+| **nako** | + | **nako** | = | **lure** |
+| **sulo** | + | **lure** | = | **rima nako** |
+| **sulo** | × | **sulo** | = | **peto rima nako** |
+
+Your partner has three others. What does each word mean? How does the system work after its biggest number?
+:::space 60mm
+## Explain it to a six-year-old
+Plan one minute of talking. Key words only.
+:::lines 4
+
+@@S 5 | Three locks
+Each lock needs a number in **our** system.
+:::cards 1 100pt
+### Lock 1
+"The number of steps is **lure rima lure**."
+---
+### Lock 2
+"The number of windows is **misa rima**."
+---
+### Lock 3
+"The king was **peto rima misa** years old when the work began. The library was finished **rima lure** years later. How old was he then? Write it as we write it, and as they wrote it."
+:::
+
+@@T 6 | Make a language
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 20 | **Ten decisions.** Choose what kind of language it will be |
+| 35 | **Build:** 30 words, 5 rules, one weird rule |
+| 20 | **The phrasebook** for a tourist |
+| 5 | Show off one sentence each |
+
+They work alone, side by side, and keep everything secret: next session they try to break each other's language.
+Walk round and test for consistency: "Say *the dogs didn't sleep*. Now say it again." If a rule isn't clear to him, his partner has no chance. Every language needs one **weird rule** which means something: a special verb form for dreams, a different plural for things that belong to your enemies, a polite form for animals.
+**The grammar guide is written in English**, and it is the main writing task: each rule in one or two exact sentences with an example.
+
+:::box If one finishes early
+Ask him to translate: *My brother says that the river was colder yesterday.* Reported speech, comparison and past tense in one sentence. Most new languages break here. Repairing them is the best part.
+:::
+:::words
+decision | a choice
+consistent | always following the same rules
+weird | very strange
+polite form | special words for showing respect
+comparison | saying how two things differ
+phrasebook | a small book of useful sentences for travellers
+guide | a text that explains how something works
+version | one form of something
+:::
+
+@@A 6 | Make a language
+You're going to invent a language. Next time, your partner will try to break it.
+## Ten decisions
+| Question | My language |
+|---|---|
+| Who speaks it, and where? | |
+| What's its name? | |
+| What does it sound like? Which sounds are missing? | |
+| Order: who – does – what? Or another one? | |
+| Where do adjectives go? | |
+| How do you show *more than one*? | |
+| How do you show *before now* and *after now*? | |
+| How do you say *no* and *not*? | |
+| How do you ask a question? | |
+| **One weird rule that means something** | |
+## Thirty words
+Ten people, animals and things; ten verbs; five adjectives; five small words.
+:::space 70mm
+## Grammar guide
+Five rules in clear English, each with an example. Then the weird rule.
+:::lines 15
+## Phrasebook
+Five sentences that a tourist in your country will *really* need, with translations.
+:::lines 8
+
+@@B 6 | Make a language
+You're going to invent a language. Next time, your partner will try to break it.
+## Ten decisions
+| Question | My language |
+|---|---|
+| Who speaks it, and where? | |
+| What's its name? | |
+| What does it sound like? Which sounds are missing? | |
+| Order: who – does – what? Or another one? | |
+| Where do adjectives go? | |
+| How do you show *more than one*? | |
+| How do you show *before now* and *after now*? | |
+| How do you say *no* and *not*? | |
+| How do you ask a question? | |
+| **One weird rule that means something** | |
+## Thirty words
+Ten people, animals and things; ten verbs; five adjectives; five small words.
+:::space 70mm
+## Grammar guide
+Five rules in clear English, each with an example. Then the weird rule.
+:::lines 15
+## Phrasebook
+Five sentences that a tourist in your country will *really* need, with translations.
+:::lines 8
+
+@@T 7 | Break his language
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 25 | **Design the puzzle:** eight sentences with translations, four without |
+| 30 | **Swap and solve** |
+| 15 | **Language teacher.** Each teaches you three sentences of the *other* boy's language |
+| 10 | **Review:** a fair, useful review of his puzzle |
+
+## Design the puzzle
+A good puzzle is difficult but **fair**: every word and rule needed for the last four sentences must appear in the first eight. Before swapping, each designer checks this himself with a pencil: tick each rule every time it appears. This is much harder than solving, and they'll find holes. Let them fix them.
+
+## Swap and solve
+The solver thinks **aloud** and the designer must keep quiet. After ten minutes the solver may buy hints: each hint costs one question in perfect English (you judge; indirect questions count double).
+
+## Review
+70 words: what was elegant, what was unfair, one suggestion. Ban *good, nice, interesting*. Offer *elegant, confusing, predictable, ambiguous, satisfying*.
+:::words
+elegant | simple and clever
+ambiguous | with more than one possible meaning
+satisfying | giving a good feeling because it works
+hint | a small piece of help
+fair | giving everybody a real chance
+deduce | reach an answer from facts
+review | a text that gives an opinion
+suggestion | an idea for someone to think about
+:::
+
+@@A 7 | Break his language
+## My puzzle
+Eight sentences in my language **with** English translations:
+:::lines 10
+Four sentences **without** translations. (Check: does every rule they need appear above?)
+:::lines 5
+Copy the puzzle onto a clean sheet for your partner. Keep the answers here.
+## Solving his: my notes
+:::space 70mm
+## Review of his puzzle
+70 words. What was elegant? What was unfair? One suggestion. You may not use *good, nice* or *interesting*.
+:::lines 8
+
+@@B 7 | Break his language
+## My puzzle
+Eight sentences in my language **with** English translations:
+:::lines 10
+Four sentences **without** translations. (Check: does every rule they need appear above?)
+:::lines 5
+Copy the puzzle onto a clean sheet for your partner. Keep the answers here.
+## Solving his: my notes
+:::space 70mm
+## Review of his puzzle
+70 words. What was elegant? What was unfair? One suggestion. You may not use *good, nice* or *interesting*.
+:::lines 8
+
+@@T 8 | The door
+| Minutes | What happens |
+|---|---|
+| 15 | Last diaries |
+| 35 | **The two inscriptions.** Signs → sounds → meaning |
+| 15 | **Open it or not?** They must agree |
+| 20 | **What was inside.** Writing |
+| 5 | Read aloud |
+
+## The two inscriptions
+Player A has the top one (beautiful, deep, official). Player B has the bottom one (scratched, low down, in a hurry). Both are in Orrin signs. They need their notes from every session.
+:::keyflow
+**Top (Player A):**
+1. {{o:open+ki not door+ne}} = Do not open the door.
+2. {{o:eat+mu door child+ti+ne}} = The door eats children, **they say**.
+3. {{o:fear+ki door+ne king+sa}} = Fear the king's door.
+**Bottom (Player B):**
+1. {{o:eat+ka not door child+ti+ne}} = The door does **not** eat children. **I have seen it.**
+2. {{o:open+ta+ka child small door+ne}} = A small child opened the door. **I saw it.**
+3. {{o:hide+ta+ka king book+ti+ne}} = The king hid the books. **I saw it.**
+4. {{o:open+ki door+ne}} = Open the door!
+The two texts contradict each other. The grammar decides: the king's warning ends in **-mu**. He never saw anything; it's a rumour that he is spreading. The child's text ends in **-ka** every time.
+:::
+New today: **ki-** for orders, which they must work out. Don't point at the endings. Ask: "Which one do you believe, and what in the *words* makes you believe it?" Wait as long as it takes.
+
+## Open it or not?
+They must reach one decision, and both must say it. If they open it, read slowly:
+:::say
+The door is heavy, but it moves as if somebody had oiled it yesterday. Your lamps go in first. There are shelves up to the ceiling, and on every shelf there are stone tablets, thousands of them, perfectly clean. You take one down and turn it over. You turn over another. They are all empty. On the table there is a small sharp stone, the kind you could scratch letters with. And above the table, low down, in handwriting that goes up and down like a boat, there is one last word.
+:::
+The last word on Table pack 8 is in signs: {{o:sing+ki}} = **Sing!** Don't explain it.
+
+## What was inside
+200 words. Finish the story as Marrow (A) or Tobias (B): why were the tablets empty, and what did they do next? Each must use one fact from the *other* diary.
+:::words
+inscription | words cut into stone
+warning | a message that says something is dangerous
+official | from the government or a person with power
+trust | believe that someone is honest
+ceiling | the top of a room, inside
+oil (v) | put oil on something so that it moves easily
+scratch | make a thin mark with something sharp
+interpret | decide what something means
+:::
+
+@@A 8 | The door
+:::hand
+**Marrow · 21 March**
+Our last day; there is a storm coming. I have the upper inscription, and I have never seen finer work. Whoever ordered it was rich and wanted to be obeyed. Tobias has copied the lower one. We have agreed to read our halves separately and not to discuss them until we have both finished, because I am afraid that I would talk and he would agree with me. He used to do that. He doesn't any more, I'm glad to say.
+:::
+## The upper inscription
+*Something new:* one verb form here is not past, not future and not now. What is left? Also, your notes say that {{o:small}} means *small*. Your partner will need that.
+
+{{g:open+ki not door+ne}}
+
+{{g:eat+mu door child+ti+ne}}
+
+{{g:fear+ki door+ne king+sa}}
+
+In our letters, and in English:
+:::lines 6
+**How does the writer know?**
+:::lines 2
+## Do we open it?
+My reasons:
+:::lines 3
+## What was inside
+You are **Marrow**. Finish the story in about 200 words. Why was it like that, and what did you do? Use one fact that you learned from Tobias's letters.
+:::lines 16
+
+@@B 8 | The door
+:::hand
+**Tobias · 21 March**
+Dear Nell, Last dive this afternoon, before the storm. I've copied the scratched words. My hand was shaking, and not only from the cold. The Professor says that we should each read our own half alone and *then* argue. She said, "I need you to disagree with me, Tobias. It's the most useful thing you do." Nell, I've been paid, thanked and promoted in my life, but I've never had a better present than that sentence.
+:::
+## The lower inscription
+*Something new:* one word here has **ki-** in front of it. It isn't past, future or now. What is left?
+
+{{g:eat+ka not door child+ti+ne}}
+
+{{g:open+ta+ka child small door+ne}}
+
+{{g:hide+ta+ka king book+ti+ne}}
+
+{{g:open+ki door+ne}}
+
+In our letters, and in English:
+:::lines 8
+**How does the writer know?**
+:::lines 2
+## Do we open it?
+My reasons:
+:::lines 3
+## What was inside
+You are **Tobias**. Finish the story in about 200 words, perhaps as a letter to Nell. Why was it like that, and what did you do? Use one fact that you learned from the Professor's diary.
+:::lines 16
+
+@@S 8 | The last word
+Fold this page. Open it only when the door is open.
+:::raw
+<div style="height:120mm"></div>
+:::
+{{g:sing+ki}}

@@ -1,0 +1,685 @@
+@num: 6
+@title: The Unreasonable Court
+@tagline: Eight cases that no normal court would touch. A parrot who talks too much, a fortune inside a piano, a painting made by nobody. Whatever you two decide today becomes the law tomorrow, and you'll have to live with it.
+@color: #7a2f3b
+@@T 0 | Before you start: a court with a memory
+Each session is one complete case. What joins them is **The Book of Precedents** (Table pack 0): after every case the boys write their decision as one general rule. From then on that rule is **binding**. In Case 7 a lawyer may stand up and say, "According to our own decision in the Parrot Case…", and he'll win the point. They quickly learn to be careful about what they write.
+
+:::key How a case runs (90 minutes)
+| Minutes | |
+|---|---|
+| 5 | The clerk (you) reads the case aloud, once, with great seriousness |
+| 15 | Private reading. Each boy has different facts, and **one hidden fact** that hurts his own side |
+| 10 | Preparation: three arguments, one attack, one good question |
+| 25 | **The hearing:** opening (1 min each) · questions to each other and to witnesses · closing (1 min each) |
+| 10 | The verdict, and one line in the Book of Precedents |
+| 20 | **Written judgment** |
+| 5 | Slip Auction, three slips |
+:::
+**The hidden fact.** A lawyer may stay silent about it, but if he's asked **directly**, he must tell the truth. So good questions win cases. Lawyers who reveal it themselves, early, and explain it, usually look honest. Let them find that out.
+
+**The roles change:** in Cases 1, 2, 4 and 7 the boys are lawyers and you're the judge. In Cases 3 and 6 **they are the judges** and you play everybody else. In Case 5 one of them is the headmaster. Case 8 has no judge at all.
+
+| | Case | The real question | Language |
+|---|---|---|---|
+| 1 | The Wheels in the Garden | what do words include? | definitions, relative clauses |
+| 2 | The Parrot | what counts as evidence? | reported speech, *whether* |
+| 3 | The Piano | who owns what nobody knew about? | *although, however, unless* |
+| 4 | The Painter Who Wasn't There | who made it? | passive, cause |
+| 5 | Twenty-Three Innocent People | is it fair to punish a group? | *should have, needn't have* |
+| 6 | The Weatherman | is a wrong prediction a lie? | probability |
+| 7 | The Piper | does one wrong excuse another? | argument, past modals |
+| 8 | The People Who Aren't Born Yet | what do we owe them? | *will have done*, *if we were* |
+
+**A written judgment** always has the same four parts: *The facts · The question · The reasons (including the best argument of the side that lost) · The decision.* It's real essay structure, but nobody has to call it an essay.
+
+@@S 0 | The Book of Precedents
+After each case, write the decision as **one general rule**. Don't write about the parrot; write about *anyone who…*. Once it's here, it's the law.
+| Case | The rule we made | Signed |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+
+**Changing a rule.** A precedent may be changed only if both judges agree **and** explain in writing why the old rule was wrong.
+
+@@T 1 | Case 1 · The Wheels in the Garden
+| Minutes | What happens |
+|---|---|
+| 5 | Read the case |
+| 25 | **Twelve visitors.** Allowed or not? They must agree on each |
+| 25 | **The hearing:** the City against Mrs Okafor |
+| 25 | **A better sign.** Write it; you attack it |
+| 10 | First line in the Book of Precedents. The written judgment is homework |
+
+:::say
+The city garden has a sign: NO VEHICLES IN THE GARDEN. Yesterday Mrs Okafor, who is 78, rode through the gate on an electric wheelchair with a horn and a basket. The guard gave her a fine of fifty pounds. She refuses to pay. She says that her chair is not a vehicle. It is her legs.
+:::
+## Twelve visitors
+Table pack 1. For each card: allowed or not? Record the decision and **the reason**. The trouble starts when two reasons contradict each other. *You said a skateboard isn't allowed because it has wheels. So what about the pram?* Somewhere near card 8 they'll realise that the question isn't "What is a vehicle?" but "What is the sign **for**?" Safety? Quiet? Clean paths?
+
+## A better sign
+At most 25 words. Then attack: "A **toy** car?" "An ambulance?" "A horse?" "A broken bicycle that I'm carrying?" "A statue of a tank?" They repair it until you can't break it, or until it's so long that nobody would read it. Which is worse?
+Language: *anything **that** has…, anyone **who**…, except…, unless…, including…*
+:::words
+vehicle | a machine that carries people or things
+fine | money you pay as a punishment
+define / definition | say exactly what a word means
+include | have as a part
+purpose | the reason why something exists
+exception | someone or something the rule doesn't cover
+precedent | a decision that later decisions must follow
+verdict | the decision of a court
+:::
+
+@@A 1 | Case 1 · The Wheels in the Garden
+You speak for **the City**. You're not against Mrs Okafor. You're for the rule.
+:::box Your facts
+- The rule was made nine years ago, after a delivery van hit a bench where a child had been sitting one minute earlier.
+- The electric wheelchair weighs 95 kilos and can go at 12 km/h. A running child goes at about 10.
+- The company that sells the chair calls it "a **vehicle** for freedom" on its website.
+- If the guard lets one person in, he'll have to decide about everybody. He's nineteen, and he is not a lawyer.
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+The guard drives a small electric car **in the garden** every morning, to empty the bins.
+:::
+## Three arguments, and one attack on her side
+:::lines 7
+## My best question to the other side
+:::lines 2
+## A better sign (at most 25 words)
+:::lines 4
+## Written judgment
+The facts · the question · the reasons (include the best argument of the side that lost) · the decision. 120 words.
+:::lines 12
+
+@@B 1 | Case 1 · The Wheels in the Garden
+You speak for **Mrs Okafor**. She's sitting behind you and she's holding her horn.
+:::box Your facts
+- Mrs Okafor can walk about fifteen metres. The garden is two kilometres round.
+- She has visited the garden every Sunday since 1974. Her husband's name is on a bench there.
+- The law of the country says that public places must be open to people who can't walk well.
+- Prams have four wheels, and nobody has ever stopped one.
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+Last month Mrs Okafor was racing her friend Winifred. They were both laughing. A duck was slightly injured.
+:::
+## Three arguments, and one attack on the City's side
+:::lines 7
+## My best question to the other side
+:::lines 2
+## A better sign (at most 25 words)
+:::lines 4
+## Written judgment
+The facts · the question · the reasons (include the best argument of the side that lost) · the decision. 120 words.
+:::lines 12
+
+@@S 1 | NO VEHICLES IN THE GARDEN
+Twelve visitors are waiting at the gate. For each: may they come in? **Write down the reason**, because someone will use it against you.
+:::cards 3 84pt
+**1** A father with a baby in a pram
+---
+**2** A girl on a skateboard
+---
+**3** A girl *carrying* a skateboard
+---
+**4** An ambulance; somebody has fallen
+---
+**5** A boy with a remote-controlled car, 20 cm long
+---
+**6** A police officer on a horse
+---
+**7** A gardener with a wheelbarrow
+---
+**8** An artist who wants to put a real train engine there as a statue
+---
+**9** A drone that is delivering a pizza
+---
+**10** A child on a bicycle with small extra wheels, three years old, very slow
+---
+**11** A man in roller skates who says, "They're shoes"
+---
+**12** A rowing boat, carried by six people
+:::
+
+@@T 2 | Case 2 · The Parrot
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt. Read the case |
+| 15 | Facts and hidden facts |
+| 30 | **The hearing.** The parrot is called as a witness (you) |
+| 15 | **What did he hear?** The transcript puzzle |
+| 20 | Judgment and precedent |
+| 5 | Slip Auction, three slips |
+
+:::say
+Mr Bao has made the best noodle soup in the city for forty years. Nobody knows the recipe. Last month the restaurant across the street, Golden Spoon, began to sell a soup that tastes exactly the same. Mr Bao says that Golden Spoon stole his secret. His proof is a grey parrot called Judge. The parrot lives in the kitchen of Golden Spoon, and every morning at six it says, in Mr Bao's own voice: "Two spoons of black vinegar. Never tell anyone."
+:::
+## The parrot
+You play Judge. You **repeat; you don't answer**. Say only these, in any order, whatever they ask: *"Two spoons of black vinegar." · "Never tell anyone." · "He's asleep, be quick." · "Good morning, Judge." · "Who's a clever bird?"* The third one, in a woman's voice, is explosive. Say it once, when they've stopped listening.
+Their problem: a parrot never *states* anything. *He **said that** someone was asleep*? No: *He **repeated** a sentence in which…* Can you accuse a person on the word of someone who doesn't understand it?
+
+## The transcript puzzle
+Table pack 2. The recording has no punctuation. Player A's side punctuates it so that the cook sounds guilty; Player B's side so that the cook sounds innocent. **Same words, same order.** Only commas, full stops, question marks, exclamation marks and quotation marks may be added.
+:::key Two possible versions
+Guilty: *"I went in. While he was sleeping, I took the recipe. Not the money! I'm not a thief," said Mr Bao's cook.* · Innocent: *"I went in while he was sleeping. I took the recipe? Not the money? I'm not a thief," said Mr Bao's cook.* There are others. Accept any that work, and make them **read it aloud**, so that the punctuation can be heard.
+:::
+:::words
+recipe | instructions for cooking something
+witness | a person who saw or heard something
+transcript | a written copy of what was said
+coincidence | when two things happen together by chance
+ingredient | one of the foods in a recipe
+repeat | say again
+whether | if (when there are two possibilities)
+doubt | a feeling of not being sure
+:::
+
+@@A 2 | Case 2 · The Parrot
+You speak for **Mr Bao**, who believes that Golden Spoon stole his recipe.
+:::box Your facts
+- Judge belonged to Mr Bao for eleven years. He flew away in March. In April he was seen in the window of Golden Spoon.
+- Golden Spoon's soup appeared in May. Before that, customers described their soup as "warm water with a sad carrot".
+- Mr Bao never wrote the recipe down. He says it aloud while he cooks, because he's afraid of forgetting it.
+- A parrot can copy a sentence after hearing it many times, but it can't invent one.
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+Mr Bao knew for three weeks where the parrot was. He didn't ask for him back, because, he says, "it was so quiet".
+:::
+## Three arguments, and one attack
+:::lines 7
+## Questions for the parrot and for the other side
+:::lines 4
+## Written judgment (120–150 words)
+Is a sentence evidence if the speaker doesn't understand it?
+:::lines 13
+
+@@B 2 | Case 2 · The Parrot
+You speak for **Ms Delgado**, who owns Golden Spoon.
+:::box Your facts
+- The parrot flew into her kitchen by himself, hungry and wet. She put up a poster: FOUND, ONE BIRD, VERY RUDE.
+- She hired a new cook in April, who had worked for six years in the south, where many people put black vinegar in soup.
+- Black vinegar is in four other soups in the same street.
+- Nobody has ever proved that the two recipes are the same. Mr Bao refuses to tell the court what is in his.
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+Ms Delgado changed her soup **the week after** the parrot arrived. She says that she had been planning to do it anyway.
+:::
+## Three arguments, and one attack
+:::lines 7
+## Questions for the parrot and for the other side
+:::lines 4
+## Written judgment (120–150 words)
+If someone leaves a secret where anybody can hear it, is it still a secret?
+:::lines 13
+
+@@S 2 | The transcript
+A microphone in the street recorded this. The machine wrote down every word, but it can't hear pauses, questions or feelings.
+:::type
+i went in while he was sleeping i took the recipe not the money i'm not a thief said mr bao's cook
+:::
+Add only **. , ? ! " "** and capital letters. You may not change, add or move a single word.
+
+**Version 1:** somebody is guilty.
+:::lines 4
+**Version 2:** the same person is innocent.
+:::lines 4
+Read both aloud. Your partner must be able to **hear** the punctuation with his eyes closed.
+
+@@T 3 | Case 3 · The Piano
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt. Read the case |
+| 10 | **The judges prepare.** Each has different information about the law |
+| 30 | **The hearing.** You're all three people who want the money |
+| 20 | **The judges disagree,** then decide |
+| 20 | Judgment and precedent |
+| 5 | Slip Auction, three slips |
+
+:::say
+In June a school bought an old piano from a second-hand shop for ninety pounds. In July a piano tuner, Miss Finch, opened it, because one note was dead. Under the keys she found a leather bag with 913 gold coins in it. They're worth about half a million pounds. Three people would like to have them.
+:::
+**You play all three.** Change your chair and your hat.
+- **The headmistress:** "We bought the piano. When you buy an apple, you buy the worm." Weak point, if asked: she had wanted to throw the piano away in the same week.
+- **Miss Finch, the tuner:** "Nobody would ever have known. I could have closed the lid and said nothing. I told the truth, and I'd like honesty to be worth something." Weak point: the school had paid her to open it.
+- **Mr Hill, 83:** "That piano stood in my parents' house. In 1947 my father told me, 'If anything ever happens, son, play the low notes.' I was four. I thought that he meant music." Weak point: he sold the piano himself, eleven years ago, and has no paper. If they ask *which note was dead*, the answer is: the lowest.
+(Something very like this happened in England in 2016. There, a special law decides who gets treasure whose owner can't be found.)
+
+**The judges:** they may ask questions at any time, in turn. Then they discuss *in front of you* while you keep silent. This is the real speaking test: *I see it differently. / You're forgetting that… / Even if that's true, … / Let's suppose that he's lying.*
+The money may be divided, but every pound needs a reason.
+:::words
+second-hand | not new; owned by somebody before
+tuner | a person who makes a piano sound right
+treasure | gold and other valuable things that were hidden
+owner / own | the person something belongs to / have as property
+heir | the person who receives the things of someone who has died
+reward | something you get for doing good
+divide | separate into parts
+intend / intention | plan / what you plan to do
+:::
+
+@@A 3 | Case 3 · The Piano
+Today **you're a judge**. There are two judges, and you must reach **one** decision. You've read this part of the law; your colleague has read another part.
+:::type FROM THE LAW ON FOUND THINGS · page 1
+**§1.** A person who buys a thing also buys whatever is part of it.
+**§2.** Something is "part of" a thing if the thing would not work, or would not be complete, without it.
+**§3.** If somebody hid a valuable object *on purpose*, it still belongs to that person or to his or her family.
+:::
+## Questions I want to ask
+| The headmistress | Miss Finch, the tuner | Mr Hill |
+|---|---|---|
+| | | |
+## What I believe, and how sure I am
+:::lines 5
+## The decision: who gets what, and why?
+We must agree. *Although…, … · However, … · Even if…, … · Unless he can show that…, …*
+:::lines 4
+## Written judgment (150 words)
+Mention the best argument of a person who gets less than he or she wanted.
+:::lines 14
+
+@@B 3 | Case 3 · The Piano
+Today **you're a judge**. There are two judges, and you must reach **one** decision. You've read this part of the law; your colleague has read another part.
+:::type FROM THE LAW ON FOUND THINGS · page 2
+**§4.** A person who says that a thing belongs to him or her must show a good reason to believe it. A feeling is not a reason; a detail that nobody else could know is a very good one.
+**§5.** If the owner can't be found, the finder and the owner of the place share the value equally.
+**§6.** A person who finds something *while doing a job* is still the finder.
+:::
+## Questions I want to ask
+| The headmistress | Miss Finch, the tuner | Mr Hill |
+|---|---|---|
+| | | |
+## What I believe, and how sure I am
+:::lines 5
+## The decision: who gets what, and why?
+We must agree. *Although…, … · However, … · Even if…, … · Unless he can show that…, …*
+:::lines 4
+## Written judgment (150 words)
+Mention the best argument of a person who gets less than he or she wanted.
+:::lines 14
+
+@@T 4 | Case 4 · The Painter Who Wasn't There
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt. Read the case |
+| 15 | Facts and hidden facts |
+| 25 | **The hearing** |
+| 15 | **The ladder.** Where does "I made it" stop? |
+| 25 | Judgment and precedent |
+| 5 | Slip Auction, three slips |
+
+:::say
+Every year the city gives a prize of one thousand pounds to the best picture by an artist under sixteen. This year everybody loved *Rain Remembering the Sea*. It won. Then the winner, Leo Marsh, who is fourteen, said into the microphone: "Thank you. I made it with a computer program. It took me two hundred and eleven tries." The girl who came second, Amina Diallo, had worked with oil paint for four months. She has asked the court to give her the prize.
+:::
+## The ladder
+Table pack 4: ten cards from "I mixed my own colours" to "I bought it". They put them in order and draw a line: above it you may say *I made this*; below it you may not. The line will be in different places. They must defend it: *It **was painted by** a machine, but it **was chosen by** a person.*
+Before they write a precedent, warn them: "This rule will also be used for **homework**."
+:::words
+artist | a person who makes art
+original | new, not copied
+effort | hard work
+tool | something you use to do a job
+deserve | be good enough to get something
+talent | a natural ability
+create / creation | make something new / the thing made
+cheat | break the rules in order to win
+:::
+
+@@A 4 | Case 4 · The Painter Who Wasn't There
+You speak for **Amina Diallo**, who came second.
+:::box Your facts
+- The rules of the prize say: "All work must be **made by** the artist."
+- Amina's painting took four months. She did eleven drawings before she touched the canvas.
+- The program had learned from millions of pictures by other people. None of them was asked, and none was paid.
+- Leo couldn't make the same picture again if you asked him to. Amina could.
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+Amina copied the position of the main figure from a photograph in a magazine. She didn't mention it to anyone.
+:::
+## Three arguments, and one attack
+:::lines 7
+## My best questions
+:::lines 3
+## Written judgment (150 words)
+Begin with the sentence: *Making something means…*
+:::lines 15
+
+@@B 4 | Case 4 · The Painter Who Wasn't There
+You speak for **Leo Marsh**, who won.
+:::box Your facts
+- The rules of the prize don't mention computers at all, although they do say "no photographs".
+- Leo wrote 211 different descriptions, over three weeks. He threw away 210 pictures. Choosing is a skill.
+- When cameras were invented, painters said that photography wasn't art. A photographer pushes a button.
+- Leo told the truth in public, at once, without being asked.
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+The idea, and the title, *Rain Remembering the Sea*, came from Leo's little sister. She's seven.
+:::
+## Three arguments, and one attack
+:::lines 7
+## My best questions
+:::lines 3
+## Written judgment (150 words)
+Begin with the sentence: *Making something means…*
+:::lines 15
+
+@@S 4 | The ladder
+Cut out the ten cards. Put them in order, from *"Yes, you made it"* to *"No, you didn't"*. Then lay a pencil across the ladder where the line is. Do you agree?
+:::cards 2 72pt
+I mixed my own colours and painted what I saw in my head.
+---
+I painted it, but my teacher corrected the hands.
+---
+I copied a famous painting by hand. It took me a year.
+---
+I took a photograph of a sunset.
+---
+I designed it, and three assistants painted it.
+---
+I cut pictures out of magazines and stuck them together.
+---
+I described it to a program 211 times and chose the best one.
+---
+I typed "nice picture" and took the first one.
+---
+I found a strange piece of wood on a beach and put it in a frame.
+---
+I bought it, but I was the only person who saw that it was beautiful.
+:::
+
+@@T 5 | Case 5 · Twenty-Three Innocent People
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt. Read the case |
+| 15 | Facts and hidden facts |
+| 30 | **Two meetings** in the headmaster's office |
+| 15 | **Rewrite the past:** should have, needn't have |
+| 20 | **The speech** in front of the class |
+| 5 | Precedent |
+
+:::say
+On Tuesday somebody in class 7B filled the science teacher's car with popcorn. All of it, up to the windows. The headmaster asked the class who had done it. Nobody spoke. So he decided that the whole class, all twenty-four pupils, would lose their three-day trip to the coast unless the person confessed by Friday. Today is Friday.
+:::
+**No lawyers today.** Player A is the **headmaster**. Player B is **Noor**, the class representative. **B knows who did it.** You are the science teacher in the second meeting.
+**Meeting 1 (12 minutes):** Noor asks him to change his mind. **Pause:** each writes two lines about what he *isn't* saying. **Meeting 2:** you arrive as Mr Quill, the owner of the car. He thinks that it was the funniest thing that has happened to him in twenty years, but he had to miss his daughter's concert because of it. Then they finish the talk.
+They should not reach a decision too early. If the headmaster gives in after two minutes, whisper to him: *What will happen the next time?*
+
+## Rewrite the past
+Ten sentences together, using all of these: *should have · shouldn't have · could have · needn't have · would have*. (*He **needn't have punished** everybody. Somebody **could have told** him in private.*) **Needn't have done** = it happened, but it wasn't necessary.
+:::words
+confess | say that you did something wrong
+punish / punishment | make someone pay for doing wrong
+representative | a person who speaks for a group
+loyal | always supporting your friends
+collective | shared by all the members of a group
+in private | where others can't hear
+consequence | what happens because of something
+give in | finally accept what you didn't want
+:::
+
+@@A 5 | Case 5 · Twenty-Three Innocent People
+You're **Mr Aldous, the headmaster**. You aren't a monster. You're tired.
+:::box What you know
+- Three years ago somebody put a goat in the library. You asked who had done it, nobody answered, and you did nothing. The next month there were two goats.
+- You've already paid for the bus. If the class doesn't go, the money is lost.
+- You believe that at least ten pupils know who did it. In your opinion, silence is a kind of choice.
+- You've said in front of the whole school that you won't change your mind.
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+When you were thirteen, your whole class was punished for something that **you** had done. You never told anyone.
+:::
+## What I want, what I'd accept, and what I can't say aloud
+:::lines 5
+## During the pause: what am I not telling her?
+:::lines 2
+## Rewrite the past
+:::lines 6
+## The speech
+It's three o'clock. You stand in front of 7B and tell them your decision. 120–150 words. You'll read it aloud, and your partner will be the class.
+:::lines 13
+
+@@B 5 | Case 5 · Twenty-Three Innocent People
+You're **Noor**, and you represent class 7B. You're good at this. Today you wish that you weren't.
+:::box What you know
+- Twenty-three pupils did nothing. For four of them it would be their first time at the sea.
+- People are beginning to accuse each other. A boy called Tim was pushed down the stairs yesterday because "it was probably him". It wasn't.
+- The class has an idea: everybody will wash cars for two Saturdays, including those who did nothing.
+- The school rules say: "Punishment must fit the person **and** the act."
+:::
+:::box Hidden fact (tell the truth only if you're asked directly)
+You know who did it. It was your best friend. He was planning to confess, and then he heard about the punishment and became afraid of **the class**, not of the headmaster.
+:::
+## What I want, what I'd accept, and what I can't say aloud
+:::lines 5
+## During the pause: what am I not telling him?
+:::lines 2
+## Rewrite the past
+:::lines 6
+## The speech
+It's three o'clock. Before the headmaster speaks, you have two minutes with your class. 120–150 words. You'll read it aloud, and your partner will be the class.
+:::lines 13
+
+@@T 6 | Case 6 · The Weatherman
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt. Read the case |
+| 15 | **How sure is sure?** The probability line |
+| 25 | **The hearing.** You're both lawyers; they're the judges |
+| 15 | **The judges' room** |
+| 25 | **A forecast nobody can sue.** And one that is useful |
+| 5 | Precedent |
+
+:::say
+The village of Upper Mallow has a cheese festival every August. Last year the television weatherman, Mr Gale, said: "Saturday will be dry in Upper Mallow." On Saturday at two o'clock, forty-one millimetres of rain fell in one hour. Nine tents, two hundred cheeses and a brass band were washed into the river. The village wants Mr Gale to pay eleven thousand pounds.
+:::
+## How sure is sure?
+Table pack 6: twelve expressions. **Without talking**, each boy writes a percentage next to each one. Then compare and argue. (*It might rain*: 30 or 60?) For most of these there's no correct number, and that is Mr Gale's whole problem. Then they agree on a shared line from 0 to 100.
+
+## You play both lawyers
+**For the village:** "He said *will*. Not *might*. Not *should*. *Will*! We believed him, and we moved the band outside." Weak point, if asked: a farmer had told them, "My knee says rain", and three other forecasts said 60% rain.
+**For Mr Gale:** "Nobody knows the future. Everybody knows that nobody knows it. *Will* is just how we talk." Weak point: his computer had said **70% chance of rain**. He'd changed it to "dry" because, he says, "people like good news".
+The judges have different notes: A knows what the computer said and must find out **why** he changed it. B knows about the farmer.
+
+## A forecast nobody can sue
+First write the safest forecast in the world (*There may possibly be some weather*). Then write one that's honest **and** useful to a cheese festival. Compare. Which do we get from doctors, teachers, parents?
+:::words
+forecast | a statement about future weather
+probability | how likely something is
+likely / unlikely | probably going to / not going to happen
+bound to | certain to
+sue | ask a court to make somebody pay you
+rely on | trust and depend on
+careless | not taking enough care
+vague | not clear or exact
+:::
+
+@@A 6 | Case 6 · The Weatherman
+Today **you're a judge**, with your colleague. Your teacher will play both lawyers. Interrupt them politely as often as you like.
+:::box Only you know this
+You've received a paper from the television station. At 6 p.m. on Friday, Mr Gale's computer said: *Saturday, Upper Mallow: rain 70%.* At 7 p.m. he told two million people that Saturday would be dry. **Find out why**, but don't show your paper too soon.
+:::
+## Questions
+:::lines 5
+## In the judges' room
+- *He must have known that… / It's possible that…, but it's unlikely. / Is he responsible for **all** of it?*
+
+We agree that… / We still disagree about…
+:::lines 4
+## Two forecasts for next Saturday
+**The safest forecast in the world** (nobody could ever sue you):
+:::lines 4
+**An honest and useful one** for people with two hundred cheeses:
+:::lines 5
+## Written judgment (130 words)
+Is a wrong prediction a lie? When does it become one?
+:::lines 12
+
+@@B 6 | Case 6 · The Weatherman
+Today **you're a judge**, with your colleague. Your teacher will play both lawyers. Interrupt them politely as often as you like.
+:::box Only you know this
+You've received a letter from a farmer in Upper Mallow. *"I told them on Friday evening. I said, my knee says rain, and three other weather reports say sixty per cent. They laughed, and they said that Mr Gale is nicer."* **Find out what the village knew**, but don't show your letter too soon.
+:::
+## Questions
+:::lines 5
+## In the judges' room
+- *They must have known that… / It's possible that…, but it's unlikely. / Should they have had a plan B?*
+
+We agree that… / We still disagree about…
+:::lines 4
+## Two forecasts for next Saturday
+**The safest forecast in the world** (nobody could ever sue you):
+:::lines 4
+**An honest and useful one** for people with two hundred cheeses:
+:::lines 5
+## Written judgment (130 words)
+Is a wrong prediction a lie? When does it become one?
+:::lines 12
+
+@@S 6 | How sure is sure?
+In silence, write a percentage next to each one. Then compare. Then fight.
+| | Player A says | Player B says | We agree on |
+|---|---|---|---|
+| It will rain. | % | % | % |
+| It's bound to rain. | % | % | % |
+| It should be dry by noon. | % | % | % |
+| It'll probably rain. | % | % | % |
+| It could rain. | % | % | % |
+| It might rain. | % | % | % |
+| There's a good chance of rain. | % | % | % |
+| I doubt that it'll rain. | % | % | % |
+| It's unlikely to rain. | % | % | % |
+| It can't possibly rain. | % | % | % |
+| I wouldn't be surprised if it rained. | % | % | % |
+| I'd be surprised if it didn't rain. | % | % | % |
+
+@@T 7 | Case 7 · The Piper
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | **Read the old story,** each a different version |
+| 10 | Prepare. **Precedents may be used today** |
+| 30 | **The hearing** |
+| 25 | Judgment, or a letter from a child who came back |
+| 5 | Precedent |
+
+The story of the Pied Piper of Hamelin is more than 700 years old. A has the town's version, B the Piper's. They trade facts first: *What's the same in both?* (Rats, a promise of 1,000 coins, 50 were offered, 130 children gone.) *What does only one version mention?*
+
+**A accuses the Piper. B accuses the Mayor.** Both can be guilty. The hearing is about **how much**, and about whether one wrong excuses another.
+You're the judge, and you accept arguments from the **Book of Precedents**. Give each boy one minute with it before the start. (Case 1: what's the purpose of a rule? Case 3: who deserves a reward? Case 5: may a group be punished for what one person did? That one is a bomb: the children did nothing.)
+Witnesses you can play: the Mayor (*"A thousand? It was a figure of speech."*), the boy with a bad leg who couldn't keep up (*"The music promised things. I still hear it."*), and a rat.
+
+## Writing (choose one)
+The usual judgment, or: a letter from one of the children, written ten years later, which explains why he or she did or didn't come home. 150 words.
+:::words
+rat | an animal like a large mouse
+pipe | a simple musical instrument that you blow
+revenge | hurting someone who has hurt you
+excuse | a reason you give for doing wrong
+figure of speech | words that aren't meant literally
+greedy | wanting more than you need
+lure | attract someone into danger
+keep your word | do what you promised
+:::
+
+@@A 7 | Case 7 · The Piper
+You accuse **the Piper**. This is the town's version of the story.
+:::docflow THE CHRONICLE OF HAMELIN · written by the town clerk
+In the summer of 1284 our town was full of rats. They ate the bread and slept in the babies' beds. Then a stranger came, dressed in many colours, with a pipe in his hand and no papers. He said that he could take the rats away. The Mayor, who was desperate, offered him a thousand coins.
+The stranger played, and the rats followed him into the river. It took him less than an hour. The Mayor thought, quite reasonably, that a thousand coins was a great deal for one hour's work with a pipe, and offered him fifty, and a good dinner. The stranger didn't argue. He smiled, which was the worst thing about it.
+On the twenty-sixth of June, while the parents were in church, he came back and played another tune. One hundred and thirty children followed him through the east gate and up the hill. A boy with a bad leg came home in the evening and told us that they had gone into the mountain, singing. We have never seen them again. There has been no music in that street since.
+:::
+## Precedents I can use from our own Book
+:::lines 3
+## Three arguments, one attack, one question
+:::lines 9
+## Written judgment, or a letter from a child ten years later (150 words)
+:::lines 14
+
+@@B 7 | Case 7 · The Piper
+You accuse **the Mayor**. This is the Piper's version of the story.
+:::docflow A SONG WITHOUT MUSIC · found in an inn, unsigned
+I have cleaned eleven towns, and ten of them paid me. In Hamelin the Mayor shook my hand in front of the whole square and said, "A thousand coins, on my honour." I told him: "Don't promise what you won't pay. The music hears it as well." People laughed.
+You think that it took an hour. It took thirty years to learn that tune, and it costs me something every time. When I came for my money, he offered me fifty, and he said, "What will you do, put the rats back?" The council laughed. The whole town was standing there. A hundred and thirty children heard their parents laugh at a broken promise.
+I waited. I gave them four days. Nobody came to say that it was wrong, not the priest, not the teacher, not one mother or father.
+I didn't steal the children. I played, and they came. I've often wondered why it was so easy. They weren't unhappy where I took them. Nobody has ever asked me that. They ask only for the number.
+:::
+## Precedents I can use from our own Book
+:::lines 3
+## Three arguments, one attack, one question
+:::lines 9
+## Written judgment, or a letter from a child ten years later (150 words)
+:::lines 14
+
+@@T 8 | Case 8 · The People Who Aren't Born Yet
+| Minutes | What happens |
+|---|---|
+| 5 | Read the letter |
+| 20 | **Prepare.** A speaks for the year 2126. B speaks for us |
+| 25 | **The hearing** without a judge |
+| 15 | **Settlement:** three promises, no more |
+| 20 | **The last precedent** and a letter back |
+| 5 | Read the whole Book of Precedents aloud |
+
+:::say
+To the people of today. We're writing from the year 2126. There are a great many of us, and we've found a law which says that anyone who has been harmed may go to court, even against people who are dead. We'd like to say first that we don't hate you. We've seen your photographs, and you look nice. But we live in the house that you left us, and we've got some questions about the kitchen.
+:::
+**No judge.** They sit opposite each other. A must be fair: he may accuse only of things that people **today really know about**. B must be honest: "We didn't know" is allowed only when it's true. Swap sides after fifteen minutes if it gets stuck.
+Future perfect does the work here: *By 2126 you **will have used**… · By the time we're born, the last … **will have disappeared**.* And: *If we **had been** in your place, we **would have**…*
+It needn't become a sad list. Ask A what the people of 2126 would like to **thank** us for.
+
+**Settlement.** Exactly three promises that two twelve-year-olds can really keep, with dates. Sign them. Put a reminder in your calendar for three months from now.
+
+**Close the court:** they read their eight precedents aloud. Is there one they'd now like to change? They have to explain in writing why the old rule was wrong.
+:::words
+generation | all the people of about the same age
+harm | hurt or damage
+owe | have to give something to somebody
+settlement | an agreement that ends a fight
+waste | use badly or throw away
+ancestor | a person in your family who lived long ago
+gratitude | the feeling of being thankful
+in your place | in the same situation as you
+:::
+
+@@A 8 | Case 8 · The People Who Aren't Born Yet
+You speak for **the people of 2126**. Be fair: accuse us only of things that we really know about today.
+## Before the hearing
+| What they did | What it means for us in 2126 | They knew, because… |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+- *By the time we were born, you had already… / By 2126 you will have used up… / If we had been in your place, we would have…*
+
+Two things we want to **thank** you for:
+:::lines 3
+## Settlement
+Three promises that two twelve-year-olds can really keep. With dates.
+:::lines 5
+## The letter back
+The people of 2126 answer after reading the settlement. 150 words.
+:::lines 14
+
+@@B 8 | Case 8 · The People Who Aren't Born Yet
+You speak for **us, the people of today**. Be honest: "We didn't know" is allowed only when it's true.
+## Before the hearing
+| What they'll probably accuse us of | Our answer | Is it a reason, or an excuse? |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+- *We were already … when… / We could have …, but… / By the time you read this, we will have…*
+
+Two things we're leaving you that we're **proud** of:
+:::lines 3
+## Settlement
+Three promises that two twelve-year-olds can really keep. With dates.
+:::lines 5
+## The letter to them
+To be opened in 2126. Explain us. 150 words.
+:::lines 14

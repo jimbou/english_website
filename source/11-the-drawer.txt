@@ -1,0 +1,377 @@
+@num: The Drawer
+@title: The Drawer
+@tagline: Twenty quick games for warm-ups, tired days and the last half-hour. No screens, no gap-fills. Open the drawer, take one out, play.
+@color: #6b4a1f
+@single: yes
+@@T 0 | How to use the drawer
+Each game takes 10 to 25 minutes, and most can be played many times. The cards are printed with the game: cut them out, or read them aloud. Everybody plays, including you.
+| Mood | Games |
+|---|---|
+| They're sleepy | 1 Smuggled sentence · 6 Phrasal robot · 10 Two-headed expert |
+| They're wild | 3 Unfinished alibi · 7 The slow argument · 12 The guilty one |
+| They want to think | 4 Yes, no, irrelevant · 5 Half a puzzle · 13 Who's drawing what? |
+| They hate writing today | 8 Fifty words exactly · 9 Sentence surgery · 15 The bad translator |
+| It's raining, and it's Sunday | 2 Untranslatable · 17 Proverbs at war · 20 Letters to a stranger |
+
+**Fines.** If a game calls for money, use ten coins each. Nobody ever owns more than twenty: too much money makes people careful.
+
+@@T 0 | 1 · Smuggled sentence
+**10–15 min · speaking, linking ideas**
+Each player draws a card in secret and has a one-minute talk on a topic that the others choose (*breakfast, my street, shoes*). He must smuggle the **exact sentence** on his card into the talk so naturally that nobody notices. At the end the others guess which sentence was smuggled. A wrong guess costs a coin, and a successful smuggler gets two.
+:::cards 2 44pt
+That was the last time anybody saw the spoon.
+---
+My uncle has never forgiven the ducks.
+---
+You should always knock before you open a fridge.
+---
+By then it was already Tuesday.
+---
+I've been told that it tastes better in the dark.
+---
+Nobody had asked the piano.
+---
+It's cheaper if you bring your own chair.
+---
+If I'd known about the wind, I'd have worn a different hat.
+---
+Apparently the king was allergic to it.
+---
+There are two kinds of people, and I'm neither of them.
+---
+We had to do it again, but quietly.
+---
+She was the only one who had read the instructions.
+:::
+@@T 0 | 2 · Untranslatable
+**20 min · explaining, vocabulary, their own culture**
+Here **they** are the experts and you aren't. Draw a card. The player must bring the meaning across in English: a situation, a feeling, an example, and only then a translation. The others vote on the best English solution. There's no answer key, and dictionaries usually give a bad answer.
+:::cards 3 60pt
+### 加油
+---
+### 辛苦了
+---
+### 热闹
+---
+### 缘分
+---
+### 舍不得
+---
+### 上火
+---
+### 麻烦你了
+---
+### 撒娇
+---
+### 没面子
+---
+### 随便
+---
+### 懂事
+---
+### 江湖
+:::
+**The other way round.** Try to find a good Chinese way to say: *awkward · to look forward to something · cosy · "Bless you!" · fair enough · to take something for granted*.
+@@T 0 | 3 · Unfinished alibi
+**20 min · past tenses, questions**
+Something small and ridiculous has happened (the teacher's sandwich was replaced by a sock between four and five o'clock). The two players say that they were together. They get **three minutes** to agree on their story. Then you question them **separately**, with the same eight questions. Every contradiction costs both of them a coin. Every "I don't remember" costs one, too.
+Good questions: *Who sat on the left? · What did he complain about? · Who paid, and with what? · What were you talking about when the waiter came? · What had happened just before that? · What could you hear?*
+Next round: **they** question you and a parent.
+@@T 0 | 4 · Yes, no, irrelevant
+**15 min each · question forms, reasoning**
+Read the situation aloud. They find out what happened by asking questions that can be answered *yes*, *no* or *it doesn't matter*. A question with a grammar mistake is answered with a sad look until it's repaired.
+:::long
+| | You read | What happened |
+|---|---|---|
+| 1 | A man walks into a shop and asks for a glass. The woman gives it to him. He says, "Now I can see that I don't need it." | It was a magnifying *glass*. Through it he read the tiny price on the label. |
+| 2 | Every morning Mr Ito leaves his house by the window. Nobody finds it strange. | It is winter in the mountains, and the snow is higher than his front door. |
+| 3 | A girl got a perfect mark in a test which she'd never taken. | She was the teacher's example: her name was on the model answer. |
+| 4 | Two people are playing chess. Both win five games out of five. | They aren't playing against each other. |
+| 5 | The longer she sleeps, the more money she earns. | Her job is to test beds for a bed company, and she's paid by the hour. |
+| 6 | A woman throws away the outside, cooks the inside, eats the outside and throws away the inside. | Corn on the cob. |
+| 7 | It was the best concert of the year, and at the end nobody clapped. | It was a concert for the deaf: they waved both hands in the air. |
+| 8 | A man bought the same newspaper twelve times on the same day. | His daughter was on page three. |
+| 9 | When the light went out, the ship was in danger. The man who'd turned it off got a medal. | He worked in a lighthouse in wartime, and the ship was an enemy's. |
+| 10 | She was late, so she arrived first. | The clocks had gone forward in the night. Everybody else had forgotten, and came an hour late. |
+:::
+Then the real task: **each writes one of his own**, and tests it on the other. A good one has a single surprising fact, and every word in it is true.
+@@T 0 | 5 · Half a puzzle
+**15 min each · logic, exact reading**
+Each player gets half of the clues. They may read them aloud but not show them. Each puzzle has exactly one answer, and neither half is enough (checked by computer). The solver has to **say every step**: *If Ben is behind Eve, then he can't be first.* Cut along the dashed lines.
+:::cards 2 100pt
+### Puzzle 1 · A
+Ada, Ben, Cho, Dan and Eve are standing in a queue for noodles.
+- Ben is directly behind Eve.
+- Cho is neither first nor last.
+---
+### Puzzle 1 · B
+Ada, Ben, Cho, Dan and Eve are standing in a queue for noodles.
+- There's exactly one person between Dan and Cho.
+- Ada is somewhere behind Cho.
+---
+### Puzzle 2 · A
+Kim, Lou, Max and Nia each have a bike: red, blue, green or black. Each bike has one problem: a flat tyre, no brakes, a lost key or a broken bell.
+- The red bike has the flat tyre.
+- Kim's bell works, and he hasn't lost his key.
+- Nia's bike is either green or black.
+---
+### Puzzle 2 · B
+Kim, Lou, Max and Nia each have a bike: red, blue, green or black. Each bike has one problem: a flat tyre, no brakes, a lost key or a broken bell.
+- Lou's bike is blue, and its brakes are fine.
+- The green bike has the broken bell.
+- Nia's bell works.
+---
+### Puzzle 3 · A
+One thing happens on each day from Monday to Friday: chess, piano, dentist, football, library.
+- Chess comes earlier in the week than the dentist.
+- Piano is exactly two days after football.
+---
+### Puzzle 3 · B
+One thing happens on each day from Monday to Friday: chess, piano, dentist, football, library.
+- The dentist and the library are on neighbouring days.
+- The library isn't on Friday.
+:::
+:::key
+**1** Eve, Ben, Cho, Ada, Dan. **2** Kim red, flat tyre · Lou blue, lost key · Max green, broken bell · Nia black, no brakes. **3** Monday football, Tuesday chess, Wednesday piano, Thursday library, Friday dentist.
+**Now write one.** Four people, four things, six clues, split into two halves. The partner solves it. If there are two answers, the author pays a coin.
+:::
+@@T 0 | 6 · Phrasal robot
+**10–15 min · phrasal verbs, body and table**
+One player is the robot, and the other gives it commands with phrasal verbs only, using real things on the table. If the command is wrong, the robot does the wrong thing. (*"Put your shoes." – "Put them… where?"*) Ten commands without a mistake, then change. Second round: tell the **story** of what the robot did, in the past.
+:::cards 4 40pt
+**pick up**
+---
+**put down**
+---
+**turn over**
+---
+**take off**
+---
+**put on**
+---
+**hand over**
+---
+**throw away**
+---
+**hold on to**
+---
+**let go of**
+---
+**fill up**
+---
+**pour out**
+---
+**fold up**
+---
+**lean over**
+---
+**point at**
+---
+**get rid of**
+---
+**put back**
+:::
+**The word-order trap:** *pick up the cup · pick the cup up · pick it up*, but never *pick up it*.
+@@T 0 | 7 · The slow argument
+**15 min · debating, linking, listening**
+You may answer only after you've repeated the other one's point **so well that he says "Exactly"**. Then you begin with *Even so…*, *That's true, and yet…* or *I'd agree if…*. No *but*. Five turns each. Then change sides and go on from the same place.
+:::cards 2 48pt
+It's better to be too early than too late.
+---
+Everybody should have to work in a restaurant for one month.
+---
+If you find a phone, you're allowed to look inside it to find the owner.
+---
+It's worse to forget a birthday than to remember it on the wrong day.
+---
+Schools should teach how to be bored.
+---
+You can be friends with somebody who always wins.
+---
+A robot which says sorry isn't really sorry.
+---
+Secrets that make people happy aren't really secrets.
+:::
+@@T 0 | 8 · Fifty words exactly
+**20 min · writing, editing**
+Write a complete story in **exactly fifty words**. Not forty-nine. It needs a person, a change and a last sentence that makes you read the first one again. Then swap: the partner must cut it to **twenty-five** and keep the story alive. Finally, six.
+:::doc An example, fifty words
+The boy sold his shadow for a bicycle. At first nobody noticed. In summer friends stopped sitting near him: he gave no shade. In winter he rode past the shop and saw it in the window, thinner, waving. He went in. "How much?" he asked. "One boy," said the shopkeeper.
+:::
+:::cards 3 40pt
+a lift that stops at a floor which doesn't exist
+---
+the last person who remembers a song
+---
+two umbrellas that were exchanged by mistake
+---
+a letter that arrives too early
+---
+the dog that knew
+---
+the day when all the clocks were right
+:::
+@@T 0 | 9 · Sentence surgery
+**10–15 min · sentence structure**
+**Shrink:** cut each sentence to at most eight words and lose nothing that matters. **Grow:** then take the small sentence and add one thing in each turn (a relative clause, a reason, a condition, a time) until somebody can't say it in one breath.
+:::cards 1 40pt
+**1** Due to the fact that it was raining in a very heavy way, we made the decision to stay at home instead of going out.
+---
+**2** The man who lives in the house that is next to my house has a dog that is extremely large in size.
+---
+**3** It is possible that there may perhaps be some people who might not be completely happy about this.
+---
+**4** At this moment in time I am not in a position to be able to find the key which opens my door.
+---
+**To grow:** The dog waited. · Nobody answered. · She kept the ticket. · It was the wrong house.
+:::
+:::key One possible answer each
+1 It was raining heavily, so we stayed home. 2 My neighbour has an enormous dog. 3 Some people might not like this. 4 I can't find my door key.
+:::
+@@T 0 | 10 · Two-headed expert
+**10 min · grammar under pressure, listening**
+The two players are **one** expert, and they answer the questions by speaking **one word each in turn**. The sentence isn't finished until one of them says "full stop". You're the interviewer. It forces them to feel which kind of word must come next (*a* … *very* … *old* …).
+Experts: on sleeping standing up · on what cats think about on Mondays · on the history of the left sock · on how to say goodbye on the phone · on invisible bridges.
+@@T 0 | 11 · Expensive words
+**10 min · fluency, linking words**
+Tell a story about your week for two minutes. Every time you say **and, so, then, very, like** or **good**, you pay a coin. The others listen and ring a glass. Before the second round, collect replacements: *after that, which meant that, because of this, eventually, extremely, decent*. Second round, same story. It'll be a better one.
+@@T 0 | 12 · The guilty one
+**15 min · explaining, inventing, third conditional**
+You arrive two hours late. Draw **three** objects: all three must appear in your excuse as causes. The judge may ask five questions. The verdict isn't about truth but about **logic**: does each thing really lead to the next one? The final sentence must be: *If … hadn't …, I would have been on time.*
+:::cards 4 34pt
+a goose
+---
+a wedding cake
+---
+wet paint
+---
+a famous singer
+---
+the wrong key
+---
+a ladder
+---
+three hundred oranges
+---
+a sleeping guard
+---
+a borrowed hat
+---
+a very polite thief
+---
+a broken bridge
+---
+my grandmother's phone
+:::
+@@T 0 | 13 · Who's drawing what?
+**15 min · ambiguity, grammar as meaning**
+Read a sentence aloud. Everybody draws it, secretly, in thirty seconds. Compare the drawings. If they're different, nobody was wrong: **the sentence was**. Then repair it in both directions, so that each version can mean only one thing.
+:::cards 2 44pt
+I saw the man with the telescope.
+---
+The chicken is ready to eat.
+---
+Visiting aunts can be boring.
+---
+He fed her cat food.
+---
+We need more experienced teachers.
+---
+The boy hit the ball by the window.
+---
+Tom told Ben that he had won.
+---
+She put the cake in the box on the table.
+---
+I like cooking, my family and my dog. *(What if there were no commas?)*
+---
+They found a book about dinosaurs in the bath.
+:::
+@@T 0 | 14 · The price of a question
+**15 min · question strategy**
+You think of an object in this building. They have **twenty coins** together. A yes/no question costs one, a *which/where/what* question costs three, a guess costs two. They must agree on each question before they buy it. The coins that are left are their score. Two rounds, then they set the object. Afterwards: which question was the best buy, and why?
+@@T 0 | 15 · The bad translator
+**20 min · grammar repair, Chinese and English**
+These sentences were translated from Chinese word by word. **Don't correct them at once.** First find the Chinese sentence that's hiding behind each one, and say it. Then say what an English speaker would understand. Then repair it.
+:::cards 2 56pt
+Although it was late, but we continued.
+---
+Yesterday I very happy.
+---
+My body is not comfortable.
+---
+He open the light and look TV.
+---
+I and my mother go to there two times.
+---
+This film I have seen it.
+---
+Your English speaks very good.
+---
+The people in here are very much.
+---
+I very like this game.
+---
+Please slip carefully.
+:::
+:::key Good repairs
+Although it was late, we continued. · I was very happy yesterday. · I don't feel well. · He turned the light on and watched TV. · My mother and I went there twice. · I've seen this film. · You speak English very well. / Your English is very good. · There are a lot of people here. · I like this game very much. · Careful, wet floor. (小心地滑: it depends on where you cut the sentence!)
+:::
+@@T 0 | 16 · Five steps
+**10 min · cause and effect**
+Get from the first thing to the second in **exactly five steps**. Each step must be a true cause: *which means that, as a result, that's why, because of that*. The partner may stop you with "Why?" once.
+:::cards 2 40pt
+A boy forgets his umbrella → a new law is passed
+---
+Somebody invents a silent alarm clock → bread becomes expensive
+---
+A cat learns to open doors → two countries become friends
+---
+It snows in July → a teacher becomes famous
+---
+A bridge is painted pink → a restaurant closes
+---
+A phone falls into soup → a school gets a swimming pool
+:::
+@@T 0 | 17 · Proverbs at war
+**20 min · arguing, abstract language**
+Proverbs contradict each other. Each player defends one of a pair for one minute with a **real example from his own life**. Then find a Chinese proverb which agrees with one of them, translate it, and explain it.
+:::cards 1 34pt
+*Many hands make light work.* **against** *Too many cooks spoil the broth.*
+---
+*Look before you leap.* **against** *He who hesitates is lost.*
+---
+*Out of sight, out of mind.* **against** *Absence makes the heart grow fonder.*
+---
+*The early bird catches the worm.* **against** *Good things come to those who wait.*
+---
+*Actions speak louder than words.* **against** *The pen is mightier than the sword.*
+---
+*You're never too old to learn.* **against** *You can't teach an old dog new tricks.*
+:::
+@@T 0 | 18 · Film without sound
+**20 min · speaking, timing, register**
+Take any two-minute scene from a film or cartoon that nobody knows by heart, and switch the sound off. Watch once. The two players are given two minutes to decide who these people are and what they want. Then they **dub it live**. Second round: the same scene, but now it's about a stolen sandwich. Third round: everybody is extremely polite.
+@@T 0 | 19 · The honest shop
+**15 min · describing, persuading, tact**
+Each picks something ugly or broken in the room and must sell it to the other one **without a single lie**, and while mentioning its biggest fault. *It's true that it no longer closes, which means you'll always be able to see what's inside.* The buyer asks three critical questions and offers a price. Write the label afterwards: thirty words.
+@@T 0 | 20 · Letters to a stranger
+**25 min · writing, voice**
+Draw a card and write to this person. 100 words. The partner draws your letter **without knowing the card**, answers it as the person to whom he thinks it was written, and so reveals whether your letter was clear. Then compare.
+:::cards 2 50pt
+To the person who'll live in my room fifty years from now
+---
+To the inventor of the zip
+---
+To somebody who's going to be twelve tomorrow
+---
+To the last tree in a city
+---
+To the player who missed the penalty
+---
+To the person who found the thing I lost
+---
+To the one who sat at this desk before me
+---
+To an astronaut who has just come home
+:::

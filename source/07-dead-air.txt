@@ -1,0 +1,685 @@
+@num: 7
+@title: Dead Air
+@tagline: Radio Nowhere, 97.3, the smallest station in the country. You're the new night crew. There's one rule: never let it go silent. And every night, at seven minutes past three, somebody calls.
+@color: #0f5f63
+@@T 0 | Before you start: a radio station in your living room
+Everything here is **heard, not seen**. On radio, nobody can wave his hands, and unclear speech simply doesn't arrive. So the boys start to care about the things that worksheets never fix: the ends of words, stress, pauses, a voice that means something. By Session 8 they produce a real thirty-minute show.
+
+**You need:** a phone that can record, a second phone or a laptop for playing back, headphones if you have them, and a box of things that make noise (keys, rice, a glass, paper, a shoe).
+
+:::key The caller at 3:07 (secret)
+In every session, phone in once **as the same old woman**. She's polite and a little out of breath. She asks for a song, gives a track number, says one sentence and hangs up. They can't ask her anything. Player A writes down the **title**, Player B the **number** (on their own pages).
+Take that letter of the title: *The Red Umbrella, 6* → T-H-E-R-E-**D**. The eight nights spell **D-O-N-T-S-T-O-P**.
+She's **Nora Vance**, 91, who started the station in 1961. She can't sleep. She listens every night, and she's too shy to say who she is. In Session 6 the owners announce that the station will close. In Session 8 the boys should have solved the code before she calls for the last time.
+| Night | "Could you play…" | Track | Her sentence |
+|---|---|---|---|
+| 1 | The Red Umbrella | 6 | "You sound new. That's not a complaint." |
+| 2 | Slow Boat Home | 3 | "You breathe before the important words. That's good." |
+| 3 | Rain on Tuesday | 4 | "In my day, we let them finish." |
+| 4 | Left at the Bridge | 4 | "I made a mistake once on air. In 1968. I still remember it." |
+| 5 | Paris Is Closed | 5 | "I used to do all the voices myself." |
+| 6 | Nothing to Report | 3 | "So they've told you, have they?" |
+| 7 | Good Night, Moscow | 2 | "Somebody's always listening. That's the whole secret." |
+| 8 | Keep the Lights On | 4 | see Session 8 |
+**The rule for reading the code** is in two old handbook pages: A's page (Session 5) and B's page (Session 6). Don't help before that.
+:::
+| | Night | They make | Pronunciation and language |
+|---|---|---|---|
+| 1 | One sentence, seven meanings | a 60-second opening | sentence stress |
+| 2 | A lift stops | sound effects; first cue script | pauses, final consonants |
+| 3 | Guests who won't behave | an interview | open questions, following up |
+| 4 | Something has happened | three versions of the news | numbers, passive, accuracy |
+| 5 | Lost Property | a full radio play | intonation, subtext |
+| 6 | Write it | their own play | dialogue, *what people don't say* |
+| 7 | Things nobody needs | adverts, phone-in | persuasion, advice |
+| 8 | On air | a live thirty-minute show | everything |
+
+@@T 1 | Night 1 · One sentence, seven meanings
+| Minutes | What happens |
+|---|---|
+| 5 | "Welcome to Radio Nowhere." Give each a badge and a job: producer (A) and engineer (B). They swap every night |
+| 20 | **Seven meanings** |
+| 15 | **Hear yourself.** First recording, and the shock |
+| 5 | **3:07.** The first call |
+| 35 | **Sixty seconds exactly.** Write and record the opening |
+| 10 | Slip Auction |
+
+## Seven meanings
+*I never said he took the tapes.* Seven words; stress a different one each time, and the meaning changes. A has seven situations, B has seven answers. One says it, and the other must know **from the stress alone** which it was.
+:::key
+**I** never said it (somebody else did) · I **never** said it (not once) · I never **said** it (I wrote it, or thought it) · I never said **he** took them (she did) · I never said he **took** them (he borrowed them) · I never said he took **the** tapes (some others; the rarest) · I never said he took the **tapes** (he took the biscuits).
+:::
+English makes the important word **longer, louder and higher**. Chinese uses pitch to choose the *word*, so pitch for the *sentence* feels strange at first. Exaggerate until it's ridiculous; on the recording it will sound normal.
+
+## Hear yourself
+Each records thirty seconds about his day, without preparation. Everybody hates his own voice. Talk about why (you normally hear yourself through your own bones). Each names **one** thing he'll work on in this campaign. Keep the recording, and play it again in Session 8.
+
+## Sixty seconds exactly
+Radio time is brutal: 58 seconds means two seconds of dead air. They write the opening of tonight's show (who, where, what's coming, why you should stay awake). About 140 words is one minute for a calm speaker. Record until it's between 59 and 61.
+:::words
+on air | being broadcast now
+broadcast | send out on radio or television
+dead air | silence on the radio by mistake
+producer | the person who organises a programme
+engineer | the person who controls the sound
+stress (v) | say one word more strongly
+exaggerate | make something bigger than it is
+recording | sound that you can play again
+:::
+
+@@A 1 | Night 1 · One sentence, seven meanings
+Tonight you're the **producer**.
+## I never said he took the tapes
+Choose a situation, in any order. Say the sentence so that your partner knows which it is **only from your voice**.
+1. Someone did say it, but it wasn't you.
+2. You're angry. You haven't said it once in your whole life.
+3. You only wrote it on a piece of paper.
+4. You think that it was a woman.
+5. You think he only borrowed them.
+6. You mean some other tapes.
+7. You know that he took the biscuits.
+
+Now try it with your own sentence of six to eight words. How many meanings can you find?
+:::lines 3
+## The caller
+Every night, write down the **song** she asks for. (Your partner writes the number.)
+| Night | Song | What she said |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+## Sixty seconds exactly
+Your opening for tonight's show. Underline the word in each sentence that carries the weight.
+:::lines 13
+
+@@B 1 | Night 1 · One sentence, seven meanings
+Tonight you're the **engineer**.
+## I never said he took the tapes
+Listen to your partner. Which answer fits what he **means**? Reply with it.
+- "Then who told me that?"
+- "All right, all right, I believe you!"
+- "But I've got your note here."
+- "So who was it? Marta?"
+- "Then he's going to bring them back?"
+- "Oh. Which ones do you mean?"
+- "What *did* he take, then?"
+
+Now change places. Then try it with your own sentence of six to eight words. How many meanings can you find?
+:::lines 3
+## The caller
+Every night, write down the **track number** she gives. (Your partner writes the song.)
+| Night | Number | How did she sound? |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+## Sixty seconds exactly
+Your opening for tonight's show. Underline the word in each sentence that carries the weight.
+:::lines 13
+
+@@T 2 | Night 2 · A lift stops
+| Minutes | What happens |
+|---|---|
+| 10 | **Blind sounds.** Eyes closed: what is it? |
+| 30 | **The Lift.** First cue script |
+| 5 | 3:07 |
+| 30 | **A story without a narrator** |
+| 15 | Play them, guess, talk |
+
+## Blind sounds
+Each boy prepares five sounds behind a screen. The listener writes what he **heard** and what he **imagined**: *It sounded like… / It sounded as if someone was …ing*. Rice in a tray is rain. Slowly crushed paper is fire.
+
+## The Lift
+A cue script shows your own lines and only the last few words of the line before. You must **listen** for your cue. First time: straight through, sitting back to back. Don't stop for mistakes. Then ask: *Who are these people? When did you know?* Second time: decide **what each one wants**, and play it again. Third time: with sound effects, recorded. Work on final consonants: *touche**d**, lo**cked**, tol**d**, clo**ck***.
+:::boxflow Full script
+{{play:lift:all}}
+:::
+## A story without a narrator
+In pairs, make a ninety-second scene with **at most ten words of speech**. Listeners must understand who, where and what happened. Bad radio: *"Look, a big dog is running at me!"* Good radio: paws, breath, a gate, silence, *"…Nice dog."*
+:::words
+cue | the word or sign that tells an actor to start
+sound effect | a sound made for a film, play or programme
+hum | a low sound that doesn't stop
+suitcase | a bag for travelling
+label | a piece of paper with information on it
+stick (stuck) | not move easily
+narrator | a voice that tells the story
+pause | a short silence
+:::
+
+@@A 2 | Night 2 · The Lift
+You're the engineer tonight. You play **MARLOW**, who's not in a good mood.
+These are only **your** lines. The small grey words are the end of what you'll hear before you speak. Listen for them.
+:::docflow
+{{play:lift:A}}
+:::
+**After the first reading:** who is Marlow, really? What does Marlow want in this scene, and when does it change?
+:::lines 4
+## A story without a narrator
+Ninety seconds. At most ten spoken words. Plan the **sounds**:
+| Second | Sound | How we'll make it |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+
+@@B 2 | Night 2 · The Lift
+You're the producer tonight. You play **FITCH**, who's trying to be cheerful.
+These are only **your** lines. The small grey words are the end of what you'll hear before you speak. Listen for them.
+:::docflow
+{{play:lift:B}}
+:::
+**After the first reading:** who is Fitch, really? What does Fitch know that Marlow doesn't, and when does he say it?
+:::lines 4
+## A story without a narrator
+Ninety seconds. At most ten spoken words. Plan the **sounds**:
+| Second | Sound | How we'll make it |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+
+@@T 3 | Night 3 · Guests who won't behave
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | **Doors and walls.** Questions that open, questions that close |
+| 40 | **Three terrible guests** (you) |
+| 5 | 3:07 |
+| 20 | **A real interview** with each other |
+| 5 | What was the best question tonight? |
+
+## Doors and walls
+They turn closed questions into open ones. *Do you like your job?* → *What would surprise people about your job?* Then the magic tool, the **echo**: repeat the last two words as a question. *"I left because of the soup." – "The soup?"*
+
+## Three terrible guests
+Each boy leads one and a half interviews, and they help each other. Eight minutes each.
+1. **Captain Brill, who has crossed the Atlantic alone in a bathtub.** Answers in **one word**. "Were you scared?" "No." "What was it like?" "Wet." Melts only when he's asked about a detail: *what did you eat, what did you talk to, what did you miss?* (He had named the taps.)
+2. **Dr Peony Marsh, expert on snails.** Never stops. Every answer leaves the subject: snails, her neighbour, her neighbour's roof, a cousin in Lisbon. They must **interrupt politely**: *Sorry to interrupt, but… / Let me take you back to… / That's fascinating. Could we return to the snails?*
+3. **Rex Halloway, world champion of "speed-gardening".** Everything he says is slightly impossible (won in 2009 and again "in the spring of 1987", in Paris, "the capital of Spain"). They must check politely: *Just to be clear… / Earlier you said…, but now… / How does that work exactly?*
+
+## A real interview
+Ten minutes each. The topic is something the other one really knows about. The aim: find out **one thing you didn't know after all these years**. The interviewer isn't allowed to talk about himself at all.
+:::words
+interview | a conversation in which someone is asked questions
+guest | a person who is invited
+interrupt | start to talk while someone else is talking
+topic | the subject you're talking about
+follow-up question | a question about the last answer
+detail | a small piece of information
+expert | someone who knows a lot about a subject
+fascinating | very interesting
+:::
+
+@@A 3 | Night 3 · Guests who won't behave
+You're the producer. You lead the interview with **Captain Brill** and the first half of the one with **Rex Halloway**.
+## Doors and walls
+Turn these walls into doors:
+| Wall | Door |
+|---|---|
+| Do you like the sea? | |
+| Was it dangerous? | |
+| Are you going to do it again? | |
+| Did your family worry? | |
+## Notes on the guests
+:::doc From the newspaper
+CAPTAIN BRILL, 58, arrived in Brest on Monday in a **bathtub**, after 71 days at sea. "Wet," he told reporters.
+:::
+:::doc From an old programme
+**Speed-gardening:** plant 100 carrots, water them, and take a bow. World championships take place every two years, in even years.
+:::
+Six questions, all of them doors. Leave a space after each for a **follow-up** that you can't know yet.
+:::lines 12
+## The real interview
+What I found out that I'd never known:
+:::lines 4
+
+@@B 3 | Night 3 · Guests who won't behave
+You're the engineer. You lead the interview with **Dr Peony Marsh** and the second half of the one with **Rex Halloway**.
+## Doors and walls
+Turn these walls into doors:
+| Wall | Door |
+|---|---|
+| Do you like snails? | |
+| Is it difficult? | |
+| Did you always want to do this? | |
+| Is it true that they sleep a lot? | |
+## Notes on the guests
+:::doc From a library card
+DR PEONY MARSH, *The Slow Hour: Thirty Years with Snails*. Some land snails can sleep for up to **three years**. "They aren't lazy. They're waiting."
+:::
+:::doc From an old photograph
+Rex Halloway holding a cup. On the cup: SECOND PLACE.
+:::
+Six questions, all of them doors. Leave a space after each for a **follow-up** that you can't know yet.
+:::lines 12
+## The real interview
+What I found out that I'd never known:
+:::lines 4
+
+@@T 4 | Night 4 · Something has happened
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | **Headlines that went wrong** |
+| 45 | **The bridge.** A story that keeps changing, live |
+| 5 | 3:07 |
+| 15 | **Three voices for one story** |
+| 5 | Slip Auction, three slips |
+
+## Headlines that went wrong
+Table pack 4. Each has two meanings. They explain both, then repair it.
+:::keyflow
+1. *Police help dog bite victim*: help the victim of a dog bite / help the dog to bite. 2. *Children make tasty lunch*: they cook it / they are it. 3. *Man eating shark seen near beach*: a shark that eats men (**man-eating**) / a man who was eating shark. 4. *School needs parents to paint*: to do the painting / parents who'll be painted. 5. *Old men and women leave village*: are the women old? 6. *Teacher hits pupil with new idea*: ouch, or inspiration.
+:::
+## The bridge
+They're the newsroom. Every five minutes, hand over **one slip** from Table pack 4 (cut up in advance; A gets odd numbers, B gets even). After each slip they have three minutes to rewrite a **40-word bulletin** and read it live. What was reported before may turn out to be wrong, and they have to **correct it on air**: *Earlier we reported that… We now know that…*
+:::key What finally turns out to be true
+Nobody was hurt. The bridge didn't fall; it was **closed**. The "explosion" was a lorry full of fireworks for a wedding, which burned for about nine minutes. The "missing" driver had gone to buy milk. The number 40 was the number of *cows* that were waiting, not of people.
+:::
+Afterwards: *Which of your bulletins was the most exciting? Which was the most wrong? Is that a coincidence?*
+Work on numbers aloud: *fifteen / fifty, 2,040, half past, the 3rd*. These are the commonest listening disasters.
+
+## Three voices
+The final story in 40 words: for small children, for a very serious station, for a station that shouts.
+:::words
+bulletin | a short news programme
+headline | the title of a news story
+reporter | a person who finds and tells the news
+source | where the information came from
+update | the newest information
+according to | as someone says
+correct (v) | change something wrong to right
+exaggeration | saying that something is bigger than it is
+:::
+
+@@A 4 | Night 4 · Something has happened
+You're the engineer, and you **write** the odd bulletins and **read** the even ones.
+## The bridge
+Slips will arrive. Don't show yours; say what's on it. Every bulletin has about **40 words**. If something you said before was wrong, **correct it**.
+- *We're getting reports that… / According to…, … / It is not yet known whether… / Earlier we reported that… We now know that…*
+
+**Bulletin 1**
+:::lines 4
+**Bulletin 3**
+:::lines 4
+**Bulletin 5**
+:::lines 4
+**What did we get wrong tonight, and why?**
+:::lines 4
+## Three voices for one story
+40 words each: for small children · for a very serious station · for a station that SHOUTS.
+:::lines 12
+
+@@B 4 | Night 4 · Something has happened
+You're the producer, and you **write** the even bulletins and **read** the odd ones.
+## The bridge
+Slips will arrive. Don't show yours; say what's on it. Every bulletin has about **40 words**. If something you said before was wrong, **correct it**.
+- *We're getting reports that… / According to…, … / It is not yet known whether… / Earlier we reported that… We now know that…*
+
+**Bulletin 2**
+:::lines 4
+**Bulletin 4**
+:::lines 4
+**Bulletin 6**
+:::lines 4
+**What did we get wrong tonight, and why?**
+:::lines 4
+## Three voices for one story
+40 words each: for small children · for a very serious station · for a station that SHOUTS.
+:::lines 12
+
+@@S 4 | News desk
+**Headlines that went wrong.** Find both meanings. Then repair them.
+:::cards 2 52pt
+**1** POLICE HELP DOG BITE VICTIM
+---
+**2** CHILDREN MAKE TASTY LUNCH
+---
+**3** MAN EATING SHARK SEEN NEAR BEACH
+---
+**4** SCHOOL NEEDS PARENTS TO PAINT
+---
+**5** OLD MEN AND WOMEN LEAVE VILLAGE
+---
+**6** TEACHER HITS PUPIL WITH NEW IDEA
+:::
+===
+**The bridge.** Teacher: cut these up before the session. Give one every five minutes: odd numbers to A, even numbers to B.
+:::cards 2 105pt
+### Slip 1 · 02:10
+A listener phones: "There's been an explosion on Alder Bridge! I heard it from my bed. The sky was red and green!"
+---
+### Slip 2 · 02:15
+A taxi driver: "I can't get across Alder Bridge. It's gone. I mean, I can't see it. It's all smoke. There must be forty of them standing there."
+---
+### Slip 3 · 02:20
+The police: "We confirm an incident on Alder Bridge. The bridge is closed. One driver is missing. We have no information about injuries."
+---
+### Slip 4 · 02:25
+Mrs Alder, who lives beside the river: "The bridge is still there. I'm looking at it. And there were *fifteen* bangs, not fifty, whatever my husband told you."
+---
+### Slip 5 · 02:30
+The fire service: "A lorry which was carrying fireworks to a wedding caught fire at 2:05. It burned for about nine minutes. Nobody was hurt. There are forty cows on the road, and they don't want to move."
+---
+### Slip 6 · 02:35
+A shop assistant: "The missing driver? He's here. He left the lorry at two because he wanted some milk. He's asking me why everybody is shouting."
+:::
+
+@@T 5 | Night 5 · Lost Property
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | **"Oh."** Ten ways to say one word |
+| 55 | **Lost Property at Midnight:** read, rehearse, record |
+| 5 | 3:07. Player A may read out his handbook page today |
+| 10 | **What was the word?** |
+
+## "Oh."
+Table pack 5. Draw a card, say only *Oh* (or *Really*, or *Fine*). The others guess the situation. English puts a lot of its politeness and its sarcasm into the melody. (*Fine* going up; *Fine* falling like a stone.)
+
+## Lost Property at Midnight
+Three voices; you're the Inspector. Cue scripts again. Order: once straight through · talk for five minutes · work on two short passages · record with sound effects.
+Ask before the second reading: *What does each person want? What are they NOT saying?* The visitor never says what the word was. The Inspector never says, "I've lost my laugh." That's **subtext**, and it's played with the voice alone.
+:::boxflow Full script
+{{play:lost:all}}
+:::
+## What was the word?
+There's no answer. Each writes his own on a slip, and then writes the sister's reply: a message of forty words, from wherever she is now.
+:::words
+lost property | things that people have left behind, kept in an office
+on the tip of my tongue | I know it, but I can't remember it now
+nevertheless | but, in spite of that
+collect | go and get something
+inspector | a person who checks that rules are followed
+drawer | a box in a desk that you can pull out
+sarcastic | saying the opposite of what you mean, unkindly
+by any chance | perhaps (polite)
+:::
+
+@@A 5 | Night 5 · Lost Property at Midnight
+You're the producer. You play the **CLERK**, who has seen everything. Your cues are in grey. T is your teacher, the Inspector.
+:::docflow
+{{play:lost:A}}
+:::
+**What does the clerk want? What doesn't the clerk say?**
+:::lines 3
+## What was the word?
+Write it here, secretly: ____________. Then write the sister's message, forty words, from wherever she is now.
+:::lines 5
+:::type FOUND BEHIND THE COFFEE MACHINE: page 14 of an old handbook, 1961
+…for listeners who are too shy to say what they mean. We call it the Shy Code. A shy listener asks for a song and gives us a track number. **There is no such track.** The number is for counting. If you'd like to know *what* to count, ask whoever has got page 15. — N.V.
+:::
+
+@@B 5 | Night 5 · Lost Property at Midnight
+You're the engineer. You play the **VISITOR**, who has lost something. Your cues are in grey. T is your teacher, the Inspector.
+:::docflow
+{{play:lost:B}}
+:::
+**What does the visitor want? What doesn't the visitor say?**
+:::lines 3
+## What was the word?
+Write it here, secretly: ____________. Then write the sister's message, forty words, from wherever she is now.
+:::lines 5
+
+@@S 5 | Oh.
+Draw a card. Say only **"Oh."** The others must guess the situation. Second round: say only **"Really."** Third round: **"Fine."**
+:::cards 2 62pt
+You've just understood a joke that you heard yesterday.
+---
+Your present is socks. Your grandmother is watching you.
+---
+You've opened the wrong door. Someone is in the bath.
+---
+Somebody tells you something that you already knew.
+---
+You see the sea for the first time.
+---
+You realise that you've been talking to the wrong person.
+---
+You've found out that your friend lied to you.
+---
+Your team has scored in the last second.
+---
+You've been told that the test is today.
+---
+You see a very small kitten.
+:::
+
+@@T 6 | Night 6 · Write it
+| Minutes | What happens |
+|---|---|
+| 5 | **Bad news.** Read the letter from the owners |
+| 5 | 3:07: "So they've told you, have they?" Player B may read out his handbook page |
+| 15 | **Say it without saying it.** Subtext gym |
+| 55 | **Write a radio play** for two or three voices, five to six minutes |
+| 10 | Cold reading of page one |
+
+:::say
+Dear night crew, Thank you for your work. We regret to inform you that Radio Nowhere will stop broadcasting after the show in two nights' time. Our research shows that nobody is listening between midnight and five. Please leave the keys in the plant pot. Kind regards, the Owners.
+:::
+Say nothing else about it. By now A has the titles and page 14, B has the numbers and page 15, and it's possible to solve the first six letters: **D-O-N-T-S-T**. Let them find it by themselves, even if it takes ten minutes of the writing time.
+
+## Say it without saying it
+In twos: you give a line that must **not** be said, and they have to make it clear while they talk about something else. *Secret: I broke your bike. Topic: the weather.* · *Secret: I'm going to miss you. Topic: sandwiches.* · *Secret: I know what you did. Topic: a train timetable.*
+
+## Write a radio play
+They share the work, but both must write lines: each owns one character. Rules: one place · one night · two people who want different things · one sound that comes back three times · **no line which says exactly what somebody feels**. Contractions everywhere (*I've, who's, wouldn't*): people don't say *I have not*.
+Useful check: cover the names. Can you still tell who's speaking?
+:::words
+regret to inform you | we're sorry to tell you (formal)
+research | study in order to find facts
+dialogue | what characters say to each other
+subtext | the meaning under the words
+character | a person in a story
+draft | a first version of a text
+contraction | a short form such as *don't*
+owner | the person who has something
+:::
+
+@@A 6 | Night 6 · Write it
+You're the engineer, with a pencil behind your ear.
+## The plan (together)
+| | |
+|---|---|
+| One place, one night: | |
+| Who are they? | |
+| What does each of them want? | |
+| The sound that comes back three times: | |
+| What nobody says aloud: | |
+| How does it end? (one sentence) | |
+
+**My character's voice:** long sentences or short ones? Polite? Which word does he or she use too often?
+:::lines 3
+## The script
+**[ ]** = sound. No line may say exactly what somebody feels.
+:::lines 25
+
+@@B 6 | Night 6 · Write it
+You're the producer, with a very loud watch.
+:::type FOUND INSIDE THE PIANO STOOL: page 15 of an old handbook, 1961
+…so take the **title of the song**, and leave out the spaces. Count the letters until you reach the number. Write that letter down, and wait for the next night. Shy people take their time. Never say on air that you've understood, unless you're sure. They may never call again. — N.V.
+:::
+## The plan (together)
+| | |
+|---|---|
+| One place, one night: | |
+| Who are they? | |
+| What does each of them want? | |
+| The sound that comes back three times: | |
+| What nobody says aloud: | |
+| How does it end? (one sentence) | |
+
+**My character's voice:** long sentences or short ones? Polite? Which word does he or she use too often?
+:::lines 3
+## The script
+**[ ]** = sound. No line may say exactly what somebody feels.
+:::lines 20
+
+@@T 7 | Night 7 · Things nobody needs
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 20 | **Adverts** for useless objects, thirty seconds each |
+| 25 | **The phone-in.** Callers with strange problems (you) |
+| 5 | 3:07 |
+| 25 | **Rehearse and record** their play from Night 6 |
+| 10 | **The running order** for the last show |
+
+## Adverts
+Each draws an object (Table pack 7) and sells it in thirty seconds. It has to be **true**. They can't say a chocolate teapot is practical, but they can say *You'll never drink cold tea from it.* Then the engineer adds the very fast voice at the end: *Terms and conditions apply…*
+
+## The phone-in
+Take turns to be the wise presenter. Call as: a man who thinks his cat is disappointed in him · a girl who has won an argument and wishes she hadn't · a boy whose twin gets all his birthday cards · a woman who has been waving to the wrong neighbour for six years and can't stop now.
+The presenter must first show that he has **understood** (*So what you're saying is…*), then ask one question, and only then give advice (*Have you tried…? / What if you…? / If I were you…*).
+
+## The running order
+Thirty minutes, planned to the second. Table pack 7 has the form. Include something for the **shy caller**. They know now, or nearly know, that someone is asking them not to stop. How can you answer a shy person on air without frightening her away? This is a wonderful conversation. Give it time.
+:::words
+advert | something that tries to make you buy
+useless | with no use
+presenter | the person who speaks on a programme
+advice | what someone thinks you should do
+disappointed | sad because something wasn't as good as you hoped
+running order | the plan of a programme, minute by minute
+terms and conditions | the rules of an agreement
+wave | move your hand to say hello
+:::
+
+@@A 7 | Night 7 · Things nobody needs
+## My advert
+Object: ____________________. Thirty seconds, about 70 words, and everything must be true.
+:::lines 8
+## The phone-in
+| Caller | What's the real problem? | My question | My advice |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+- *So what you're saying is… / Let me see whether I've understood. / Have you tried …ing? / What's the worst that could happen if…?*
+## For the last show
+**What do we say to the caller of 3:07?** We mustn't frighten her away. My version, sixty words:
+:::lines 7
+
+@@B 7 | Night 7 · Things nobody needs
+## My advert
+Object: ____________________. Thirty seconds, about 70 words, and everything must be true.
+:::lines 8
+## The phone-in
+| Caller | What's the real problem? | My question | My advice |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+- *So what you're saying is… / Let me see whether I've understood. / Have you tried …ing? / What's the worst that could happen if…?*
+## For the last show
+**What do we say to the caller of 3:07?** We mustn't frighten her away. My version, sixty words:
+:::lines 7
+
+@@S 7 | For sale, and the last show
+:::cards 3 54pt
+A teapot made of chocolate
+---
+An umbrella with holes, "for people who like rain"
+---
+A clock that shows only yesterday's time
+---
+One left shoe
+---
+A book with no last page
+---
+Invisible paint
+---
+An alarm that rings when nothing is wrong
+---
+A map of a town that has moved
+---
+Silent bells
+:::
+## Running order · Radio Nowhere, the last show · 30:00
+| Starts at | Item | Who | Length |
+|---|---|---|---|
+| 0:00 | Opening | | 1:00 |
+| | News | | |
+| | | | |
+| | | | |
+| | Our play | recorded | |
+| | | | |
+| | Advert | | 0:30 |
+| | A message for one listener | | |
+| 29:00 | Last words | | 1:00 |
+
+@@T 8 | Night 8 · On air
+| Minutes | What happens |
+|---|---|
+| 20 | Set up, sound check, last rehearsal of the opening |
+| 30 | **LIVE.** You don't stop, whatever happens |
+| 15 | **Listen back** to five minutes of tonight and thirty seconds of Night 1 |
+| 20 | **A letter to the owners** |
+| 5 | The keys |
+
+## Live
+Invite a real audience if you can: parents in the next room listening through a door or a call. During the show, hand them **one breaking news slip** that you've written about their real town. At a moment of your choosing, phone.
+:::say
+Good evening. It's seven minutes past three. Could you play *Keep the Lights On*, please? Track four.
+:::
+Wait. If they answer her directly, gently, or read out the message, she stays on the line:
+:::say
+You counted. Nobody has counted since 1974. My name is Nora. I started that station in a garden shed, with a car battery and one record. I'm ninety-one, and I don't sleep much. They told you that nobody listens. I've heard every single night. You used to swallow the ends of your words. You don't any more. Well. That's all. I only wanted to say it before… oh, you know what I wanted to say.
+:::
+Let them talk to her. Improvise: she's funny about the past and curious about them. If they never solved the code, she simply hangs up, and you tell them afterwards what the letters were. That's a powerful ending as well.
+
+## A letter to the owners
+150 words. Persuade them to keep the station open. It must contain a **number**, a **story** and a **quotation**. You reply next time, in writing, as the owners. (Suggested: one more year.)
+
+Send the recording to the grandparents.
+:::words
+rehearsal | practice before a show
+improvise | make something up at that moment
+audience | the people who listen or watch
+swallow | make something go down your throat
+curious | wanting to know
+shed | a small wooden building in a garden
+quotation | someone's exact words
+proud | feeling pleased about something you did
+:::
+
+@@A 8 | Night 8 · On air
+## My notes for tonight (key words, large letters)
+:::space 75mm
+## If something goes wrong
+- *We seem to have lost… Let's move on to… / While we wait, let me tell you about… / Sorry about that. As I was saying, …*
+## Listening back
+One thing I do now that I didn't do on Night 1:
+:::lines 2
+One thing that I'd say differently:
+:::lines 2
+## A letter to the owners
+150 words. A number, a story and a quotation.
+:::lines 14
+
+@@B 8 | Night 8 · On air
+## My notes for tonight (key words, large letters)
+:::space 75mm
+## If something goes wrong
+- *We seem to have lost… Let's move on to… / While we wait, let me tell you about… / Sorry about that. As I was saying, …*
+## Listening back
+One thing I do now that I didn't do on Night 1:
+:::lines 2
+One thing that I'd say differently:
+:::lines 2
+## A letter to the owners
+150 words. A number, a story and a quotation.
+:::lines 14

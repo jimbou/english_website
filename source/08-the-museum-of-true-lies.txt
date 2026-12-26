@@ -1,0 +1,632 @@
+@num: 8
+@title: The Museum of True Lies
+@tagline: You're opening a museum. Every object in it has an amazing story. Some of the stories are true, and some of them you made up. Your visitors must leave with one question in their heads: how would I know?
+@color: #8a5a00
+@@T 0 | Before you start: a museum that lies honestly
+For seven sessions the boys collect amazing true stories, take apart famous fakes and learn how false information grows. In the eighth they open a real exhibition in your home or classroom: about ten objects, each with a label. **Three labels are lies.** Visitors vote, and at the exit everything is revealed.
+
+:::key The one rule of the house
+**Every lie is revealed on the same day, to everybody who heard it.** We lie in order to show how lying works. Nobody loses money, nobody is frightened, nobody real is insulted. If a lie can't be revealed at the exit, it doesn't get in.
+:::
+| | Session | Main task | Language |
+|---|---|---|---|
+| 1 | Two truths from history | persuade him of a true thing he won't believe | past passive, reacting |
+| 2 | True, but | how honest numbers lie | fractions, *of*, comparison |
+| 3 | Spaghetti and a chess machine | two real hoaxes, retold | retelling, *made people believe* |
+| 4 | Who copied whom? | the family tree of a rumour | *according to, claim, leave out* |
+| 5 | The thing on the shelf | a family story, from Chinese into English | interviewing, translating |
+| 6 | The perfect detail | write the labels, true and false | museum style, participles |
+| 7 | Putting it on the wall | build, audio guide, catalogue | editing, instructions |
+| 8 | Opening night | real visitors, votes, reveal | speaking to an audience |
+
+**Homework before Session 5:** each boy asks someone at home (the older the better) about one object with a story. In Chinese, ten minutes, recorded if possible.
+All the "true" stories in this pack are real and well documented. The boys should still check two of them for themselves in Session 4; that's the point.
+
+@@T 1 | Two truths from history
+| Minutes | What happens |
+|---|---|
+| 5 | **The two-minute room.** You tell them one true and one false thing about yourself |
+| 40 | **Three labels each.** Two rounds |
+| 15 | **Why did you believe that?** |
+| 20 | **Yes, but how do they know?** Questions a good visitor asks |
+| 10 | Slip Auction |
+
+## Three labels each
+Each has three museum labels. **Two are true, one was invented for this book**, and he knows which. He chooses one, reads it silently, puts the paper down and **tells** the story in his own words. The partner may ask five questions and then votes *true* or *false*, with a percentage. Tell all three. The goal is that he gets it wrong, also with the true ones: a true story told badly sounds like a lie.
+:::key
+**A:** The Emu War – **true** (Australia, 1932). The cube – **true** (wombats). The backward clocks of Ebersau – **false** (there's no such law and no such town).
+**B:** Mike the chicken – **true** (Colorado, 1945–47). The Great Molasses Flood – **true** (Boston, 1919; 21 people died). The silent opera – **false** (invented).
+:::
+## Why did you believe that?
+Write their reasons on a sheet and sort them: *It had a number in it. You looked at me. It was funny. I'd heard something like it before. There was a name.* None of these is evidence. Keep the sheet: it's the recipe for Session 6.
+
+## Yes, but how do they know?
+Together, ten questions that work for any amazing story: *Who counted? Who was there? Who wrote it down first, and when? What would we see today if it were true?*
+:::words
+label | the small text next to an object in a museum
+exhibit / exhibition | one object shown / the whole show
+hoax | a trick that makes many people believe something false
+convince | make someone believe
+plausible | that could be true
+incredible | very hard to believe
+reveal | show something that was hidden
+record (n) | written information about the past
+:::
+
+@@A 1 | Two truths from history
+Two of these labels are true. **One is a lie**, and only you know which. Choose one, read it silently, put the paper down, and **tell** it. Your partner has five questions. Try to make him wrong every time.
+:::doc EXHIBIT · A soldier's helmet with a feather
+In 1932 the Australian army went to war against birds. After their breeding season, about 20,000 emus had walked into the farms of Western Australia and were eating the wheat. The government sent soldiers with two machine guns. The emus split into small groups and ran in all directions, at 50 kilometres an hour. After about a month the soldiers went home. The emus stayed. **(True)**
+:::
+:::doc EXHIBIT · A small brown cube
+This is the dropping of a wombat, an animal from Australia. Wombats are the only animals known to produce cubes. Scientists studied how a round body can make a thing with corners and found the answer in the last part of the intestine, whose walls stretch more in some places than in others. Wombats leave the cubes on rocks to mark their territory. Cubes don't roll away. **(True)**
+:::
+:::doc EXHIBIT · A clock with its numbers in reverse
+In 1742 the clockmaker of Ebersau, in the Swiss mountains, lost a legal case against his own town. In revenge he built the new church clock so that it ran backwards. The council couldn't afford another, so it passed a law which made backward time official. Trains still have to print two timetables for Ebersau. The law was cancelled in 1911, but the clock was never turned. **(False: invented for this book)**
+:::
+## Was he telling the truth?
+| His story | My vote, and how sure (%) | What made me believe it, or not |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+## Questions for any amazing story
+:::lines 6
+
+@@B 1 | Two truths from history
+Two of these labels are true. **One is a lie**, and only you know which. Choose one, read it silently, put the paper down, and **tell** it. Your partner has five questions. Try to make him wrong every time.
+:::doc EXHIBIT · A chicken made of wood, without a head
+In September 1945 a farmer in Colorado, Lloyd Olsen, cut off a chicken's head for dinner. The chicken didn't die. The cut had missed part of the brain and one ear. Olsen fed it with milk and small grains, straight into its neck. Mike the Headless Chicken travelled round America, people paid to see him, and he put on weight. He lived for eighteen months. **(True)**
+:::
+:::doc EXHIBIT · A jar of something black
+On 15 January 1919 a tank burst in Boston. It held more than eight million litres of molasses, a thick, sweet, black syrup. A wave several metres high ran through the streets, perhaps at 55 kilometres an hour. It knocked over buildings and killed twenty-one people. The cleaning took weeks, and for years afterwards people said that on hot days you could still smell it. **(True)**
+:::
+:::doc EXHIBIT · A ticket to a silent opera
+In 1887 a rich Belgian, Baron van Hoeck, was told by his doctor that music was bad for his heart. He loved opera, so he paid for a complete performance in which nobody made a sound. Sixty singers opened and closed their mouths for three hours. The critics wrote that the second act was too loud. This ticket is one of only four that were sold. **(False: invented for this book)**
+:::
+## Was he telling the truth?
+| His story | My vote, and how sure (%) | What made me believe it, or not |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+## Questions for any amazing story
+:::lines 5
+
+@@T 2 | True, but
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 40 | **Eight honest lies.** Every number is true. What's wrong? |
+| 25 | **Two graphs from one table** |
+| 15 | **The advertisement and the letter** |
+| 5 | Slip Auction, three slips |
+
+## Eight honest lies
+Table pack 2. A reads a card aloud **as an excited salesman**; B is the person who says "True, but…". Then change.
+:::keyflow
+1 *Accidents have doubled*: from one to two. Double of what? · 2 *The average pocket money is 50*: five children get 10, 10, 10, 20 and 200. The average is 50, and nobody gets 50. · 3 *Nine out of ten*: ten people, chosen by whom? · 4 *Ice cream and drowning*: both rise in summer. Together isn't because. · 5 *Old houses are better built*: the bad ones have fallen down. · 6 *97% fat-free* = 3% fat. · 7 *People who sleep in hospital are more often ill*: cause the wrong way round. · 8 *Up to 70% off*: one sock.
+:::
+## Two graphs from one table
+Each draws **two** graphs of the same six numbers: one that looks like a rocket and one that looks like a sleeping dog. Everything must be correct. (The trick: where the vertical axis begins. From 98 to 106, or from 0 to 200?) Then each presents one of them to the "board of directors" (you) with a straight face.
+Language: *rise, fall, remain stable, sharply, slightly, by 3 / to 105*. (*It rose **by** five **to** 105.*)
+
+## The advertisement and the letter
+A writes a 60-word advert using only true facts about something ordinary (tap water, a stone). B writes the angry, polite letter: *Your statement that… is correct. However, it gives the impression that…* Then the other way round.
+:::words
+average | the total divided by how many there are
+double | become twice as big
+percentage | a number out of a hundred
+impression | the idea you get from something
+misleading | making you believe something wrong
+sharply / slightly | a lot / a little
+axis | the line at the side or bottom of a graph
+cause | the thing that makes something happen
+:::
+
+@@A 2 | True, but
+## Two graphs from one table
+The shop *Cloudy Shoes* sold this many pairs:
+| January | February | March | April | May | June |
+|---|---|---|---|---|---|
+| 100 | 102 | 101 | 104 | 103 | 105 |
+Draw it twice. Every point must be correct. **Graph 1** must look like a rocket. **Graph 2** must look like a sleeping dog.
+:::space 62mm
+How did you do it? Two sentences, using *by* and *to*:
+:::lines 3
+## The advertisement
+Sell **tap water**, using only true facts. 60 words. It must sound like the invention of the century.
+:::lines 7
+## The polite, angry letter
+Answer your partner's advert. *Your statement that … is correct. However, it gives the impression that…* 80 words.
+:::lines 8
+
+@@B 2 | True, but
+## Two graphs from one table
+The lake at Upper Mallow had this temperature in July:
+| Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
+|---|---|---|---|---|---|
+| 19.0 | 19.2 | 19.1 | 19.4 | 19.3 | 19.5 |
+Draw it twice. Every point must be correct. **Graph 1** must look like a rocket. **Graph 2** must look like a sleeping dog.
+:::space 62mm
+How did you do it? Two sentences, using *by* and *to*:
+:::lines 3
+## The advertisement
+Sell **an ordinary stone**, using only true facts. 60 words. It must sound like the invention of the century.
+:::lines 7
+## The polite, angry letter
+Answer your partner's advert. *Your statement that … is correct. However, it gives the impression that…* 80 words.
+:::lines 8
+
+@@S 2 | Eight honest lies
+Every number here is **true**. One of you is an excited salesman. The other one says, "True, but…"
+:::cards 2 100pt
+### 1
+"Accidents on this street have **doubled** since the new shop opened!"
+*(Last year there was one.)*
+---
+### 2
+"The average pocket money in our group is **50 a week**, so I should get 50 as well!"
+*(10, 10, 10, 20, 200)*
+---
+### 3
+"**Nine out of ten** people loved our new soup!"
+---
+### 4
+"When more ice cream is sold, more people drown. **Ice cream is dangerous.**"
+---
+### 5
+"Look at the houses from 1700! They're all beautiful and strong. **In those days people knew how to build.**"
+---
+### 6
+"Our cream is **97% fat-free!**"
+---
+### 7
+"People who sleep in a hospital are ill much more often than people who sleep at home. **Stay away from hospitals.**"
+---
+### 8
+"Sale! **Up to 70% off** everything!"
+:::
+
+@@T 3 | Spaghetti and a chess machine
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | Read, close, **retell** two true hoaxes |
+| 20 | **The recipe.** What did both need in order to work? |
+| 35 | **Your own harmless hoax.** Plan it and test it on each other |
+| 10 | **Would it be all right if…?** The ethics round |
+| 5 | Slip Auction, three slips |
+
+## Retell
+A has the spaghetti harvest, B has the chess machine. Each tells it *twice*: once so that it's believable, and once so that the trick is clear. The listener then repeats it back, and the owner corrects facts only.
+
+## The recipe
+:::key What both have in common
+A trusted face (a famous reporter; an empress's engineer) · real details around one false thing · something the audience **doesn't know much about** (spaghetti; machines) · something they'd **like** to be true · no easy way to check at once · somebody inside who keeps quiet.
+:::
+Compare with their own list from Session 1.
+
+## Your own harmless hoax
+Something that will be believed for **five minutes** by a parent or friend, and then revealed. They fill in the plan, then test it on you. (*There's a new school rule about blue socks. · This apple is from a tree that's 400 years old.*)
+
+## Would it be all right if…?
+Quick answers, then reasons: *…if you told your sister that you'd eaten her cake, when you hadn't? …if a newspaper invented a story on 1 April? On 2 April? …if a doctor said, "This won't hurt"? …if a museum showed a copy and didn't say so?*
+:::words
+harvest | collect crops from a field or tree
+broadcast (n) | a radio or television programme
+clockwork | a machine with wheels and springs, like in a clock
+opponent | the person you play against
+trick | something done to fool people
+fool (v) | make someone believe something false
+candle | a stick of wax that gives light
+respected | admired and trusted
+:::
+
+@@A 3 | Spaghetti and a chess machine
+A true story. Read it twice. You'll have to tell it **without** the paper.
+:::docflow THE SPAGHETTI HARVEST
+On 1 April 1957 the BBC, the most trusted television station in Britain, showed a three-minute film in *Panorama*, its most serious programme. It showed a family in the south of Switzerland, picking long strings of spaghetti from trees and putting them into baskets to dry in the sun. It had been a mild winter, the voice explained, and the terrible "spaghetti beetle" had almost disappeared, so the harvest was excellent.
+The voice belonged to Richard Dimbleby, whom everybody in the country knew and respected. He sounded exactly as he always did. The idea had come from a cameraman, whose teacher used to tell his class that they were stupid enough to believe that spaghetti grew on trees.
+In 1957 spaghetti was unusual in Britain; many people had only seen it in tins. About eight million people were watching. Afterwards hundreds of them phoned. Some were angry that a serious programme had made a joke. Others wanted to know where they could buy a spaghetti tree. According to one report, they were told to "place a sprig of spaghetti in a tin of tomato sauce and hope for the best". (A sprig is a small branch.)
+:::
+## The recipe for a hoax
+What did both stories need in order to work?
+:::lines 6
+## Our harmless hoax
+| | |
+|---|---|
+| Who will believe it, for five minutes? | |
+| The one false thing | |
+| Three true things around it | |
+| Who says it, and in what voice? | |
+| Why would they *like* it to be true? | |
+| How and when do we tell the truth? | |
+
+@@B 3 | Spaghetti and a chess machine
+A true story. Read it twice. You'll have to tell it **without** the paper.
+:::docflow THE TURK
+In 1770 an engineer called Wolfgang von Kempelen showed a new machine to the Empress Maria Theresa in Vienna. A life-sized wooden man in Turkish clothes sat behind a large box with a chessboard on it. Before every game Kempelen opened the doors of the box, one after another, and held a candle behind them. The audience could see wheels, springs and empty space. Then he closed them and turned a key. The wooden man lifted his arm and played chess, and he nearly always won.
+For more than eighty years "the Turk" travelled through Europe and America. Among the people who played against it were Benjamin Franklin and Napoleon, who is said to have tried to cheat. Many clever people wrote books that explained how the machine could think.
+It couldn't. Inside the box there was a man, an excellent chess player. He sat on a seat that slid from one side to the other, so that whichever door was opened, he was behind a different one. He worked by the light of a candle, and the smoke went out through the wooden man's hat. Many players knew the secret over the years, and for a very long time none of them told. The machine was destroyed by a fire in 1854.
+:::
+## The recipe for a hoax
+What did both stories need in order to work?
+:::lines 6
+## Our harmless hoax
+| | |
+|---|---|
+| Who will believe it, for five minutes? | |
+| The one false thing | |
+| Three true things around it | |
+| Who says it, and in what voice? | |
+| Why would they *like* it to be true? | |
+| How and when do we tell the truth? | |
+
+@@T 4 | Who copied whom?
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 45 | **The family tree of a rumour.** Eight texts, no dates |
+| 15 | **Check something real** |
+| 20 | **The correction** |
+| 5 | Slip Auction, three slips |
+
+## The family tree
+Eight texts about a fountain. Each boy has four. Nobody wrote down the dates. **Mistakes are passed on like red hair:** if two texts share the same mistake, they're family. They must draw the tree: which text came first, and who copied whom? They'll have to read tiny details aloud to each other again and again (*pupils* or *children*? *May* or *March*?).
+:::key
+**P → K → R → S** and **K → M → T → W**, and **X** has two parents: **S and W**.
+P (class notice) is the original: it's the only one with the seven who *didn't* grow. K leaves them out. R copies K, but writes *March* and *three centimetres*. S copies R and sells bottles. M copies K, turns 3 of 10 into 30%, *pupils* into *children* and adds "a study". T copies M: "scientists". W copies T, but changes "30% of children grow taller" into "children grow 30% taller", and "scientists" into "doctors". X mixes W's 30% with S's March, three centimetres and bottles.
+:::
+A way in: "Which text knows something that none of the others knows?" (P. You can lose a detail when you copy, but you can't get it back.)
+Then: *At which step did it stop being true?* There's no single step. Every writer changed only a little.
+
+## Check something real
+Each picks one "true" exhibit from Session 1 or 3 and has ten minutes to find **two independent sources**. Independent means: they didn't copy each other. Online, with you. Discuss how one could even know that.
+
+## The correction
+Magazine W has to print a correction. 60–80 words: honest, clear, and *not* repeating the false headline as its first line. Why does nobody share corrections?
+:::words
+source | where information first came from
+copy | write the same thing again
+leave out | not include
+study (n) | a piece of scientific research
+fountain | a place where water comes up out of the ground
+according to | as (someone) says
+independent | not connected with each other
+correction | a text that puts a mistake right
+:::
+
+@@A 4 | Who copied whom?
+Eight texts tell the story of a fountain. They were copied from each other, and each copier changed something. Nobody wrote a date. **Texts that share a mistake are family.** You have four of them. Read tiny details to each other; don't show the paper.
+:::cards 1 60pt
+**Text K** · *Town newspaper.* Three out of ten pupils who drank from the old fountain every day in May grew by a centimetre.
+---
+**Text W** · *Magazine cover.* DOCTORS: THE OLD FOUNTAIN MAKES CHILDREN 30% TALLER!
+---
+**Text S** · *A shop window.* In March, three out of ten pupils who drank from the old fountain grew by three centimetres. Fountain water, now in bottles, £4.
+---
+**Text M** · *A website.* Thirty per cent of children who drank from the old fountain every day in May grew by a centimetre, a study shows.
+:::
+## The family tree
+Which text is the grandparent? Who copied whom? **One text has two parents.** Draw it.
+:::space 58mm
+- *K can't come from … because … / Both … and … say "…", so… / Whoever wrote … must have read …*
+**At which step did the story stop being true?**
+:::lines 3
+## The correction
+Magazine W has to print a correction. 60–80 words. Be honest and clear, and don't begin by repeating the false headline.
+:::lines 8
+
+@@B 4 | Who copied whom?
+Eight texts tell the story of a fountain. They were copied from each other, and each copier changed something. Nobody wrote a date. **Texts that share a mistake are family.** You have four of them. Read tiny details to each other; don't show the paper.
+:::cards 1 60pt
+**Text T** · *Television, 20 seconds.* Scientists say that the water of an old fountain makes thirty per cent of children taller.
+---
+**Text P** · *Notice on a classroom door.* For our project, ten pupils drank from the old fountain every day in May. Three of them grew by a centimetre. The other seven didn't. We didn't measure anybody who drank normal water. *Class 5C*
+---
+**Text X** · *A message that your aunt sends you.* It's true!! Doctors say it!! 30% taller, three centimetres in March, my friend bought twelve bottles
+---
+**Text R** · *A blog.* Did you know? Three out of ten pupils who drank from the old fountain every day in March grew by three centimetres.
+:::
+## The family tree
+Which text is the grandparent? Who copied whom? **One text has two parents.** Draw it.
+:::space 58mm
+- *T can't come from … because … / Both … and … say "…", so… / Whoever wrote … must have read …*
+**At which step did the story stop being true?**
+:::lines 3
+## The correction
+Magazine W has to print a correction. 60–80 words. Be honest and clear, and don't begin by repeating the false headline.
+:::lines 8
+
+@@T 5 | The thing on the shelf
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 10 | **Put it on the table.** No explanation yet; the other one guesses |
+| 20 | **Interview the owner** |
+| 15 | **Untranslatable.** What does the Chinese say that English doesn't? |
+| 30 | **The story of a thing.** Writing |
+| 10 | Read aloud. The other one asks one question that improves it |
+
+They bring an object from home (or a photo) with a story they got from a parent or grandparent. The interview was in Chinese; everything today is in English. This is the only session about their own families, and usually it's the one that they remember.
+
+## Interview the owner
+The partner asks. At least six questions, and at least three about things that you could **touch, smell or hear**. *Who held it? Where was it kept? What did it sound like when…? Who doesn't like this story?*
+
+## Untranslatable
+Each picks two expressions that the storyteller used and that are hard to say in English: a proverb, a family nickname, the name of a dish, a word for a relative (*biǎogē, wàipó*). Three solutions for each: **keep** the Chinese word and explain it · **describe** it · **replace** it with something English. Which is best here? There's no correct answer, and professional translators argue about it every day.
+
+## The story of a thing
+150–180 words, for the museum. True. First sentence about the **object**, not about history. Past perfect for what had happened before.
+:::words
+object | a thing
+belong | be somebody's property
+inherit | get something from a relative who has died
+nickname | an informal name for someone
+proverb | a short, well-known, wise sentence
+worn | old and thin from use
+souvenir | a thing you keep to remember a place
+ordinary | not special
+:::
+
+@@A 5 | The thing on the shelf
+## My object
+Don't explain it yet. Let your partner look, hold it and guess.
+What the storyteller at home told me (key words, in any language):
+:::space 38mm
+## Questions for his object
+Six questions. Three of them about something that you can touch, smell or hear.
+:::lines 7
+## Two things that English can't say
+| What was said in Chinese | Keep it and explain | Describe it | Replace it |
+|---|---|---|---|
+| | | | |
+| | | | |
+## The story of a thing
+150–180 words. It's true. Begin with the object.
+:::lines 16
+
+@@B 5 | The thing on the shelf
+## My object
+Don't explain it yet. Let your partner look, hold it and guess.
+What the storyteller at home told me (key words, in any language):
+:::space 38mm
+## Questions for his object
+Six questions. Three of them about something that you can touch, smell or hear.
+:::lines 7
+## Two things that English can't say
+| What was said in Chinese | Keep it and explain | Describe it | Replace it |
+|---|---|---|---|
+| | | | |
+| | | | |
+## The story of a thing
+150–180 words. It's true. Begin with the object.
+:::lines 16
+
+@@T 6 | The perfect detail
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 20 | **Label surgery.** From 120 words to 60 |
+| 15 | **Too good to be true.** Three false labels: which one works, and why? |
+| 45 | **Write six labels:** four true, two false (the third lie is written together) |
+| 5 | Secret vote |
+
+## Label surgery
+Museum labels have about 60 words. Why? (People are standing up.) Table pack 6 has a bad label of 120 words. Cut it to 60 **without losing one fact that matters**. Tools: *which was made → made · people who lived there → locals · because of the fact that → because*. This is reduced relative clauses, learned with scissors.
+
+## Too good to be true
+Table pack 6: three false labels about the same spoon.
+:::key
+Label 1 is too big: a king, gold, magic, no date. Label 2 is empty: "very old and interesting". Label 3 works: a small, slightly embarrassing detail, a date that isn't round, something unknown ("we don't know why"). **A good lie admits that it doesn't know something.** So does a good truth.
+:::
+## Write six labels
+True ones: their two family objects, plus true stories that they've checked. False ones: about real objects lying around the house. All must have the **same style**, or visitors will find the lies by the English. So they have to edit each other's grammar very seriously: a mistake in a label gives the game away.
+:::words
+cut | make shorter
+detail | a small fact
+suspicious | making you think something is wrong
+embarrassing | making you feel silly in front of others
+approximately | about, not exactly
+unknown | that nobody knows
+made of | built from (a material)
+donate | give to a museum or charity
+:::
+
+@@A 6 | The perfect detail
+## Label surgery
+My version of the bad label, in 60 words:
+:::lines 8
+## My labels
+About 60 words each, all in the same style. **True:** my family object, and one true story that I've checked.
+:::lines 16
+**False:** an ordinary object from this house. One small, strange detail. One thing that "we don't know".
+:::lines 8
+## Editor's check (for my partner's labels)
+A mistake in the English will show visitors which one is the lie. Look for: *a / the · past endings · plural -s · by / in / on with dates*.
+:::lines 5
+
+@@B 6 | The perfect detail
+## Label surgery
+My version of the bad label, in 60 words:
+:::lines 8
+## My labels
+About 60 words each, all in the same style. **True:** my family object, and one true story that I've checked.
+:::lines 16
+**False:** an ordinary object from this house. One small, strange detail. One thing that "we don't know".
+:::lines 8
+## Editor's check (for my partner's labels)
+A mistake in the English will show visitors which one is the lie. Look for: *a / the · past endings · plural -s · by / in / on with dates*.
+:::lines 5
+
+@@S 6 | Labels
+**Label surgery.** This label has about 120 words. Cut it to 60 without losing any fact that matters.
+:::doc OLD UMBRELLA
+This umbrella, which you can see here in front of you, is an umbrella that was made in the year 1908 in the city of Paris, which is in France. It was made by a man who was called Émile Roux, who was a person who made umbrellas. It is made out of silk, and the handle, which is made out of wood, has the shape of a duck. The umbrella was found on a train by a woman who was cleaning the train. Because of the fact that nobody came to collect the umbrella, she kept it for a period of fifty years, and during those fifty years she never opened it a single time, because she believed that opening it would bring her bad luck.
+:::
+**Too good to be true.** Three false labels for the same spoon. Which one would you believe? Why?
+:::cards 1 60pt
+### Label 1
+This golden spoon belonged to the greatest king in the world. Whoever eats with it becomes a genius. Millions of people have tried to steal it.
+---
+### Label 2
+Old spoon. It is very old and interesting. Many people used it in the past. It is from history.
+---
+### Label 3
+Tin spoon, bent, from the kitchen of a school in Leeds, about 1923. Its handle has thirty-one small cuts. The cook, Mrs Abbot, said that a pupil had made one for every day on which there was soup. We don't know why he stopped.
+:::
+
+@@T 7 | Putting it on the wall
+| Minutes | What happens |
+|---|---|
+| 10 | **The order of things.** Where do the lies go? |
+| 20 | **Labels, final version** on card: the seven from Session 6, plus three more true stories from Sessions 1 and 3 |
+| 30 | **The audio guide.** Record one minute for each of six objects |
+| 20 | **The first wall.** The text at the entrance |
+| 10 | Rehearse the tour with you as a difficult visitor |
+
+## The order of things
+Ten objects on the table, all arguments allowed: *We should put the wombat first, because after that they'll believe anything. · If the lie is next to the family object, they won't dare to doubt it.* This is real curating, and it's pure persuasion.
+
+## The audio guide
+Not the label read aloud. A person who's talking to one visitor: *Come a bit closer. Do you see the cut on the left?* One takes objects 1–3, the other 4–6. Make QR codes if you like, or just leave a phone next to each object.
+
+## The first wall
+80–100 words, together. Name of the museum, what it is, how many labels are lying (say it honestly: *three*), what the visitor should do. Tone: welcoming, a little dangerous.
+
+**Difficult visitor (you):** *Which one is false? Just tell me. · My uncle has one of these. · Is this the toilet?*
+:::words
+entrance / exit | the way in / the way out
+tour | a visit with a guide
+catalogue | a book that lists everything in an exhibition
+curate | choose and arrange objects for a museum
+arrange | put in a certain order
+audio guide | a recording that tells visitors about objects
+welcome | say hello to people who arrive
+display | show for people to look at
+:::
+
+@@A 7 | Putting it on the wall
+## The order of things
+| Number | Object | True? | Why here? |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+## Audio guide, objects 1–3
+One minute each. You're talking to **one** person. *Come closer… / If you look carefully at… / What you can't see is…*
+:::lines 16
+## The first wall (written together, 80–100 words)
+:::lines 9
+
+@@B 7 | Putting it on the wall
+## The order of things
+| Number | Object | True? | Why here? |
+|---|---|---|---|
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
+| 10 | | | |
+## Audio guide, objects 4–6
+One minute each. You're talking to **one** person. *Come closer… / If you look carefully at… / What you can't see is…*
+:::lines 16
+## The first wall (written together, 80–100 words)
+:::lines 9
+
+@@T 8 | Opening night
+| Minutes | What happens |
+|---|---|
+| 15 | Last preparations. Tickets, voting cards, a ribbon |
+| 45 | **Visitors.** Tours, questions, votes |
+| 10 | **The reveal,** by the exit |
+| 20 | **What did we learn about people?** Report |
+
+Invite as many people as you can. If only parents come, do it twice, once in English and once with one boy interpreting. If nobody can come, open the museum by video call, or let each boy guide you as three different visitors: a professor, a child, and somebody who believes everything.
+**The opening speech:** one minute each, no paper.
+**The reveal** is a performance: *Ladies and gentlemen, number four…* pause … *is a lie.* Thank the visitors who doubted, and explain which detail caught the others.
+
+## The report
+Count the votes. Then 150 words: *Which lie worked best and why? Which **truth** did nobody believe? What will you do the next time somebody sends you something amazing?* Use the language of Session 2: *seven out of nine, the majority, only one person*.
+:::words
+ribbon | a long thin piece of cloth
+vote | show your choice
+audience | the people who watch or listen
+doubt (v) | not feel sure that something is true
+fall for | be fooled by
+evidence | facts that show something is true
+applause | when people clap
+sceptical | not believing things too easily
+:::
+
+@@A 8 | Opening night
+## My speech (key words only)
+:::space 28mm
+## Votes
+| Object | "True" votes | "False" votes | What is it really? |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+## Report: what did we learn about people?
+150 words. Which lie worked best? Which truth did nobody believe? What will you do the next time someone sends you something amazing?
+:::lines 15
+
+@@B 8 | Opening night
+## My speech (key words only)
+:::space 28mm
+## Votes
+| Object | "True" votes | "False" votes | What is it really? |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+## Report: what did we learn about people?
+150 words. Which lie worked best? Which truth did nobody believe? What will you do the next time someone sends you something amazing?
+:::lines 15
+
+@@S 8 | Voting cards
+:::cards 3 120pt
+### The Museum of True Lies
+**Three labels are lying.** I think it's numbers:
+____  ____  ____
+How sure am I? ____ %
+I doubted because…
+---
+### The Museum of True Lies
+**Three labels are lying.** I think it's numbers:
+____  ____  ____
+How sure am I? ____ %
+I doubted because…
+---
+### The Museum of True Lies
+**Three labels are lying.** I think it's numbers:
+____  ____  ____
+How sure am I? ____ %
+I doubted because…
+---
+### The Museum of True Lies
+**Three labels are lying.** I think it's numbers:
+____  ____  ____
+How sure am I? ____ %
+I doubted because…
+---
+### The Museum of True Lies
+**Three labels are lying.** I think it's numbers:
+____  ____  ____
+How sure am I? ____ %
+I doubted because…
+---
+### The Museum of True Lies
+**Three labels are lying.** I think it's numbers:
+____  ____  ____
+How sure am I? ____ %
+I doubted because…
+:::

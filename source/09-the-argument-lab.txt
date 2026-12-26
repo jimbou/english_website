@@ -1,0 +1,642 @@
+@num: 9
+@title: The Argument Lab
+@tagline: Two rival scientists share one kitchen table. Each has a theory. Only one of them can be right, and the table doesn't care who shouts louder.
+@color: #1f5aa6
+@@T 0 | Before you start: how to run a rivalry
+In every session there's **one question that can be answered on a table**. Player A and Player B each receive a **theory** that they have to defend, whether they like it or not. They bet, they test, one of them loses, and then comes the real work: explaining on paper *what happened*, *how sure we are* and *what else it might mean*.
+
+:::key The lab rules
+1. **Bet first.** Nobody touches anything before both predictions are written in numbers.
+2. **Change one thing at a time.**
+3. **Three times or it didn't happen.**
+4. **You may attack the theory, never the scientist.** (*Your theory can't explain why…*, not *You're stupid.*)
+5. Whoever loses the bet writes the first sentence of the report. It begins: *I was wrong about…* Say often that this is the most useful sentence in science.
+:::
+**The bank.** Each scientist has 100 coins at the start of the campaign and bets 5 to 30 in each session. Keep the balance on the wall.
+
+| | Question | Table work | Language |
+|---|---|---|---|
+| 1 | Does paper want to fall? | paper spinners | *the longer…, the slower…* |
+| 2 | How strong is nothing? | bridges from two sheets of paper | comparison, negotiating |
+| 3 | Is your brain lying to you? | tricks for eyes, nose and hands | *it feels as if*, *seem* |
+| 4 | What does a swing care about? | pendulums | conditionals, fair tests |
+| 5 | Why doesn't a ship sink? | foil boats | cause, *because of / due to* |
+| 6 | Is your mother a good experiment? | testing people | questions, instructions, ethics |
+| 7 | How long can you take to ring a bell? | a chain-reaction machine | passive, sequence |
+| 8 | Does anybody believe you? | the conference | presenting, answering critics |
+
+**You need, all together:** paper, scissors, tape, paper clips, string, coins (about 60), kitchen foil, a bowl of water, three cups, an apple and a pear, a few spoons, dominoes or books, coloured pens, a big and a small box, a marble, a bell, a phone timer. Nothing here is dangerous. An adult should do any cutting with a knife.
+
+@@T 1 | Does paper want to fall?
+| Minutes | What happens |
+|---|---|
+| 10 | **Two pieces of paper.** One flat, one crumpled: which one lands first? Why? |
+| 20 | **Build the spinner.** Half the instructions each |
+| 30 | **Bet and test** |
+| 20 | **The law:** *the longer…, the slower…* and a first lab report |
+| 10 | Slip Auction |
+
+## Build the spinner
+A has steps 1, 3, 5; B has steps 2, 4, 6. There's no picture. If it falls like a stone, somebody misread something.
+:::key
+The strip of paper has two wings (folded in opposite directions) and a heavy stem with a clip. It spins like a falling seed. **Longer wings → slower.** **More clips → faster.** So Player A's theory ("wings decide") and Player B's ("weight decides") are **both right**, which is annoying for everybody. The argument becomes: which of them changes the time *more*? They must design that test themselves.
+:::
+Drop from the same height (a chair and an adult's hand), three times each, and take the middle value. When they change wings **and** clips at the same time, ask innocently: "So which of the two was it?"
+
+## The law
+*The longer the wings are, the more slowly it falls.* Three laws from the experiment and two from life (*The later I go to bed, the…*).
+**First lab report**, four parts: Question · What we did (past simple) · What happened · What we still don't know. 100 words.
+:::words
+crumple | press paper into a ball
+fold | bend paper so that one part covers another
+strip | a long, narrow piece
+spin (spun) | turn round and round quickly
+wing | the part that a bird or plane flies with
+prediction | what you say will happen
+measure | find out the size, time or weight
+variable | something that can change in an experiment
+:::
+
+@@A 1 | Does paper want to fall?
+## Build it
+You have steps 1, 3 and 5. Your partner has the others. Read aloud; don't show. No drawing.
+1. Cut a strip of paper that is 5 cm wide and 20 cm long. Hold it so that it's standing up.
+3. Just below that cut, make two short cuts from the left and right edges towards the middle, 1.5 cm each, opposite each other.
+5. Fold one of the two wings towards you and the other one away from you, so that from the side it looks like a letter T.
+## Your theory
+:::box Defend this
+**The wings decide.** Weight isn't important. If you want it to fall slowly, change only the wings.
+:::
+My prediction, in seconds: ________  My bet: ________ coins
+| Wings | Clips | Time 1 | Time 2 | Time 3 | Middle value |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+## Laws
+*The longer …, the … / The more …, the …* Three from the table, two from life.
+:::lines 5
+## Lab report 1
+Question · What we did · What happened · What we still don't know. 100 words.
+:::lines 11
+
+@@B 1 | Does paper want to fall?
+## Build it
+You have steps 2, 4 and 6. Your partner has the others. Read aloud; don't show. No drawing.
+2. From the middle of the top edge, cut straight down for 10 cm. You now have two long wings, still joined at the bottom.
+4. Below the short cuts, fold the left side in and the right side in, one over the other, so that the bottom half becomes a narrow stem.
+6. Put a paper clip on the end of the stem. Hold it by the stem with the wings on top, as high as you can, and let go.
+## Your theory
+:::box Defend this
+**The weight decides.** Wings are decoration. If you want it to fall slowly, change only the number of clips.
+:::
+My prediction, in seconds: ________  My bet: ________ coins
+| Wings | Clips | Time 1 | Time 2 | Time 3 | Middle value |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+## Laws
+*The longer …, the … / The more …, the …* Three from the table, two from life.
+:::lines 5
+## Lab report 1
+Question · What we did · What happened · What we still don't know. 100 words.
+:::lines 11
+
+@@T 2 | How strong is nothing?
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | **Two bridges that failed.** Read and tell |
+| 40 | **Two sheets of paper, 25 centimetres.** Design, buy, build, load |
+| 20 | **Why did it break *there*?** |
+| 10 | Slip Auction |
+
+## Two sheets of paper
+Two stacks of books 25 cm apart. A bridge from **two sheets of A4 and nothing else**, not even tape. It must carry coins for ten seconds. You run the **shop**: one extra sheet costs 10 coins, 20 cm of tape costs 10, one question to the teacher costs 5. They must ask for what they want precisely ("a strip of tape **about as long as** my hand" gets a strip as long as *your* hand).
+A's theory is folding (zigzag or box). B's is rolling (tubes).
+:::key What usually happens
+A flat sheet carries almost nothing. A zigzag (folds of about 1–2 cm along the length) often carries dozens of coins. Rolled tubes are extremely strong but slip and roll away, so without tape they need clever support. Usually the *shape* wins, not the amount of paper. The most interesting result is **where and how** it fails: bending, twisting, sliding.
+:::
+## Why did it break there?
+Film the collapse in slow motion. Then three sentences: *It failed **because**… · If we **had**…, it **might have**… · Next time we **should**…* Compare with Tacoma and Vasa: what did those builders *assume*?
+:::words
+load | the weight that something carries
+collapse | suddenly fall down
+bend (bent) | become curved
+support | hold something up
+stable | not likely to move or fall
+bridge | a structure that takes a road over water
+fail | not work
+builder | a person who builds
+:::
+
+@@A 2 | How strong is nothing?
+:::docflow THE BRIDGE THAT DANCED
+In July 1940 a new bridge was opened at Tacoma, in the United States. It was long, light and elegant, and it moved. Even in a gentle wind, the road went up and down like a slow wave. People drove a long way to enjoy it, and they called it "Galloping Gertie". Engineers tested models and began to plan repairs.
+On 7 November of the same year the wind blew at about 64 kilometres an hour, which isn't unusual there. The road began to twist, left side up, right side down, more and more. A newspaper man left his car in the middle and crawled back on his hands and knees. An hour or so later the bridge tore itself apart and fell into the water. Nobody was killed, except the man's dog, which had stayed in the car.
+The bridge had been strong enough to carry the traffic. Nobody had asked what the **wind** would do to a road that was so light and so thin. After Tacoma, models of big bridges were tested in wind tunnels.
+:::
+Tell your partner: **what did the builders not think of?**
+## Your theory
+:::box Defend this
+**Fold it.** Flat paper is weak in one direction. If you fold it like a paper fan, it becomes a row of little walls.
+:::
+My design (sketch, with measurements):
+:::space 45mm
+My prediction: ________ coins of weight.  My bet: ________ coins
+**It carried ________.** Why did it break exactly *there*?
+:::lines 5
+## Lab report 2 (100 words). Begin with the thing you were wrong about.
+:::lines 10
+
+@@B 2 | How strong is nothing?
+:::docflow THE SHIP THAT WAS TOO BEAUTIFUL
+In 1628 the king of Sweden was waiting impatiently for his new warship, the *Vasa*. She was to be one of the most powerful ships in the world, with 64 guns on two decks and hundreds of painted figures. While she was being built, thirty sailors were asked to run from one side of the deck to the other, to see how stable she was. After three runs the test was stopped, because she was rolling so much that they were afraid she'd turn over. The king was abroad, and he wanted his ship. Nobody told him.
+On 10 August, in light wind, the *Vasa* left the harbour of Stockholm while crowds were cheering. She had sailed about 1,300 metres when the wind pushed her onto her side. Water came in through the open gun ports, and she sank within sight of everybody. About thirty people died.
+At the inquiry everyone said that they had followed the plan. No one was punished. The ship was lifted in 1961, and today you can visit her in a museum.
+:::
+Tell your partner: **who knew, and why did nobody say anything?**
+## Your theory
+:::box Defend this
+**Roll it.** A tube has no weak direction. Bones are tubes, and so is bamboo.
+:::
+My design (sketch, with measurements):
+:::space 45mm
+My prediction: ________ coins of weight.  My bet: ________ coins
+**It carried ________.** Why did it break exactly *there*?
+:::lines 5
+## Lab report 2 (100 words). Begin with the thing you were wrong about.
+:::lines 10
+
+@@T 3 | Is your brain lying to you?
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 50 | **Five stations.** Each boy runs some of them **on the other** |
+| 15 | **It feels as if…** Describing something that isn't true |
+| 15 | **A letter to your own brain** |
+| 5 | Slip Auction, three slips |
+
+A has the instructions for stations 1, 3 and 5, B for 2 and 4. The one who runs the station must **give spoken instructions without revealing the trick**, note the result, and explain it afterwards. Prepare water and fruit in advance.
+:::keyflow What happens and why
+**1 Three cups:** one finger in warm (not hot) water, one in cold, for a minute; then both in the middle one. The same water feels cold to one finger and warm to the other. Your skin notices *change*, not temperature.
+**2 Colours that fight:** naming the ink colour is much slower when the word says another colour. Reading is automatic. **Do it with Chinese characters as well** and compare. Many bilingual people are slowed down more by their stronger language. Is that true here? A real little study.
+**3 Apple or pear:** eyes closed, nose held: hard to tell apart. Most of what we call taste is smell.
+**4 The heavy little box:** two boxes with the same weight, one big, one small (fill them with coins): the small one *feels* heavier, even when you know that it isn't.
+**5 The word you didn't hear:** read the list *bed, rest, awake, tired, dream, night, blanket, snore, pillow*. After two minutes of chatting, ask for the words. Many people "remember" *sleep*, which was never said.
+:::
+**It feels as if…:** *It **felt as if** the water **was** two temperatures. · The small box **seems** heavier **than** the big one, **although** they weigh the same.* (Not *although … but*.)
+**Letter to your own brain:** 120 words, friendly but firm. What has it been doing? What do you thank it for? What will you check from now on?
+:::words
+illusion | something that seems real but isn't
+sense | seeing, hearing, touching, smelling or tasting
+ink | coloured liquid for writing or printing
+automatic | done without thinking
+weigh | have a certain weight
+taste | what you notice when you eat something
+station | one of several places where you do a task
+fool (v) | trick
+:::
+
+@@A 3 | Is your brain lying to you?
+You run stations **1, 3 and 5** on your partner. Give him clear spoken instructions. **Don't reveal the trick** until he's described what he feels.
+:::cards 1 60pt
+### Station 1 · Three cups
+You need three cups of water: warm (not hot), cold, and in the middle. He puts a finger of his left hand in the warm one and a finger of his right hand in the cold one, for sixty seconds. Then both go into the middle cup. Ask: *What temperature is it?* Write down his exact words.
+---
+### Station 3 · Apple or pear
+Eyes closed, and he holds his nose. Give him small pieces of apple and pear, six times, in an order that only you know. After each one he says which it was. Then repeat it without holding the nose. Compare the two scores.
+---
+### Station 5 · The word you didn't hear
+Read slowly, one word per second: *bed, rest, awake, tired, dream, night, blanket, snore, pillow*. Talk about something else for two minutes. Then ask him to write down all the words that he remembers. Look very carefully at his list.
+:::
+## Results
+| Station | What he said or did | What was really true |
+|---|---|---|
+| 1 | | |
+| 3 | | |
+| 5 | | |
+## It feels as if…
+Four sentences about today, with *it feels as if, seem, although, even though*.
+:::lines 5
+## A letter to my brain
+120 words. Friendly but firm.
+:::lines 13
+
+@@B 3 | Is your brain lying to you?
+You run stations **2 and 4** on your partner. Give him clear spoken instructions. **Don't reveal the trick** until he's described what he feels.
+:::cards 1 60pt
+### Station 2 · Colours that fight
+You need coloured pens. Prepare three lists of ten words each. **List 1:** colour words in the right colour (*RED* in red). **List 2:** colour words in the *wrong* colour (*RED* in blue). **List 3:** the same as list 2, but in Chinese characters. He must say the colour of the **ink**, as fast as he can, not the word. Time each list. Then change places, and let him time you.
+---
+### Station 4 · The heavy little box
+You need one big box and one small one. Put coins or stones inside until they weigh exactly the same (use a kitchen scale if you have one). He lifts them one after the other, with the same hand. Ask: *Which is heavier, and by how much?* Tell him the truth, and ask him to lift them again. Does the feeling go away?
+:::
+## Results
+| Station | What he said or did | What was really true |
+|---|---|---|
+| 2 · list 1, 2, 3 | | |
+| 4 · before and after | | |
+**A real question:** which language slowed him down more? And you? What might that mean?
+:::lines 4
+## It feels as if…
+Four sentences about today, with *it feels as if, seem, although, even though*.
+:::lines 5
+## A letter to my brain
+120 words. Friendly but firm.
+:::lines 13
+
+@@T 4 | What does a swing care about?
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 10 | **Bet.** Three things could matter: weight, length, push |
+| 35 | **The fair test.** They design it, and you attack it |
+| 20 | **Convince somebody who wasn't there** |
+| 15 | **A clock from a shoe** |
+| 5 | Slip Auction, three slips |
+
+## Fair test
+String, paper clip hook, coins or spoons, something to hang it from. Count **ten** full swings (there and back) and divide.
+:::key
+Only the **length** matters. Weight makes no difference. The size of the push makes (nearly) no difference, as long as it's small. Ten swings take about **10 seconds** with 25 cm and about **20 seconds** with 1 metre: four times the length, only twice the time. Length is measured to the middle of the weight. So **both** theories are wrong today (A: weight; B: the push).
+:::
+Let them argue for their wrong theories. The best moment is when both notice that they'll both lose. If they mix two variables, ask only: "How do you know that it wasn't the other one?"
+Force: *If weight **mattered**, the heavy one **would be** faster. It isn't, so…*
+
+## Convince somebody who wasn't there
+A phones his "grandfather" (you), who says, "Nonsense, heavy things swing faster. Everybody knows that." No jargon, no paper. Then B phones his "little cousin" (you, aged six).
+
+## A clock from a shoe
+Together: build a pendulum that ticks exactly **once per second** in one direction (that's about 1 metre) with a shoe as the weight. Write the instructions, 80 words, for somebody without a ruler.
+:::words
+pendulum | a weight that swings on a string
+swing (swung) | move from side to side
+matter (v) | be important, make a difference
+fair test | an experiment where only one thing changes
+length | how long something is
+convince | make someone believe
+nonsense | something silly or untrue
+divide by | split a number into equal parts
+:::
+
+@@A 4 | What does a swing care about?
+## Your theory
+:::box Defend this
+**The weight decides.** A heavy thing falls with more power, so a heavy pendulum must swing faster than a light one.
+:::
+My prediction in numbers: ____________________  My bet: ________ coins
+## The fair test
+| What we change | What we keep the same | Ten swings, three times | Result |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+Where could someone attack our test?
+:::lines 3
+*If … mattered, then … would … . But …, so …*
+:::lines 3
+## Your grandfather on the phone
+He says: "Nonsense, heavy things swing faster." What will you say? Key words only:
+:::lines 2
+## A clock from a shoe
+Instructions for somebody **without a ruler**. 80 words.
+:::lines 9
+## Lab report 4: "I was wrong about…"
+:::lines 8
+
+@@B 4 | What does a swing care about?
+## Your theory
+:::box Defend this
+**The push decides.** If you pull it back further, it has a longer way to go, so it must take more time.
+:::
+My prediction in numbers: ____________________  My bet: ________ coins
+## The fair test
+| What we change | What we keep the same | Ten swings, three times | Result |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+Where could someone attack our test?
+:::lines 3
+*If … mattered, then … would … . But …, so …*
+:::lines 3
+## Your little cousin on the phone
+She's six, and she asks "why?" after every sentence. What will you say? Key words only:
+:::lines 2
+## A clock from a shoe
+Instructions for somebody **without a ruler**. 80 words.
+:::lines 9
+## Lab report 4: "I was wrong about…"
+:::lines 8
+
+@@T 5 | Why doesn't a ship sink?
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 10 | **A ball and a boat.** The same foil: one sinks, one floats (press the ball as flat and tight as you can: trapped air makes it float) |
+| 35 | **The cargo contest,** with patents |
+| 20 | **The stone in the lake.** An argument puzzle |
+| 15 | **Explain it without the word "heavy"** |
+| 5 | Slip Auction, three slips |
+
+## The cargo contest
+One piece of foil each, 15 × 15 cm. Who can carry more coins? Three rounds. **Patent rule:** after each round, both write a one-sentence patent for the idea in their boat (*A boat **whose** walls are…, **which** prevents the water from…*). From then on, the other one may use this idea only if he pays or if he can show that the patent sentence **doesn't cover** his version. This makes them read and write relative clauses like lawyers.
+
+## The stone in the lake
+Table pack 5. They must reach an answer by argument **before** testing it with a bowl, a cup and a stone.
+:::key
+The water level goes **down**. In the boat, the stone pushes away as much water as its *weight* needs. At the bottom, it pushes away only its own *size*. A stone is heavier than water of the same size, so it pushes away less water at the bottom than it did in the boat. To test: a small cup with a stone floating in a narrow container; mark the water level with tape.
+**Second card (ice):** the level stays **the same** when a floating ice cube melts.
+:::
+## Without the word "heavy"
+Why does a steel ship float while a steel nail sinks? 100 words for a younger pupil. The words *heavy, light* and *weight* are forbidden at first; then allow **one** of them, once. Where will they use it?
+:::words
+float | stay on top of water
+sink (sank, sunk) | go down in water
+foil | very thin metal for the kitchen
+patent | the legal right to an idea
+prevent | stop something from happening
+displace | push something out of its place
+due to | because of
+cargo | what a ship carries
+:::
+
+@@A 5 | Why doesn't a ship sink?
+## Your theory
+:::box Defend this
+**High walls win.** What sinks a boat is water that comes over the side. Build it narrow and deep.
+:::
+| Round | Shape (small sketch) | My prediction | Coins |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+## My patents
+One sentence each. *A boat whose … / which prevents … from …ing / that is made by …*
+:::lines 7
+## The stone in the lake
+My answer and my reasons, **before** we test it:
+:::lines 5
+What the bowl said:
+:::lines 2
+## Without the word "heavy"
+Why does a steel ship float while a steel nail sinks? 100 words for a younger pupil.
+:::lines 11
+
+@@B 5 | Why doesn't a ship sink?
+## Your theory
+:::box Defend this
+**A wide floor wins.** What carries a boat is the water under it. Build it flat and large.
+:::
+| Round | Shape (small sketch) | My prediction | Coins |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+## My patents
+One sentence each. *A boat whose … / which prevents … from …ing / that is made by …*
+:::lines 7
+## The stone in the lake
+My answer and my reasons, **before** we test it:
+:::lines 5
+What the bowl said:
+:::lines 2
+## Without the word "heavy"
+Why does a steel ship float while a steel nail sinks? 100 words for a younger pupil.
+:::lines 11
+
+@@S 5 | Two arguments
+Decide by talking. You may test it only after **both** of you have written down an answer and a reason.
+:::cards 1 110pt
+### The stone in the lake
+You're sitting in a small boat on a small lake. There's a big stone in the boat. You throw the stone into the water, and it sinks to the bottom. What happens to the level of the water in the lake?
+It goes up · it goes down · it stays the same
+---
+### The ice in the glass
+There's an ice cube in a glass of water. It's floating, and the glass is full to the very edge. The ice melts. Does the water run over?
+Yes · no · only a little
+:::
+
+@@T 6 | Is your mother a good experiment?
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | **A clever horse and a glass of bacteria.** Read and tell |
+| 15 | **How to ruin a question** |
+| 40 | **Design an experiment with people,** test it on you, repair it |
+| 15 | **Permission form** and instructions |
+
+:::box Homework that they'll actually do
+Before Session 8 they carry it out with **at least six people**. In Chinese, if necessary; the report is in English.
+:::
+## The two texts
+A has *Clever Hans*: the horse read people's faces. The lesson: the person who runs the experiment can give away the answer without knowing it. B has Barry Marshall, who drank bacteria. The lesson: the evidence was strong, but was it a *fair test* with one person? And should he have been allowed to?
+
+## How to ruin a question
+Table pack 6. Each question pushes people towards an answer. They find out how, and make it neutral. Then the reverse: two neutral questions, ruined.
+
+## Design
+Choose one: *Do people remember words better in groups than in lists? · Do people walk faster when there's music? · Can people tell cheap water from expensive water? · Do people round their own age or height up? · Is it harder to count in English than in Chinese while standing on one leg?* Or invent one. Every question must be harmless.
+You're the first test person. **Follow the instructions exactly**, and be as unhelpful as a real person: ask, "Am I doing this right?" They aren't allowed to help. If they nod, you say, "Clever Hans!"
+:::words
+experiment | a scientific test
+volunteer | someone who offers to take part
+permission | being allowed to do something
+bacteria | very small living things, some cause illness
+neutral | not supporting one side
+influence | change what someone thinks or does
+nod | move your head up and down to say yes
+take part in | join in an activity
+:::
+
+@@A 6 | Is your mother a good experiment?
+:::docflow THE HORSE WHO COULD COUNT
+In Berlin, around 1904, everybody was talking about a horse. His owner, Mr von Osten, a retired teacher, would ask him, "Hans, what is three and four?", and the horse would tap his foot seven times. Clever Hans could add, tell the time and read German. A group of experts examined him and found no trick. Mr von Osten wasn't a cheat; he truly believed in his horse.
+Then a young scientist, Oskar Pfungst, tried something simple. He asked the horse questions to which **the person asking didn't know the answer**. Suddenly Hans knew nothing. When Hans couldn't see the person, he failed too.
+Hans was watching faces. When he came near the right number, people became a tiny bit tense, and at the right number they relaxed, by less than a millimetre. Nobody knew that they were doing it. Even Pfungst couldn't stop himself from doing it, although he knew.
+:::
+Tell your partner about it. **What must we do so that we aren't "Mr von Osten"?**
+:::lines 2
+## Our experiment
+| | |
+|---|---|
+| The question | |
+| My prediction (in numbers) | |
+| What changes? What stays the same? | |
+| How many people? Who? | |
+| How do we avoid helping them? | |
+## The instructions we'll read aloud
+Word for word. Everybody must hear exactly the same.
+:::lines 7
+## Permission form
+What will happen, how long it takes, "you can stop at any time". 60 words.
+:::lines 7
+
+@@B 6 | Is your mother a good experiment?
+:::docflow THE DOCTOR WHO DRANK IT
+In the early 1980s nearly every doctor believed that stomach ulcers, which are painful wounds inside the stomach, were caused by stress and spicy food. Two Australians, Barry Marshall and Robin Warren, had a different idea. They had found the same curved bacteria in the stomachs of many patients. But other doctors said that nothing could live in stomach acid.
+Marshall couldn't infect patients, of course, and his tests with animals didn't work. So in 1984 he did something that you should never do. He drank a glass of the bacteria himself. After a few days he felt sick, and his breath smelled terrible, according to his wife. A test showed that his stomach was inflamed and full of the bacteria. Then he took medicine.
+It was still many years before most doctors were convinced. In 2005 Marshall and Warren received the Nobel Prize.
+:::
+Tell your partner about it. **Was it a fair test? Should he have been allowed to do it?**
+:::lines 2
+## Our experiment
+| | |
+|---|---|
+| The question | |
+| My prediction (in numbers) | |
+| What changes? What stays the same? | |
+| How many people? Who? | |
+| How do we avoid helping them? | |
+## The instructions we'll read aloud
+Word for word. Everybody must hear exactly the same.
+:::lines 7
+## Permission form
+What will happen, how long it takes, "you can stop at any time". 60 words.
+:::lines 7
+
+@@S 6 | How to ruin a question
+Each question pushes you towards an answer. How? Write a **neutral** version.
+:::cards 2 105pt
+"Don't you agree that homework is a waste of time?"
+---
+"How much did you enjoy the film: a lot, or very much?"
+---
+"Most intelligent people prefer tea. What about you?"
+---
+"Do you like football and swimming?"
+---
+"How fast was the red car going when it *smashed* into the blue one?"
+---
+"You always wash your hands before you eat, don't you?"
+:::
+
+@@T 7 | How long can you take to ring a bell?
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 10 | **Plan:** at least seven steps; the last one rings a bell (or drops a sock into a cup) |
+| 45 | **Build.** Work, fail, repair, film |
+| 25 | **The report of a chain** |
+| 5 | Slip Auction, three slips |
+
+The machine must have at least **seven steps**, and one of them must use the pendulum, the boat or the spinner. A builds steps 1–3 and B builds 5–7. **They design step 4 together**, and it's always the one that fails.
+**Building language:** they must agree on every change *before* they touch each other's half. If someone touches without speaking, he pays a coin to the bank.
+Film every attempt, even the disasters. You need the disasters for the report.
+
+## The report of a chain
+Two texts about the same machine:
+**A · The inventor's description**, passive: *When the marble reaches the end, the spoon **is lifted**, **which** makes the string… The bell **is** then **rung** by…*
+**B · The disaster report**, past: *At 4:12 the third domino **failed to** fall, **because** it had been placed too far… **As a result**, …*
+Then they swap roles and explain the other text aloud while the film is running without sound: a live commentary.
+:::words
+chain reaction | when each event causes the next one
+trigger | make something start
+lever | a bar that turns on a point to lift things
+marble | a small glass ball
+attempt | a try
+as a result | because of that
+release | let something go
+commentary | describing something while it's happening
+:::
+
+@@A 7 | How long can you take to ring a bell?
+## Plan
+| Step | What moves? | What does it cause? |
+|---|---|---|
+| 1 (mine) | | |
+| 2 (mine) | | |
+| 3 (mine) | | |
+| 4 (ours) | | |
+| 5, 6, 7 (his) | | |
+## Attempts
+| Attempt | Which step failed? | What we changed |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+## The inventor's description
+150 words. Present tense, passive where it helps. *When …, … is lifted, which causes … to … / … is released / … is then pulled by …*
+:::lines 16
+
+@@B 7 | How long can you take to ring a bell?
+## Plan
+| Step | What moves? | What does it cause? |
+|---|---|---|
+| 1, 2, 3 (his) | | |
+| 4 (ours) | | |
+| 5 (mine) | | |
+| 6 (mine) | | |
+| 7 (mine) | | |
+## Attempts
+| Attempt | Which step failed? | What we changed |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+## The disaster report
+150 words about your best failure. Very serious, like a report about a real accident. *At 4:12 … failed to … because … had been … / As a result, … / It should have been checked …*
+:::lines 16
+
+@@T 8 | Does anybody believe you?
+| Minutes | What happens |
+|---|---|
+| 25 | **Poster.** One big sheet each |
+| 30 | **The conference.** Five minutes to speak, five for questions |
+| 15 | **The critics' letters** |
+| 15 | **Prizes, and the bank** |
+| 5 | The question for the next time |
+
+A presents the experiment with people (Session 6). B presents one of the other experiments, his choice. If they'd rather do it the other way round, let them argue for it.
+**Poster:** a title that's a question · one picture or graph · three numbers · one sentence that begins *We're not sure whether…*
+**The conference:** invite an audience. You play **Professor Dunn**, who has read everything and is hard to please: *How many people did you test? · Couldn't it simply be that…? · What would you say to someone who found the opposite?* Good answers include: *That's a fair point. · We didn't test that. · With only six people, we can't be certain, but…*
+Being honest about what they **don't** know should win more applause than anything else. Make sure that it does.
+
+**The critics' letters:** each writes to the other one, 100 words: one thing that convinced me, one thing that didn't, one experiment that you should do next.
+**Prizes:** for the most beautiful failure, the bravest *I was wrong*, the best question. Count the bank. The richer scientist has to buy the poorer one an ice cream, because science is paid for by everybody.
+:::words
+conference | a meeting where people discuss their work
+poster | a large sheet with pictures and text
+critic | a person who says what's good and bad
+sample | the people or things that were tested
+be certain | be completely sure
+opposite | completely different
+applause | clapping
+that's a fair point | you're right about that
+:::
+
+@@A 8 | Does anybody believe you?
+## Poster plan
+| Title (a question) | |
+|---|---|
+| Picture or graph | |
+| Three numbers | |
+| We're not sure whether… | |
+## Five minutes (key words only)
+:::space 45mm
+## Questions that I'm afraid of, and my honest answers
+:::lines 6
+## Critic's letter to my partner
+100 words: what convinced me, what didn't, what you should do next.
+:::lines 11
+
+@@B 8 | Does anybody believe you?
+## Poster plan
+| Title (a question) | |
+|---|---|
+| Picture or graph | |
+| Three numbers | |
+| We're not sure whether… | |
+## Five minutes (key words only)
+:::space 45mm
+## Questions that I'm afraid of, and my honest answers
+:::lines 6
+## Critic's letter to my partner
+100 words: what convinced me, what didn't, what you should do next.
+:::lines 11

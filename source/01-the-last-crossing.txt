@@ -1,0 +1,801 @@
+@num: 1
+@title: The Last Crossing
+@tagline: A two-hundred-year-old sea clock disappears from a night ferry. Six people had a reason to take it. Every one of them has an alibi, and one alibi is broken by a single word.
+@color: #1d4e6b
+@@T 0 | Before you start: the whole truth
+Read this page once and you can run all eight sessions. The boys must never see it.
+
+:::key What really happened
+Dr Imogen Vale, the museum curator, "stole" her own clock. Three weeks ago a laboratory told her privately that the famous Halloran Clock is a copy. Experts were going to examine it in public the morning after the crossing. She decided it had to vanish first.
+She took it **before** the power cut. Everybody assumes it went **during** the power cut, so everybody has prepared the wrong alibi. The power cut was a pure accident (a broken oven). The jar of sand is there so that the case would still feel heavy if anybody moved it.
+:::
+
+| Time | What really happened | How the boys can prove it |
+|---|---|---|
+| 21:15 | Reception opens in the Lounge, deck 4 | Evening programme |
+| 21:36 | Kit photographs the clock in its case | Photo stamp says 21:46, but the camera is 10 minutes fast |
+| 21:40 | Reception ends. Kit is sent to the galley to wash glasses | Chef's note |
+| 21:42 | Vale orders soup in the Dining Room, then "goes to wash her hands" | Order slip |
+| 21:44 | Vale opens the case with her own key, takes the clock, covers the empty case | Nobody else had a key |
+| 21:50 | Vale hides the clock in Locker C, deck 3 | Guest in cabin 13 saw a yellow scarf; 12 and 14 heard ticking |
+| 22:00 | Vale sits down. Her soup **had gone** cold | Waiter's statement |
+| 22:04 | Kit returns to the Lounge. The case is already covered | Kit's statement |
+| 22:05–22:13 | Power cut | Engine log |
+| 22:20 | Kit locks the Lounge | Kit |
+| 23:30 | Vale lifts the cloth and "discovers" the theft | News report |
+
+## Why this works for language
+The case turns on the difference between *when she sat down, the soup **went** cold* and *when she sat down, the soup **had gone** cold*. The first is Vale's version (innocent). The second is the waiter's (she was away for a quarter of an hour). Do not teach this in advance. Let them hit it in Session 3 and argue.
+
+## The other suspects and their silly secrets
+| Suspect | Looks guilty because | Really |
+|---|---|---|
+| Felix Brandt, magician | His trunk has a false bottom and he won't open it | It holds a live rabbit; animals are banned on board |
+| Odile Pruitt, collector | Offered £200,000 for the clock that evening | She was playing cards from 21:35 |
+| Gordon Shaw, retired captain | Seen at the Lounge door in the dark at 22:08 | His ancestor John Shaw made the clock. He wanted one minute alone with it |
+| Tomas Reyes, engineer | The lights failed on his shift | He signed the engine log every ten minutes |
+| Kit Larkin, 19, cabin assistant | Had the Lounge key; is hiding something | Broke an expensive glass and threw it overboard |
+
+## The eight sessions
+| | Session | Mostly | You need |
+|---|---|---|---|
+| 1 | The empty case | reading, speaking | Table pack 1, scissors |
+| 2 | Three people who are not lying | question forms, listening | your acting |
+| 3 | The soup problem | close reading, past perfect | |
+| 4 | Ten minutes fast | logic, writing | Table pack 4, a big sheet of paper |
+| 5 | Say that again | reported speech, speaking | your acting |
+| 6 | Something is ticking | instructions, prepositions | pencils, erasers |
+| 7 | The charge | writing | |
+| 8 | The hearing | speaking, listening | a table turned sideways |
+
+Each session is planned for 90 minutes. Warm-ups (Word Debt) and endings (Slip Auction) are explained in the Master Guide.
+
+@@T 1 | The empty case
+| Minutes | What happens |
+|---|---|
+| 10 | **Cold open.** Read the radio call aloud, badly, as if the signal is breaking. They write down only what they are sure of |
+| 20 | **Two halves of one night.** Each reads his own document silently, then closes it. They tell each other everything. No showing |
+| 20 | **The room.** Lay out the deck plan and the six suspect cards. They match descriptions to names |
+| 25 | **First theory.** Each writes a sealed theory (below) |
+| 15 | **Slip Auction** and Word Debt |
+
+## Cold open: read this aloud twice, with crackles
+:::say
+Harbour control, this is the ferry Marigold. We have lost… no, not the ship, the ship is fine. We have lost a clock. I repeat, a clock. It was in a locked case at the start of the evening and now the case is still locked and there is no clock in it. The lights were off for eight minutes. Nobody can leave, because we are in the middle of the sea. Can you send somebody clever?
+:::
+Then ask only one question: **What is strange about this?** Good answers: the case is *still locked*; the thief is *still on board*; so is the clock, unless it is in the sea.
+
+## Two halves of one night
+Player A has the newspaper report. Player B has the ship's programme and the rules of the voyage. Neither is enough. If one of them says "I have nothing useful," tell him that is never true in this game.
+
+## Matching the suspects
+Player A knows what each person was **wearing**. Player B knows what each person was **doing**. The six cards show names and jobs only. They must complete all six cards by talking.
+:::key
+Vale: yellow scarf, talking to journalists. Brandt: purple waistcoat, shuffling cards. Pruitt: silver gloves, writing a number on a napkin. Shaw: old navy coat with one button missing, standing alone. Reyes: orange overalls, checking a light switch. Larkin: white jacket too big for him, carrying glasses.
+:::
+
+## Sealed theory
+On one sheet, five sentences: who, why, how, when, and **what would prove me wrong**. Put it in an envelope, sign across the flap, open it in Session 8. Do not correct the English in the envelope. It is funnier and more useful later: they correct their own old writing at the end.
+
+:::box Listen for
+"The clock **was stolen** / someone **stole** the clock / the clock **has disappeared**" (never *was disappeared*). Write down two real sentences from each boy for the Slip Auction.
+:::
+:::words
+curator | a person who looks after things in a museum
+alibi | proof that you were somewhere else
+priceless | so valuable that no price is high enough
+vanish | disappear completely and suddenly
+on board | on a ship, train or plane
+suspicious | making you think something is wrong
+reception | a formal party
+examine | look at something very carefully
+:::
+
+@@A 1 | The empty case
+Read this alone. You have six minutes. Then close it and tell your partner what happened. You may look back only to check a number or a name.
+:::news THE TARN ISLAND MESSENGER · Special edition · Sunday
+### SEA CLOCK VANISHES ON NIGHT FERRY
+The Halloran Clock, one of the most famous sea clocks in the world, disappeared last night from the ferry *Marigold* while she was crossing to Tarn Island.
+
+The clock was made in 1796 by John Shaw, and it once helped sailors to find their way across the Pacific. It is about the size of a loaf of bread, and it is loud: people say you can hear it ticking through a door.
+
+Dr Imogen Vale, the curator who was travelling with it, told us that she had locked the clock in a glass case in the Lounge. "The key has never left my neck," she said.
+
+Passengers were able to see the clock at a reception on deck 4. Later in the evening, the ship lost all its lights for eight minutes. At half past eleven Dr Vale lifted the cloth that covered the case and found nothing underneath except a jar of sand. The lock was not broken.
+
+The clock was going to be examined this morning by three experts from Geneva, in front of television cameras. That event has been cancelled. The clock is insured for £400,000.
+
+The captain has asked all 84 passengers to stay on the ship until the clock is found.
+:::
+## What people were wearing at the reception
+You found this on the back of a photographer's notebook. It has no names.
+- The person with the **yellow scarf** looked tired but smiled at every camera.
+- The **purple waistcoat** made a coin disappear and forgot to give it back.
+- The person in **silver gloves** never touched the glass, but stood very near it.
+- The **old navy coat** had one button missing. Its owner did not talk to anyone.
+- The **orange overalls** came in for one minute and left a black fingerprint on the wall.
+- The **white jacket** was two sizes too big and its owner kept saying sorry.
+
+Your partner knows what each person was *doing*. Together you can work out who is who.
+
+## My sealed theory
+Five sentences: who, why, how, when, and what would prove you wrong.
+:::lines 9
+
+@@B 1 | The empty case
+Read this alone. You have six minutes. Then close it and tell your partner what you know. You may look back only to check a number or a name.
+:::doc M.V. MARIGOLD · This evening on board
+| Time | Event | Place |
+|---|---|---|
+| 20:00 | We leave Port Ellan | |
+| 21:15 – 21:40 | Reception: see the Halloran Clock! | Lounge, deck 4 |
+| 21:30 – 22:15 | *The Impossible Mr Brandt*, a magic show | Theatre, deck 5 |
+| 21:30 – 22:30 | Late supper | Dining Room, deck 4 |
+| from 21:30 | Cards and board games | Card Room, deck 4 |
+| 22:20 | Lounge closes for the night | |
+| 07:00 | We arrive at Tarn Island | |
+:::
+:::type RULES OF THE VOYAGE (please read!)
+1. Animals may not travel in cabins. No exceptions.
+2. The Lounge is locked at 22:20. Only the cabin assistant and the captain hold a key to the room.
+3. There are two keys to the glass case. Dr Vale has one. The other is in the purser's safe, in an envelope with a wax seal.
+4. Passengers must not enter deck 3 lockers. They contain life jackets and must be left unlocked at all times.
+:::
+A note from the purser is pinned to the rules: *"I opened the safe at midnight. The wax seal was not broken. – P. Adeyemi, purser"*
+
+## What people were doing at the reception
+You heard this from a waiter. He does not know anyone's name.
+- Somebody was **talking to journalists** and laughing a little too loudly.
+- Somebody was **shuffling a pack of cards** with one hand.
+- Somebody was **writing a large number on a napkin**, then folding it.
+- Somebody was **standing alone**, looking at the clock as if it were an old friend.
+- Somebody was **checking a light switch** and shaking their head.
+- Somebody was **carrying glasses**, far too many at once.
+
+Your partner knows what each person was *wearing*. Together you can work out who is who.
+
+## My sealed theory
+Five sentences: who, why, how, when, and what would prove you wrong.
+:::lines 9
+
+@@S 1 | The ship and the six
+:::raw
+<svg viewBox="0 0 660 300" width="100%"><g fill="none" stroke="#222" stroke-width="2"><path d="M20 150 Q70 30 150 30 H600 Q630 30 630 60 V240 Q630 270 600 270 H150 Q70 270 20 150Z"/><path d="M150 30V270M150 125H630M150 175H630M300 30V125M430 30V125M540 30V125M260 175V270M400 175V270M520 175V270"/></g><g stroke="#fff" stroke-width="5"><path d="M210 125h26M350 125h26M470 125h26M570 125h26M190 175h26M320 175h26M450 175h26M570 175h26M150 140v20"/></g><g font-size="13" font-weight="650" text-anchor="middle"><text x="225" y="75">LOUNGE</text><text x="365" y="75">CARD ROOM</text><text x="485" y="75">PURSER</text><text x="585" y="75">STAIRS</text><text x="205" y="228">DINING</text><text x="205" y="244">ROOM</text><text x="330" y="228">GALLEY</text><text x="460" y="228">CREW ROOM</text><text x="575" y="228">STAIRS</text><text x="88" y="155">OPEN DECK</text></g><g font-size="10.5" text-anchor="middle" fill="#444"><text x="225" y="92">glass case here</text><text x="330" y="244">(ship's kitchen)</text><text x="390" y="154">corridor</text><text x="365" y="292">M.V. MARIGOLD · DECK 4 · bow (front) is on the left · Theatre is above, on deck 5 · cabins are below, on deck 3</text></g></svg>
+:::
+Cut out the six cards. Fill them in together.
+:::cards 3 150pt
+### Dr Imogen Vale
+Museum curator
+Wearing: ____________
+Doing: ____________
+We trust this person: ____ / 10
+---
+### Felix Brandt
+Magician
+Wearing: ____________
+Doing: ____________
+We trust this person: ____ / 10
+---
+### Odile Pruitt
+Collector of old things
+Wearing: ____________
+Doing: ____________
+We trust this person: ____ / 10
+---
+### Gordon Shaw
+Retired sea captain
+Wearing: ____________
+Doing: ____________
+We trust this person: ____ / 10
+---
+### Tomas Reyes
+Ship's engineer
+Wearing: ____________
+Doing: ____________
+We trust this person: ____ / 10
+---
+### Kit Larkin
+Cabin assistant, 19
+Wearing: ____________
+Doing: ____________
+We trust this person: ____ / 10
+:::
+
+@@T 2 | Three people who are not lying
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt. Then: each boy changes one trust score from last time and explains why |
+| 10 | **Plan questions.** Each boy has different things to find out. They write six questions |
+| 45 | **Three interviews**, 15 minutes each. You play Brandt, Shaw and Larkin |
+| 15 | **Notes swap.** Each boy writes a five-line report about one witness from his notes |
+| 10 | Slip Auction |
+
+## How the interviews work
+You answer **exactly the question that was asked**. If the question is a yes/no question, say yes or no and stop. If the grammar changes the meaning, answer the meaning they produced. ("What did you did?" → look confused. "Who did see you?" → "Pardon?") They will quickly learn that *Where were you when the lights went out?* pays better than *Were you in the theatre?*
+Each witness has a **locked drawer**: a secret they give up only when the key question is asked.
+
+### Felix Brandt: grand, offended, loves the sound of his own voice
+- On stage from half past nine until the lights went out. Sixty people watched. "Sixty-one. One lady stood."
+- When the lights failed he walked downstairs to find out what had happened. At eight minutes past ten he saw a man at the Lounge door. An old coat. One button missing.
+- Didn't see the man go in. The door was open. The man was just standing.
+- **Locked drawer:** the false bottom in his trunk. Key: any polite question about *why he won't open it*, plus a promise. ("You wouldn't tell the captain, would you?") Secret: a rabbit called Professor.
+
+### Gordon Shaw: slow, dry, honest, a bit deaf
+- Played cards with Mrs Pruitt. "We'd been playing for half an hour when the lights went out." (So since 21:35. Do not do the subtraction for them.)
+- A steward brought tea at ten to ten. Neither of them left the table before the lights went out. She was winning.
+- **Locked drawer:** he did go to the Lounge in the dark. Key: *Were you at the Lounge door?* or a mention of the coat button. "John Shaw made that clock. Seven generations back, same name, same nose. I wanted a minute alone with it. I got to the door and I thought, no, not in the dark like a thief."
+- If asked what he saw: "Nothing. It was dark. But I'll tell you what I *didn't hear*." Wait until they ask what. "**Ticking.**" This is the biggest clue of the session. Do not underline it.
+
+### Kit Larkin: 19, nervous, answers too fast
+- Was at the reception until it ended at twenty to ten, then the chef sent him to wash glasses. Came back about a minute before the lights went out.
+- Took one photo of the clock during the reception. Will bring it.
+- **Locked drawer:** something went over the side of the ship. Key: *What are you hiding? / What did you throw into the sea?* It was a £300 glass. "I'd broken it and I panicked."
+- If asked whether the clock was there when he came back: "I don't know. I didn't look. I mean, I couldn't look." Why not? "Please, I have to work." He comes back to this in writing in Session 3.
+
+:::box Listen for
+Indirect questions are politer and open more drawers: *Could you tell me where you **were**?* (not *where were you*). If a boy uses one correctly, the witness becomes friendlier and offers one extra fact.
+:::
+:::words
+witness | a person who saw something happen
+offended | upset because someone was rude to you
+panic (panicked) | suddenly feel too afraid to think
+galley | the kitchen on a ship
+overboard | over the side of a ship, into the water
+steward | a person who serves passengers
+trunk | a very big, strong case
+notice | see or become aware of something
+:::
+
+@@A 2 | Three people who are not lying
+Your teacher is about to become three different people. They will answer **exactly** the question you ask, and nothing more. A lazy question gets a lazy answer.
+
+## Your job: TIME
+You must find out where each person was at **21:45**, **22:00** and **22:08**. Write six questions. At least two must begin with *Could you tell me…* or *Do you remember…*
+:::lines 6
+
+## Interview notes
+Notes, not sentences.
+| | 21:45 | 22:00 | 22:08 | Can anybody confirm it? |
+|---|---|---|---|---|
+| Brandt | | | | |
+| Shaw | | | | |
+| Larkin | | | | |
+
+## Something only you know
+A passenger pushed this under your door:
+:::hand
+The magician's trunk is heavier than it was this morning. Ask him about the BOTTOM of it. Be nice or he will only talk about himself.
+:::
+## Five-line report
+Write about **Gordon Shaw**. Your partner will write about Kit Larkin. Include one thing he told you, one thing he didn't want to tell you, and one thing that doesn't fit.
+:::lines 7
+
+@@B 2 | Three people who are not lying
+Your teacher is about to become three different people. They will answer **exactly** the question you ask, and nothing more. A lazy question gets a lazy answer.
+
+## Your job: SECRETS
+Everybody on this ship is hiding something. Hiding something is not the same as stealing a clock. Write six questions. At least two must begin with *Would you mind telling me…* or *Is there any reason why…*
+:::lines 6
+
+## Interview notes
+Notes, not sentences.
+| | What are they hiding? | Why? | What did they see or hear? |
+|---|---|---|---|
+| Brandt | | | |
+| Shaw | | | |
+| Larkin | | | |
+
+## Something only you know
+You found this in a wet corner of the open deck:
+:::hand
+(a torn piece of paper)
+…at the railing at about twenty-five to eleven, that boy in the white jacket. He looked both ways and then he threw something. I heard it hit the water.
+:::
+## Five-line report
+Write about **Kit Larkin**. Your partner will write about Gordon Shaw. Include one thing he told you, one thing he didn't want to tell you, and one thing that doesn't fit.
+:::lines 7
+
+@@T 3 | The soup problem
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt. Read last week's two reports aloud. One question each |
+| 25 | **Four statements.** Each reads two, then they retell from memory |
+| 25 | **Draw the soup.** The heart of the campaign (below) |
+| 20 | **Write a trap.** Each writes three pairs of sentences where one verb changes the facts |
+| 10 | Slip Auction using only past tenses |
+
+## Draw the soup
+Player A has the waiter's statement. Player B has Dr Vale's. They describe the same moment and look as if they agree. Ask each to draw a **four-box comic** of what happened, using only his own statement. Then they put the comics side by side.
+- Waiter: *When she sat down, her soup **had gone** cold.* Boxes: soup arrives – soup waits – soup is cold – she sits.
+- Vale: *When I sat down, my soup **went** cold, because I was talking.* Boxes: she sits – soup is hot – she talks – soup is cold.
+If the comics look the same, don't explain. Ask: "In your picture, who is sitting in the chair when the soup is hot?"
+The second pair works the same way. Kit: *When the lights went out, somebody **had covered** the case.* Vale: *When the lights went out, I **covered** the case.*
+:::key What they should conclude
+1. Dr Vale was away from the table long enough for soup to go cold: ten to fifteen minutes.
+2. The case was already covered **before** the lights went out. So nobody can say the clock was there at 22:05.
+3. Therefore the theft may have happened **before** the power cut, and every alibi so far is for the wrong time. When someone says this aloud, stop the game for a second and let him enjoy it.
+:::
+If they don't reach 3, ask: "Who is the last person who definitely *saw the clock*, not the cloth?"
+
+## Write a trap
+Example: *When the teacher arrived, we **ate** the cake. / When the teacher arrived, we **had eaten** the cake.* Partner must say which class is in more trouble. Three pairs each, then they try them on you.
+
+:::box If it is too easy
+Ask for a sentence in which both forms are possible and mean the same (*After she left / had left, I locked the door*). *After* already shows the order, so the grammar can relax.
+:::
+:::words
+statement | an official description of what you saw
+contradict | say the opposite of what someone else says
+confirm | say that something is definitely true
+cover | put something over something else
+cloth | a piece of material
+assume | believe something without checking it
+exact | completely correct, not "about"
+conclude | decide after thinking about the facts
+:::
+
+@@A 3 | The soup problem
+Read both statements twice. Then turn the page over and tell your partner everything you remember.
+:::type STATEMENT 1 · Benoît, waiter, Dining Room
+The lady with the yellow scarf came in at about twenty to ten and ordered the onion soup. She asked me where she could wash her hands and went out again. I brought the soup straight away. It was very hot, because our onion soup is always very hot. The table was empty.
+I served eleven other people. When she sat down, her soup had gone cold. I offered to heat it, but she said it didn't matter. She was out of breath, as if she had been climbing stairs. A few minutes later the lights went out, and I dropped a spoon.
+:::
+:::type STATEMENT 2 · Kit Larkin, cabin assistant
+The chef sent me to the galley as soon as the reception finished. I washed glasses until four minutes past ten. I know the time because the chef said, "Four minutes past ten and only thirty glasses, Kit!"
+I carried the glasses back to the Lounge. I had just put them down when the lights went out. When the lights went out, somebody had covered the case with the green cloth. I remember because I nearly put the glasses on top of it. I stayed there in the dark, touching nothing. At 22:20 I locked the room.
+:::
+## Draw it
+Draw four boxes that show what happened to **the soup**. Use only Benoît's statement. Do not discuss it yet.
+:::raw
+<svg viewBox="0 0 640 150" width="100%"><g fill="none" stroke="#333" stroke-width="1.6"><rect x="4" y="4" width="152" height="140"/><rect x="164" y="4" width="152" height="140"/><rect x="324" y="4" width="152" height="140"/><rect x="484" y="4" width="152" height="140"/></g></svg>
+:::
+Now put it next to your partner's comic. **What is different, and which word makes it different?**
+:::lines 3
+## Write a trap
+Write three pairs of sentences. In each pair, only one verb changes, but the story becomes completely different.
+:::lines 7
+
+@@B 3 | The soup problem
+Read both statements twice. Then turn the page over and tell your partner everything you remember.
+:::type STATEMENT 3 · Dr Imogen Vale, curator
+After the reception I went directly to the Dining Room. I ordered soup at 21:42; I am sure you can check that. I washed my hands, which took perhaps one minute, and then I had my supper like everybody else.
+I'm afraid I talk too much. When I sat down, my soup went cold, because I was telling the people at the next table about the clock. I was still there when the lights went out.
+I thought at once of the clock. When the lights went out, I covered the case, to protect it. Later that night the captain unlocked the room for me, so that I could check it one last time. I lifted the cloth, and there was only a jar of sand.
+:::
+:::type STATEMENT 4 · Tomas Reyes, engineer
+The oven in the galley is older than I am. At 22:05 it burned out and took all the lights with it. Nobody planned that. Nobody *could* plan that.
+I sign the engine log every ten minutes, and I was signing it at 21:30, 21:40, 21:50 and 22:00. You can see my black fingerprints next to each one. It took me eight minutes to bring the lights back.
+Everybody keeps asking me who stole the clock during those eight minutes. I'd like to ask a different question. Who says it was during those eight minutes?
+:::
+## Draw it
+Draw four boxes that show what happened to **the soup**. Use only Dr Vale's statement. Do not discuss it yet.
+:::raw
+<svg viewBox="0 0 640 150" width="100%"><g fill="none" stroke="#333" stroke-width="1.6"><rect x="4" y="4" width="152" height="140"/><rect x="164" y="4" width="152" height="140"/><rect x="324" y="4" width="152" height="140"/><rect x="484" y="4" width="152" height="140"/></g></svg>
+:::
+Now put it next to your partner's comic. **What is different, and which word makes it different?**
+:::lines 3
+## One more problem in Dr Vale's statement
+Read it again. She says she did two things at the moment when the lights went out. Can you find them? Can one person do both?
+:::lines 2
+## Write a trap
+Write three pairs of sentences. In each pair, only one verb changes, but the story becomes completely different.
+:::lines 7
+
+@@T 4 | Ten minutes fast
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 40 | **The long table.** They build one timeline, 21:15 to 23:30, from ten scraps of evidence |
+| 15 | **Cross out the innocent.** For each suspect: *can't have done it, because…* |
+| 20 | **Letter to the captain** asking permission to interview one person again |
+| 5 | Vote: whose alibi is thinnest? Write it on the wall |
+
+## The long table
+Unroll a big sheet of paper (or tape four A4 sheets together) and draw one line. Each boy has five scraps. A scrap goes on the line only after its owner has **read it aloud and explained where it belongs**. Two scraps are traps:
+- **The photo** is stamped 21:46, but Player B's repair note says Kit's camera is ten minutes fast. Real time: 21:36.
+- **The theatre clock** is five minutes slow. Player A's theatre report says the show stopped at 22:00; Player B's door sign proves that this was 22:05 by ship's time.
+:::key The finished line
+21:30 show starts · 21:35 cards begin (tea at 21:50) · **21:36 last photo of the clock** · 21:40 Kit to galley · 21:42 Vale orders soup · 21:50 cabin 13 sees somebody with a yellow scarf at the lockers · 22:00 Vale sits down · 22:04 Kit returns, case already covered · 22:05–22:13 dark · 22:08 Shaw at the door · 22:20 Lounge locked · 23:30 "discovered".
+**The gap:** between 21:36 and 22:04 nobody saw the clock. Longest free time inside that gap: Vale 17 minutes; Kit 4; everybody else 0.
+:::
+Don't let them stop at "Vale did it". They have opportunity. They still need **why** and **where is the clock**.
+
+## Cross out the innocent
+Insist on the full pattern: *Reyes **can't have taken** it, because he **was signing** the log every ten minutes.* One each, alternating, until five people are gone. If a boy says *mustn't have*, ask him if he means "it wasn't allowed".
+
+:::words
+receipt | paper that shows what you bought and when
+fast / slow | (of a clock) showing a time that is later / earlier than the real time
+gap | an empty space between two things
+opportunity | a chance to do something
+motive | a reason for committing a crime
+scrap | a small piece of paper
+eliminate | remove from a list
+permission | when someone allows you to do something
+:::
+
+@@A 4 | Ten minutes fast
+You have five scraps of evidence. Don't show them. Read one aloud, say where it belongs on the line, and place it only when your partner agrees. **At least one of your partner's scraps changes one of yours.**
+:::cards 2 105pt
+### A1 · Photograph
+The clock in its glass case, no cloth, plenty of people. Printed in the corner: **21:46**. On the back, in pencil: *"my only photo, sorry – K.L."*
+---
+### A2 · Order slip
+Table 9 · one onion soup · ordered **21:42** · initials B.
+---
+### A3 · Chef's note
+"Kit in my galley, washing up, 21:40 until 22:04. Slow, but he never left. Glass number 31 is missing."
+---
+### A4 · Letter under your door, from cabin 13
+"I was reading in bed with my door open. At ten to ten somebody opened the locker across the corridor. I didn't see a face. I saw a yellow scarf, and arms wrapped around something the size of a loaf of bread."
+---
+### A5 · Theatre report
+"Show began 21:25, stopped 22:00 when the lights failed. Mr Brandt did not leave the stage. (Times are from the clock on the theatre wall.)"
+:::
+## Cross out the innocent
+Take turns. Use this pattern: *____________ can't have taken it, because ____________.*
+:::lines 5
+## Letter to the captain
+You want to interview one person again. Ask politely, explain which facts don't fit, and say exactly what you need. The captain hates long letters and guesses. 90–120 words.
+:::lines 11
+
+@@B 4 | Ten minutes fast
+You have five scraps of evidence. Don't show them. Read one aloud, say where it belongs on the line, and place it only when your partner agrees. **At least one of your partner's scraps is wrong, and only you can prove it.**
+:::cards 2 105pt
+### B1 · Repair ticket
+"Camera belonging to K. Larkin. Problem: its clock runs **ten minutes fast**. Owner says he will fix it 'some day'."
+---
+### B2 · Engine log
+21:30 T.R. ✓   21:40 T.R. ✓   21:50 T.R. ✓   22:00 T.R. ✓
+22:05 ALL LIGHTS OUT (oven). 22:13 lights back.
+---
+### B3 · Steward's notebook
+"Card Room: Mrs Pruitt and Capt. Shaw. Started 21:35. Took them tea 21:50. Still there when it went dark. She has won eleven games."
+---
+### B4 · Benoît's apron pocket
+"Table 9 back at 22:00. Soup cold. Didn't want it heated. Took off her scarf and put it in her bag."
+---
+### B5 · Sign on the theatre door
+"PLEASE NOTE: the clock on the theatre wall is **five minutes slow**. Use ship's time."
+:::
+## Cross out the innocent
+Take turns. Use this pattern: *____________ can't have taken it, because ____________.*
+:::lines 5
+## Letter to the captain
+You want to interview one person again. Ask politely, explain which facts don't fit, and say exactly what you need. The captain hates long letters and guesses. 90–120 words.
+:::lines 11
+
+@@S 4 | The long table
+Tape these strips end to end, or copy the line onto a big sheet. Ship's time only.
+:::raw
+<svg viewBox="0 0 660 640" width="100%"><g stroke="#222" stroke-width="2"><path d="M20 100H640M20 310H640M20 520H640"/></g><g id="t" font-size="13" font-weight="650" text-anchor="middle"><g stroke="#222" stroke-width="2"><path d="M30 90v20M150 90v20M270 90v20M390 90v20M510 90v20M630 90v20M30 300v20M150 300v20M270 300v20M390 300v20M510 300v20M630 300v20M30 510v20M230 510v20M430 510v20M630 510v20"/></g><text x="30" y="135">21:15</text><text x="150" y="135">21:20</text><text x="270" y="135">21:25</text><text x="390" y="135">21:30</text><text x="510" y="135">21:35</text><text x="630" y="135">21:40</text><text x="30" y="345">21:40</text><text x="150" y="345">21:45</text><text x="270" y="345">21:50</text><text x="390" y="345">21:55</text><text x="510" y="345">22:00</text><text x="630" y="345">22:05</text><text x="30" y="555">22:05</text><text x="230" y="555">22:13</text><text x="430" y="555">22:20</text><text x="630" y="555">23:30</text></g></svg>
+:::
+
+@@T 5 | Say that again
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 15 | **The wall of words.** They prepare quotations to use against her |
+| 15 | **Warm-up witness:** Mrs Pruitt (you). She gives them the motive if they are clever |
+| 25 | **The second interview:** Dr Vale (you) |
+| 20 | **Who said what?** Writing the official record in reported speech |
+| 5 | Slip Auction, three slips only |
+
+## Rule of the day
+In this session a witness may refuse to answer any question that does not begin with **something somebody said**. "*You told the newspaper that the key had never left your neck. Is that still true?*" This forces reported speech for a real reason: to corner somebody.
+
+### Odile Pruitt: sharp, amused, bored by children until they are precise
+- Yes, she offered £200,000 on a napkin. "She went white. Not angry. *Frightened*."
+- What did Vale say? "She said it wasn't for sale and that **nobody was going to examine it closely, least of all me**."
+- If asked why that is strange: "My dear, an expert who doesn't want experts to look? Think."
+- Never says "it's a copy". If they say it, she lifts one eyebrow and pours tea.
+
+### Dr Vale: charming, quick, slowly running out of road
+Give ground in this order, one step for each quotation that contradicts her. Never confess today.
+1. "Did I say *one* minute? I may have said ten."
+2. "I walked on deck. I needed air." (But the waiter said she had been climbing stairs. Deck 4 to the open deck has no stairs. Player A may notice from the plan.)
+3. "Many people own yellow scarves." (Benoît saw her put it away.)
+4. "The key? Of course nobody else had it… I mean, somebody could have copied it."
+5. If they say the clock is a copy, or ask what the experts would have found: she stands up. "This interview is over." That *is* the answer.
+
+:::key The trap in her own words
+"The key has never left my neck" + "the lock was not broken" + "the seal on the other key was not broken" = she has just told everyone that only she could have opened the case.
+:::
+## Who said what?
+Official records use reported speech. Model on the board: *Dr Vale **claimed** that she **had walked** on deck. She **denied** taking the stairs. She **admitted** that…* Ask for three different reporting verbs each. Compare the two records: where do they disagree about what she said? You are the only one who knows.
+
+:::words
+claim | say something is true, perhaps without proof
+deny (+ -ing) | say that you didn't do it
+admit | agree, unwillingly, that something is true
+insist | say firmly, again and again
+least of all | especially not
+corner (v) | put someone where they can't escape
+quotation | someone's exact words
+reluctant | not really wanting to do something
+:::
+
+@@A 5 | Say that again
+Today a witness can refuse any question that doesn't start with **something somebody said**.
+*Not:* "Where did you go?"  *But:* "You said you had washed your hands for one minute. The waiter told us that…"
+
+## Your ammunition
+Only you have these. Turn each one into a question before you go in.
+- Newspaper: *"The key has never left my neck."*
+- Benoît: *"She was out of breath, as if she had been climbing stairs."*
+- Cabin 13: *"I saw a yellow scarf, and arms wrapped around something."*
+:::lines 7
+## Interview 1: Mrs Pruitt
+She offered money for the clock. Find out **what Dr Vale said** when she did.
+:::lines 3
+## Interview 2: Dr Vale
+Write down the exact words when she changes her story. You will need them.
+:::lines 5
+## The official record
+Six to eight sentences, no direct quotations. Use at least three of these: *claimed, admitted, denied, insisted, explained, refused, promised, suggested*.
+:::lines 10
+
+@@B 5 | Say that again
+Today a witness can refuse any question that doesn't start with **something somebody said**.
+*Not:* "Where did you go?"  *But:* "You said you had covered the case when the lights went out. Kit told us that…"
+
+## Your ammunition
+Only you have these. Turn each one into a question before you go in.
+- Dr Vale: *"I washed my hands, which took perhaps one minute."*
+- Dr Vale: *"I was still there when the lights went out,"* and also *"When the lights went out, I covered the case."*
+- The purser: *"The wax seal was not broken."*
+:::lines 7
+## Interview 1: Mrs Pruitt
+She saw Dr Vale's **face** that evening. Find out what she saw and why she thinks it matters.
+:::lines 3
+## Interview 2: Dr Vale
+Write down the exact words when she changes her story. You will need them.
+:::lines 5
+## The official record
+Six to eight sentences, no direct quotations. Use at least three of these: *claimed, admitted, denied, insisted, explained, refused, promised, suggested*.
+:::lines 10
+
+@@T 6 | Something is ticking
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 35 | **The plan of deck 3.** Eight rooms on each side, no labels. Each boy has half the clues |
+| 10 | **Four complaints.** Where is the ticking coming from? |
+| 15 | **Send the crew.** Each writes instructions; you follow them literally with a finger on the plan |
+| 15 | **What's in the locker:** the clock, and an envelope (print page 5 of the Table pack separately and hide it) |
+| 5 | Slip Auction, three slips |
+
+:::key Deck 3
+**Starboard, bow to stern:** cabin 10 · cabin 12 · **Locker C** · cabin 14 · linen store · cabin 16 · Locker D · cabin 18
+**Port, bow to stern:** Locker A · cabin 11 · cabin 13 · stairs · Locker B · cabin 15 · cabin 17 · cabin 19
+Only Locker C shares a wall with both cabin 12 and cabin 14, and cabin 13 is directly opposite it. There is exactly one solution (checked by computer), so if they are stuck, one of them has misread a clue. Ask them to read their clues aloud again, slowly.
+:::
+If they need a first step, ask: "Which two rooms do you know for certain without any thinking?" (10 at the bow end, 18 at the stern end.)
+
+## Send the crew
+The sailor (you) understands only what is written. "Go to the locker" → "Which one?" Stop at the first unclear word and hand the paper back. They rewrite until you reach Locker C. **Watch the trap:** starboard is on your right when you face the *bow*, but on your **left** when you face the *stern*.
+- Player A's sailor starts at the stairs: turn round to face the bow; it is the first door on the right after cabin 14.
+- Player B's sailor starts at the bow: it is the third door on the left.
+
+## What's in the locker
+Say: *You open the door. Under six orange life jackets, wrapped in a museum towel, something is ticking.* Give them the envelope (Table pack 6). It is the letter from the laboratory. Let one read it aloud while the other takes notes. Then silence. Wait for one of them to explain the whole case to you.
+
+:::words
+bow / stern | the front / the back of a ship
+port / starboard | the left / right side when you face the front
+opposite | on the other side, facing
+between | with one thing on each side
+linen | sheets and towels
+share a wall | have one wall that belongs to both rooms
+authentic | real, not a copy
+literally | taking words in their most exact meaning
+:::
+
+@@A 6 | Something is ticking
+There are sixteen rooms on deck 3: eight on the starboard (right) side and eight on the port (left) side. The labels have fallen off the plan. You have half of the clues. Your partner has the other half. Speak; don't show.
+:::box Your clues
+1. On the starboard side, the cabins have **even** numbers, and the numbers get bigger as you walk from the bow to the stern.
+2. Lockers and the linen store are **never** next to each other.
+3. Cabin 16 has a storage room (a locker or the linen store) on **both** sides of it.
+4. Locker C is nearer to the bow than Locker D.
+5. The stairs are directly opposite cabin 14.
+6. On the port side, the cabins have **odd** numbers, which also get bigger towards the stern.
+:::
+Starboard side: 10, 12, 14, 16, 18, Locker C, Locker D, linen store.
+Port side: 11, 13, 15, 17, 19, Locker A, Locker B, stairs.
+
+## Two complaints from last night (yours)
+:::hand
+**Cabin 12:** There was a ticking noise all night. At first I blamed my husband's watch. I have apologised to my husband.
+:::
+:::hand
+**Cabin 16:** The quietest night of my life. I heard nothing at all, not even the sea. Five stars.
+:::
+## Send the crew
+Write instructions for a sailor who is standing **at the bottom of the stairs, facing the stern**. He is not clever, he is in a hurry and he does exactly what the paper says.
+:::lines 8
+
+@@B 6 | Something is ticking
+There are sixteen rooms on deck 3: eight on the starboard (right) side and eight on the port (left) side. The labels have fallen off the plan. You have half of the clues. Your partner has the other half. Speak; don't show.
+:::box Your clues
+1. Cabin 10 is the first room at the **bow** end on the starboard side.
+2. Cabin 18 is the last room at the **stern** end on the starboard side.
+3. As you walk towards the stern, the room immediately after cabin 12 is a locker.
+4. The linen store is nearer to the bow than cabin 16.
+5. Locker B is directly opposite the linen store.
+6. Locker A is directly opposite cabin 10.
+:::
+Starboard side: 10, 12, 14, 16, 18, Locker C, Locker D, linen store.
+Port side: 11, 13, 15, 17, 19, Locker A, Locker B, stairs.
+
+## Two complaints from last night (yours)
+:::hand
+**Cabin 14:** Tick, tick, tick, behind the wall, from about ten to ten until morning. Is this a ship or a bomb?
+:::
+:::hand
+**Cabin 18:** Slept very well, thank you. The locker next door was silent.
+:::
+## Send the crew
+Write instructions for a sailor who is standing **at the bow end of the corridor, facing the stern**. He is not clever, he is in a hurry and he does exactly what the paper says.
+:::lines 8
+
+@@S 6 | Deck 3
+:::raw
+<svg viewBox="0 0 680 270" width="100%"><g fill="none" stroke="#222" stroke-width="2"><rect x="50" y="20" width="600" height="230"/><path d="M50 105H650M50 165H650M125 20V105M200 20V105M275 20V105M350 20V105M425 20V105M500 20V105M575 20V105M125 165V250M200 165V250M275 165V250M350 165V250M425 165V250M500 165V250M575 165V250"/></g><g font-size="12" font-weight="650"><text x="18" y="139" text-anchor="middle">BOW</text><text x="666" y="139" text-anchor="middle" transform="rotate(90 666 139)">STERN</text><text x="350" y="139" text-anchor="middle">corridor</text><text x="52" y="14">STARBOARD</text><text x="52" y="266">PORT</text></g></svg>
+:::
+===
+:::type NORDHAVN LABORATORY FOR OLD OBJECTS · Private and confidential
+Dear Dr Vale,
+
+Thank you for sending us the small piece of wood from the Halloran Clock. We have tested it three times, because we could not believe the first result.
+
+The tree that this wood came from was cut down about thirty-five years ago. The clock is said to have been made in 1796. These two facts cannot both be true.
+
+We are sorry to tell you that your clock must be a modern copy. It is an excellent one, but it is a copy. We do not know when the real clock was exchanged for it, or by whom.
+
+We understand that experts will examine the clock in public after it arrives on Tarn Island. Unless you tell them first, they will certainly notice what we have noticed.
+
+Yours sincerely,
+Dr A. Lindqvist
+:::
+:::hand
+(On the back, in different handwriting)
+Thirty years I have told people about this clock. I wrote a book about it. If it is lost at sea, it can be famous for ever. If it is examined, I am a fool.
+:::
+
+@@T 7 | The charge
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 15 | **What is she guilty of?** Talk (below) |
+| 40 | **Two documents.** A writes for the prosecution, B for the defence |
+| 15 | **Hostile editor.** They swap; each attacks the other's weakest sentence |
+| 10 | Prepare Session 8: choose witnesses |
+
+## What is she guilty of?
+Nobody else's property is missing. The clock was found. So is there a crime? Let them argue. Useful pushes: She lied to the captain. 84 people lost a day. If nobody had found it, the museum **would have received** £400,000. She let everybody suspect Kit. Shaw's family clock is a copy, and she **knew**.
+
+## Who gets which side
+Player A prosecutes and Player B defends (their pages are already printed that way). Tell them: in the last session you defend the side you got, not the side you like. A defence lawyer can't say she didn't do it (they have the scarf, the soup and the key). He **can** argue about why, how serious it is, and what should happen to her.
+
+## Hostile editor
+The rule: you may attack only the **weakest** sentence, and you must say why in English: *This isn't proved. / This doesn't follow. / You say "obviously", but…* The writer fixes it on the spot.
+
+:::box Certainty scale (put it on the wall)
+She **must have** gone down to deck 3. (we have proof) · She **may / might have** planned it for weeks. (possible) · She **can't have** been at the table. (impossible) · She **should have** told the museum. (it was right, and she didn't)
+:::
+:::words
+guilty / innocent | having done / not done the crime
+prosecution | the side that says someone is guilty
+defence | the side that protects the accused person
+insurance | money you receive if something is lost or damaged
+reputation | what people think of you
+serious | important and bad
+fair | treating people equally and correctly
+evidence | facts or objects that show what is true
+:::
+
+@@A 7 | The charge
+You are the **prosecution**. You must convince a judge that Dr Vale did something seriously wrong. You already know *that* she did it. The judge will ask: *so what?*
+
+## Build it
+1. **What she did**, in order, with times. (Past simple and past perfect. The judge likes order.)
+2. **How we know.** Use *must have* and *can't have*, and one piece of evidence for each.
+3. **Who was hurt by it.** Think of Kit, Captain Shaw, the passengers and the insurance company.
+4. **What should happen to her now.** Be precise. "She should be punished" is not an answer.
+
+Write 180–220 words. The first sentence must make a tired judge look up.
+:::lines 21
+:::box One thing only you know
+The insurance company has written to you. If the clock had stayed lost, the museum would have been paid £400,000, and Dr Vale signed the insurance papers **six days after** the letter from the laboratory arrived.
+:::
+
+@@B 7 | The charge
+You are the **defence**. You can't say she didn't do it. Everyone has seen the scarf, the soup and the key. Your job is to make the judge understand *why*, and to argue for what is fair.
+
+## Build it
+1. **Admit what is true**, quickly. A lawyer who admits small things is trusted with big things.
+2. **What she was afraid of.** She did not exchange the clock. Somebody else did, thirty-five years ago.
+3. **What she did not do.** Did she sell it? Break it? Accuse anybody?
+4. **What should happen to her now.** Be precise. "She should be forgiven" is not an answer.
+
+Write 180–220 words. The first sentence must make a tired judge look up.
+:::lines 21
+:::box One thing only you know
+Dr Vale had written a letter to the museum, telling the truth. It was in her cabin, in an envelope, with a stamp on it, dated **the day before** the crossing. She had not sent it.
+:::
+
+@@T 8 | The hearing
+| Minutes | What happens |
+|---|---|
+| 10 | Prepare. Set the room: judge's table, two small tables, one witness chair |
+| 45 | **The hearing.** You are the judge **and** any witness they call |
+| 10 | The decision |
+| 20 | **Front page.** Each writes the news report |
+| 5 | **Open the envelopes** from Session 1 |
+
+## Order of the hearing
+1. Prosecution speaks (3 minutes, notes allowed, no reading aloud).
+2. Defence speaks (3 minutes).
+3. Each side calls **two** witnesses. Put on a scarf, a coat or a jacket and become them. They answer as before.
+4. The other side may ask each witness three questions.
+5. **Objection!** A player may stop the other one if he states something that isn't in the evidence, or asks a question that contains its own answer ("You ran downstairs, didn't you?"). The judge decides at once.
+6. Each side calls Dr Vale last. Today she tells the truth.
+7. Closing words, one minute each. The secret from Session 7 can be used here or earlier. If a player forgets to use his, that is his loss.
+
+## Dr Vale, telling the truth
+"I wasn't protecting the clock. I was protecting the person I had been for thirty years." She answers every question honestly, including the insurance ("The papers came on the day they come every year. I **could have** stopped, and I signed") and the unsent letter ("I had it in my hand at the post box. Then it was closed. That's what I told myself").
+
+## The decision
+Decide on the quality of argument today, not on your opinion. Say one sentence from each boy that changed your mind, word for word. Then give a sentence that uses something from **both** proposals.
+
+## Envelopes
+They read out what they wrote in Session 1. Each corrects five things in his own old English with a red pen. Keep the page. It is the best progress report you will ever give a parent.
+
+:::box If they loved it
+One mystery is still open: **who exchanged the real clock, thirty-five years ago?** Nobody has decided. Homework that will not feel like homework: write the confession of that person.
+:::
+:::words
+hearing | an official meeting where a judge listens to both sides
+objection | saying in court that something isn't allowed
+neutral | not on anybody's side
+decision | a choice after thinking
+headline | the title of a news story
+confession | saying that you did something wrong
+convince | make someone believe you
+respect | the feeling that somebody deserves to be treated well
+:::
+
+@@A 8 | The hearing
+You speak first. Notes only: key words, no sentences.
+:::space 48mm
+## My two witnesses, and the question each one must answer
+| Witness | My question | The answer I need |
+|---|---|---|
+| | | |
+| | | |
+## Useful in court
+- *Is it true that…? / Would you agree that…? / Could you explain why…?*
+- *Objection! That isn't in the evidence. / Objection! He's putting words in the witness's mouth.*
+- *With respect, that's not what she said. She said that…*
+
+## Front page
+The *Tarn Island Messenger* wants 120–150 words and a headline of no more than seven words. You were in the room, but the paper is neutral, so nobody should be able to guess which side you were on.
+:::lines 16
+
+@@B 8 | The hearing
+You speak second, so listen hard: the best defence uses the other side's own words. Notes only: key words, no sentences.
+:::space 48mm
+## My two witnesses, and the question each one must answer
+| Witness | My question | The answer I need |
+|---|---|---|
+| | | |
+| | | |
+## Useful in court
+- *Isn't it possible that…? / Did you actually see…? / How sure are you that…?*
+- *Objection! That isn't in the evidence. / Objection! He's putting words in the witness's mouth.*
+- *My colleague is right about X. However, …*
+
+## Front page
+The *Tarn Island Post* wants 120–150 words and a headline of no more than seven words. You were in the room, but the paper is neutral, so nobody should be able to guess which side you were on.
+:::lines 16

@@ -1,0 +1,768 @@
+@num: 2
+@title: Two Islands
+@tagline: You rule one island. Your friend rules the other. Neither of you can survive alone, nobody will tell you what the other one is hiding, and every promise you write down will be read exactly as you wrote it.
+@color: #2f6b45
+@@T 0 | Before you start: how the islands work
+Each boy governs a nation for eight "years" (one session = one year). They trade, write contracts, answer crises and finally write the history of what they did. You play the **Harbour Master**: neutral, dry, and completely literal.
+
+:::key The one rule that does the teaching
+**A promise that is spoken is worth nothing. A promise that is written is enforced exactly as it is written.** If the contract says "Corvane will send some iron", then one grain of iron is enough. If it says "every year" and forgets to say when it ends, it never ends. You never warn them. You simply read the words aloud and do what they say.
+:::
+
+## The yearly turn (15 minutes, at the start of every session)
+1. **Harvest.** Each island adds its production.
+2. **Trade talks.** Five minutes, spoken. Then anything they want enforced must go into writing (one sentence is fine).
+3. **Pay.** Each island pays 3 food and 1 timber (to eat and keep warm). Ollamar also pays 1 salt to keep its fish; without it, 2 extra food goes bad.
+4. **Build.** One building at most per island per year.
+5. The Harbour Master checks old contracts: *Has everybody done what they wrote?* A kept promise: **+1 Trust** for the keeper. A broken one: **−2 Trust**.
+
+| | Corvane (Player A) | Ollamar (Player B) |
+|---|---|---|
+| Land | mountain, mines, goats, one sleeping volcano | forest, rice, fishing boats |
+| Starts with | 4 food, 1 timber, 4 iron, 4 salt | 6 food, 4 timber, 1 iron, 1 salt |
+| Harvest each year | +1 food, +3 iron, +3 salt | +6 food, +4 timber |
+| Can't live without | food, timber | salt; iron for buildings |
+
+| Building | Cost | What it does |
+|---|---|---|
+| Harbour | 3 timber, 2 iron | You may trade twice in a year |
+| School | 3 timber, 1 iron | You may see one secret of the other island per year |
+| Hospital | 3 timber, 3 iron | Protects you in Year 4 |
+| Lighthouse | 2 timber, 3 iron | Protects ships in Year 3 and Year 7 |
+| Watchtower | 2 timber, 2 iron | You hear bad news one session early |
+| Theatre | 4 timber, 1 iron | +2 Trust, once |
+| Fleet | 4 timber, 2 iron | Moves twice as many people in Year 7 |
+
+There is **not** enough timber for everybody to build everything (about 21 in eight years, while everything costs 42). That is on purpose. If an island can't pay for food, nobody dies: it loses 2 Trust and must write a public letter asking for help.
+
+## The eight years
+| | Year | Crisis | Language it forces |
+|---|---|---|---|
+| 1 | Two flags | founding a nation | description, first requests |
+| 2 | A promise is a trap | the first contract | precision, *shall, unless, at least, by / until* |
+| 3 | The comma | a wreck between the islands | relative clauses |
+| 4 | Four sick people | an illness nobody understands | conditionals, cause |
+| 5 | With the greatest respect | insults and a forged letter | tone, register |
+| 6 | A very generous company | a contract full of traps | reading small print, passive |
+| 7 | The mountain wakes | evacuation | third conditional, logistics |
+| 8 | Two histories | one past, two books | contrast, point of view |
+
+**Winning.** Each has three secret dreams worth points. Add Trust at the end. Announce both the points and the more important question: *Whose island would you move to, and why?*
+
+@@T 1 | Two flags
+| Minutes | What happens |
+|---|---|
+| 15 | **Blind maps.** They describe their islands; the other one draws |
+| 25 | **Founding papers.** Name three laws, a motto, a flag, one strange custom |
+| 15 | First yearly turn (explain it by doing it) |
+| 25 | **First letter** to the other ruler, delivered and answered |
+| 10 | Slip Auction |
+
+## Blind maps
+Player A describes Corvane from his page while Player B draws it, then the other way round. The one who draws may ask anything. Compare with the originals. Typical trouble: *in the north **of** the island* (inside it) and *north **of** the island* (outside it, in the sea). One boy will almost certainly put something in the water. Good.
+
+## Founding papers
+Three laws, and one must be a law no real country has. Ask of each: *What happens to a person who breaks it?* Write the answers with *anyone who…* or *whoever…*
+
+## First turn
+Play it slowly with real tokens (coins, beans, paper scraps). Corvane is short of food by Year 3 without a trade, and of timber at once. Ollamar's rice and fish rot without salt. Let them discover this. Don't say "you should trade".
+
+## First letter
+80–100 words: introduce yourself, say something kind, ask for something without showing how badly you need it. Deliver. The answer is written on the back.
+
+:::box Listen for
+Countable/uncountable: *how much iron, how many ships*; "a timber" → *some timber, a piece of timber*. The tokens make this natural: you can pick up one iron token, but it's still *some iron*.
+:::
+:::words
+govern | control a country
+custom | something people in a place usually do
+motto | a short sentence that expresses what you believe
+harvest | what the land gives you each year
+timber | wood for building
+mine | a deep hole where people dig for metal
+shortage | not enough of something
+desperate | needing something so badly you'd do anything
+:::
+
+@@A 1 | Corvane
+You rule **Corvane**. Read this, then hide it.
+:::box Your island
+A single mountain, Old Meg, stands in the middle and has been asleep for two hundred years. The capital, **Stair**, is on the south side; its streets are so steep that they have steps. There are iron mines in the east and white salt pools along the north coast. Goats live everywhere, including on roofs. There are no trees. A long thin beach on the west faces Ollamar. A mile north of the island, out in the sea, there is a small rock called the Tooth.
+
+Corvane people don't talk much, and they are proud of it. They never say thank you for food, because it means that you were hungry.
+:::
+## Every year
+Harvest: +1 food, +3 iron, +3 salt. You must pay 3 food and 1 timber.
+**Think:** what will you run out of, and when? Don't tell anybody until you have to.
+
+## Secret dreams (tell nobody until Year 8)
+1. **Respected.** The ruler of Ollamar thanks you *in writing* in three different years. (4 points)
+2. **Needed.** At the end, there is at least one written contract in which Ollamar still depends on you. (4 points)
+3. **Never beg.** You reach the end without ever using the words *please*, *need* or *help* in a letter to Ollamar. (5 points)
+
+## My nation
+Flag, motto, one strange custom, three laws (what happens to anyone who breaks them?)
+:::space 45mm
+:::lines 6
+## My first letter
+80–100 words. Introduce yourself, be friendly, and ask for something without showing how much you want it.
+:::lines 9
+
+@@B 1 | Ollamar
+You rule **Ollamar**. Read this, then hide it.
+:::box Your island
+Ollamar is flat, green and noisy with birds. A forest covers the northern half. South of the forest there are rice fields, and the capital, **Low Bell**, stands where the river meets the sea in the south-east. The town has a bell which rings when the fishing boats come home. There is no metal anywhere: people repair the same old nails again and again. A long bay on the east faces Corvane. Two miles south of the island there is a line of sharp rocks called the Teeth.
+
+Ollamar people love talking. A visitor who leaves in under three hours is thought to be angry.
+:::
+## Every year
+Harvest: +6 food, +4 timber. You must pay 3 food, 1 timber and 1 salt. If you can't pay the salt, 2 more food goes bad.
+**Think:** what will you run out of, and when? Don't tell anybody until you have to.
+
+## Secret dreams (tell nobody until Year 8)
+1. **Generous.** In three different years you send Corvane something and ask for nothing back. (4 points)
+2. **Free.** At the end, there is *no* written contract that still forces you to do anything. (4 points)
+3. **Loved.** The ruler of Corvane uses the word *friend* about you in a letter without being asked to. (5 points)
+
+## My nation
+Flag, motto, one strange custom, three laws (what happens to anyone who breaks them?)
+:::space 45mm
+:::lines 6
+## My first letter
+80–100 words. Introduce yourself, be friendly, and ask for something without showing how much you want it.
+:::lines 9
+
+@@S 1 | The great ledger
+Keep this on the table for all eight years. Use a pencil.
+| Year | Corvane food | timber | iron | salt | Ollamar food | timber | iron | salt |
+|---|---|---|---|---|---|---|---|---|
+| Start | 4 | 1 | 4 | 4 | 6 | 4 | 1 | 1 |
+| 1 | | | | | | | | |
+| 2 | | | | | | | | |
+| 3 | | | | | | | | |
+| 4 | | | | | | | | |
+| 5 | | | | | | | | |
+| 6 | | | | | | | | |
+| 7 | | | | | | | | |
+| 8 | | | | | | | | |
+
+| Building | Cost | What it does | Corvane | Ollamar |
+|---|---|---|---|---|
+| Harbour | 3 timber, 2 iron | trade twice in a year | | |
+| School | 3 timber, 1 iron | ask one secret question a year; the answer must be true | | |
+| Hospital | 3 timber, 3 iron | protects you if people fall ill | | |
+| Lighthouse | 2 timber, 3 iron | protects ships | | |
+| Watchtower | 2 timber, 2 iron | you hear bad news early | | |
+| Theatre | 4 timber, 1 iron | +2 Trust, once | | |
+| Fleet | 4 timber, 2 iron | moves twice as many people | | |
+
+**Trust: Corvane** 0 1 2 3 4 5 6 7 8 9 10 11 12    **Trust: Ollamar** 0 1 2 3 4 5 6 7 8 9 10 11 12
+Both islands start at 5.
+
+@@T 2 | A promise is a trap
+| Minutes | What happens |
+|---|---|
+| 15 | Yearly turn. Enforce any written promise from Year 1 with a perfectly straight face |
+| 20 | **Six broken contracts.** They hunt for loopholes |
+| 30 | **Write a real one.** Together, for at least three years |
+| 15 | **The lawyer's hour.** They swap copies and try to cheat |
+| 10 | Slip Auction |
+
+## Six broken contracts
+Table pack 2. For each: *How could a dishonest person keep every word and still cheat?*
+:::keyflow
+1. "Some fish": one fish is some fish. Say how much: *at least 3 food*.
+2. "Until winter" / "by winter": **until** = keep sending, stop at winter; **by** = send it any time before winter. The writer wanted *by*.
+3. "Corvane will send iron or salt and timber": who chooses? And *(iron or salt) and timber* or *iron or (salt and timber)*?
+4. "Ollamar may send food": *may* = is allowed to, not has to. Use **must** or **shall**.
+5. "Neither island will attack the other's ships in the bay": outside the bay is fine, then.
+6. "Unless it rains, Ollamar will pay one timber a day": what counts as rain? How many days? Forever? *Unless* = *if not*.
+:::
+## Write a real one
+They negotiate aloud first, then write **one** text of 5–8 sentences and both sign. It must say who, what, how much, by when, for how long, and what happens if somebody can't.
+
+## The lawyer's hour
+Each boy now tries to break the contract they have just signed. For every loophole he finds and explains in one clear sentence he gets 1 food. Then they may repair the text once. After that it is law. Keep it safe: you will enforce it for six more sessions.
+
+:::box Listen for
+*If Ollamar **will send** → If Ollamar **sends** food, Corvane will…* This is the mistake Chinese speakers make most in contracts. In this campaign it has a price: a condition in the wrong tense may be challenged by the other lawyer.
+:::
+:::words
+loophole | a mistake in a rule that lets you avoid it
+shall | must (in contracts)
+at least / at most | this number or more / or less
+by / until | not later than / continuing up to
+in advance | before it is needed
+sign | write your name to show you agree
+replace | give or take a new one instead
+valid | legally acceptable
+:::
+
+@@A 2 | A promise is a trap
+## Before the talks
+Only you know this: your salt pools are filling with rain. In Year 5 you will harvest **1 salt instead of 3**. A contract that promises salt "every year" could hurt you. Protect yourself without telling Ollamar why.
+
+Useful tools:
+- *Corvane shall send at least / at most … by the end of each year.*
+- *This agreement ends when… / unless both rulers agree to continue it.*
+- *If either island is unable to pay, it must…*
+
+## My limits
+| | What I hope for | What I'd accept | What I'll never accept |
+|---|---|---|---|
+| Food | | | |
+| Timber | | | |
+| How long? | | | |
+
+## My notes on our contract: where could he cheat?
+:::lines 8
+## Explain it to your people
+They can't read contracts. In 70–90 words, tell the people of Corvane what you have agreed and why it is good for them. No numbers.
+:::lines 8
+
+@@B 2 | A promise is a trap
+## Before the talks
+Only you know this: beetles are eating your forest. In Year 5 you will harvest **2 timber instead of 4**. A contract that promises timber "every year" could hurt you. Protect yourself without telling Corvane why.
+
+Useful tools:
+- *Ollamar shall send at least / at most … by the end of each year.*
+- *This agreement ends when… / unless both rulers agree to continue it.*
+- *If either island is unable to pay, it must…*
+
+## My limits
+| | What I hope for | What I'd accept | What I'll never accept |
+|---|---|---|---|
+| Salt | | | |
+| Iron | | | |
+| How long? | | | |
+
+## My notes on our contract: where could he cheat?
+:::lines 8
+## Explain it to your people
+They can't read contracts. In 70–90 words, tell the people of Ollamar what you have agreed and why it is good for them. No numbers.
+:::lines 8
+
+@@S 2 | Six broken contracts
+Every one of these was signed by honest people. Every one of them ended in a fight. How could a dishonest ruler keep **every word** and still cheat?
+:::cards 2 120pt
+### 1
+Ollamar will give Corvane some fish every month.
+---
+### 2
+Corvane will send salt to Ollamar until winter. *(The writer wanted one delivery, before the cold weather.)*
+---
+### 3
+Corvane will send iron or salt and timber.
+---
+### 4
+In a bad year, Ollamar may send food to Corvane.
+---
+### 5
+Neither island will attack the other island's ships in the bay.
+---
+### 6
+Unless it rains, Ollamar will pay Corvane one timber a day.
+:::
+===
+## Contract between Corvane and Ollamar
+:::lines 24
+Signed for Corvane: ________________________    Signed for Ollamar: ________________________
+
+@@T 3 | The comma
+| Minutes | What happens |
+|---|---|
+| 15 | Yearly turn |
+| 15 | **The news.** A ship has hit the rock between the islands |
+| 25 | **The Old Treaty.** Two copies. Something is different |
+| 25 | **Dividing the cargo.** Six crates, half the truth each |
+| 10 | Write the agreement and tidy up |
+
+## The news, read aloud
+:::say
+The merchant ship *Persimmon* ran onto a rock last night in the Middle Water, exactly halfway between your two islands. The crew are safe and they are rude. Six crates are still on the rock. The owner writes that it would cost more to collect them than they are worth, and that he doesn't care who has them. She was carrying a red flag. I mention the flag only because lawyers always ask.
+:::
+If either island has a **Lighthouse**, the crew thank it: +1 Trust for its owner.
+
+## The Old Treaty
+Each boy has "the same" treaty of 1702. They read clause 3 to each other. Read aloud, the clauses sound nearly identical, so they'll say "it's the same". Let them argue until one *spells out the punctuation* or notices the pause.
+:::key The comma
+Player A: *"The ships**,** which carry red flags**,** belong to Corvane."* All the ships belong to Corvane (and, by the way, they carry red flags).
+Player B: *"The ships which carry red flags belong to Corvane."* Only the red-flag ones do; it doesn't say who owns the others.
+The *Persimmon* carried a red flag, so on both copies it belongs to Corvane! But clause 4 differs too: A: *"The cargo**,** which is found on the rocks**,** belongs to Ollamar"* (all cargo); B: *"The cargo which is found on the rocks belongs to Ollamar"* (only that cargo). The crates are on a rock, so on **both** copies the **ship** is Corvane's and the **cargo** is Ollamar's. Except that clause 5 says: *"Whoever owns the ship must be paid fairly for the cargo."* So neither can win without the other.
+:::
+Don't give them the conclusion. Ask: "So who owns the ship? Who owns the boxes? Then what is clause 5 for?"
+Then five minutes: each writes one pair of sentences where two commas change the world. (*My brother, who lives in Beijing, …* = I have one brother.)
+
+## Dividing the cargo
+Each knows the true contents of three crates and only the label of the others. They may tell the truth, stay silent or refuse to answer, but **may not say anything false**. The Harbour Master fines a lie 2 Trust. This produces beautiful, careful English: *I'd rather not say. / I wouldn't choose that one if I were you.*
+:::key Crates
+1 "Seeds": rice that grows in salt water (+1 food every year; A knows). 2 "Glass": broken, worthless (B knows). 3 "Medicine": real; decides Year 4 (A knows). 4 "Books": hide a map of Old Meg's last eruption, useful in Year 7 (B knows). 5 "Tea": 3 food (A knows). 6 "Nails": 3 iron (B knows).
+:::
+:::words
+cargo | goods carried by a ship
+crate | a large wooden box
+wreck | a ship that has been destroyed
+treaty | an agreement between countries
+clause | one numbered part of a contract
+belong to | be the property of
+worthless | having no value
+bargain | discuss a price or deal
+:::
+
+@@A 3 | The comma
+You have found Corvane's copy of the Old Treaty. It is signed by both islands.
+:::type THE OLD TREATY · 1702 · Corvane copy
+**1.** Each island owns the sea for one mile around it.
+**2.** The water between is called the Middle Water, and both peoples may fish there.
+**3.** The ships, which carry red flags, belong to Corvane.
+**4.** The cargo, which is found on the rocks, belongs to Ollamar.
+**5.** Whoever owns the ship must be paid fairly for the cargo.
+:::
+Read it to your partner, one clause at a time. He has the Ollamar copy. **Is it the same treaty?** Check every mark, not only every word.
+:::lines 3
+Two commas can change the world. Write your own pair:
+:::lines 2
+
+## The six crates
+You may stay silent. You may refuse to answer. You may **not** say anything false.
+| Crate | Label | What you know |
+|---|---|---|
+| 1 | Seeds | Very special rice: it grows in **salt water**. +1 food every year for its owner, for ever |
+| 2 | Glass | nothing |
+| 3 | Medicine | It is real, and there is enough for four people |
+| 4 | Books | nothing |
+| 5 | Tea | Excellent. Worth 3 food in any harbour |
+| 6 | Nails | nothing |
+
+- *I'd rather not say why, but… / I'd be willing to… if you… / What makes you so interested in…?*
+## What we agreed, in writing
+:::lines 6
+
+@@B 3 | The comma
+You have found Ollamar's copy of the Old Treaty. It is signed by both islands.
+:::type THE OLD TREATY · 1702 · Ollamar copy
+**1.** Each island owns the sea for one mile around it.
+**2.** The water between is called the Middle Water, and both peoples may fish there.
+**3.** The ships which carry red flags belong to Corvane.
+**4.** The cargo which is found on the rocks belongs to Ollamar.
+**5.** Whoever owns the ship must be paid fairly for the cargo.
+:::
+Your partner will read you the Corvane copy, one clause at a time. **Is it the same treaty?** Check every mark, not only every word.
+:::lines 3
+Two commas can change the world. Write your own pair:
+:::lines 2
+
+## The six crates
+You may stay silent. You may refuse to answer. You may **not** say anything false.
+| Crate | Label | What you know |
+|---|---|---|
+| 1 | Seeds | nothing |
+| 2 | Glass | It was glass. Now it is sand with ideas. Worth nothing |
+| 3 | Medicine | nothing |
+| 4 | Books | Under the books there is a map of Old Meg, from the year it last exploded. It shows where the fire went |
+| 5 | Tea | nothing |
+| 6 | Nails | Three thousand of them. Worth 3 iron |
+
+- *I'd rather not say why, but… / I'd be willing to… if you… / What makes you so interested in…?*
+## What we agreed, in writing
+:::lines 6
+
+@@T 4 | Four sick people
+| Minutes | What happens |
+|---|---|
+| 15 | Yearly turn |
+| 30 | **Find the cause.** A logic puzzle in two halves |
+| 20 | **The medicine talks.** Conditions only |
+| 20 | **Public notice.** Warn people without frightening them |
+| 5 | Slip Auction, three slips |
+
+## Find the cause
+Four of eight villagers in the border fishing camp are ill: **Ada, Cora, Dov, Gil**. Healthy: Bram, Edda, Finn, Hana. Each boy has half of the facts.
+:::key
+No single fact fits. The sick are exactly the people who **went to Tuesday's market AND ate the fish**. The fish on sale that Tuesday had not been salted. Edda and Finn ate fish, but not Tuesday's. Bram and Hana were at the market but didn't eat fish.
+:::
+Push for full reasoning: *It can't be the water, because Bram drinks from the north well **and he's fine**. If it **were** the mushrooms, Finn **would be** ill.* Refuse any conclusion that isn't tested against a healthy person.
+**Then the awkward question:** why wasn't the fish salted? Check the ledger. If Ollamar has ever failed to get its salt, or if salt was expensive, whose fault is this? Let them argue for three minutes.
+
+## The medicine talks
+Whoever has crate 3 has medicine for four people. Two of the sick are from Corvane (Dov, Gil), two from Ollamar (Ada, Cora). For ten minutes every sentence in the negotiation must contain one of: *if, unless, as long as, provided that, otherwise, in case*. An island with a **Hospital** can cure two people without medicine. If nobody took crate 3, the Harbour Master sells the medicine for 4 of anything.
+
+## Public notice
+70–90 words for a wall in the camp. Everyone must know what to do; nobody must panic; nobody must be blamed. Compare: which sentence would make *you* run away?
+:::words
+symptom | a sign that you are ill
+cause | the thing that makes something happen
+cure | make someone healthy again
+otherwise | if not
+provided that | only if
+in case | because something might happen
+blame | say that someone is responsible for something bad
+go off / go bad | (of food) become too old to eat
+:::
+
+@@A 4 | Four sick people
+Eight people live in the fishing camp. **Ada, Cora, Dov and Gil** are ill. Bram, Edda, Finn and Hana are healthy. Your doctor has asked everybody three questions:
+| | Was at Tuesday's market | Drinks from the north well | Works outdoors |
+|---|---|---|---|
+| Ada | yes | yes | no |
+| Bram | yes | yes | yes |
+| Cora | yes | yes | no |
+| Dov | yes | no | yes |
+| Edda | no | yes | no |
+| Finn | no | no | yes |
+| Gil | yes | no | yes |
+| Hana | yes | no | no |
+
+Your partner's doctor asked three *different* questions. What makes people ill?
+- *It can't be …, because … is healthy and …*
+- *If it were …, then … would be ill too.*
+- *What do they all have in common that the others don't?*
+:::lines 6
+## The medicine talks
+Dov and Gil are **yours**. For ten minutes, every sentence must contain *if, unless, as long as, provided that, otherwise* or *in case*. Write three before you begin.
+:::lines 4
+## Public notice (70–90 words)
+Tell the camp what has happened and what to do. Nobody must panic. Nobody must be blamed.
+:::lines 8
+
+@@B 4 | Four sick people
+Eight people live in the fishing camp. **Ada, Cora, Dov and Gil** are ill. Bram, Edda, Finn and Hana are healthy. Your doctor has asked everybody three questions:
+| | Ate fish this week | Ate wild mushrooms | Ate goat's cheese |
+|---|---|---|---|
+| Ada | yes | no | yes |
+| Bram | no | no | yes |
+| Cora | yes | yes | no |
+| Dov | yes | yes | no |
+| Edda | yes | no | yes |
+| Finn | yes | yes | no |
+| Gil | yes | no | yes |
+| Hana | no | yes | no |
+
+Your partner's doctor asked three *different* questions. What makes people ill?
+- *It can't be …, because … is healthy and …*
+- *If it were …, then … would be ill too.*
+- *What do they all have in common that the others don't?*
+:::lines 6
+## The medicine talks
+Ada and Cora are **yours**. For ten minutes, every sentence must contain *if, unless, as long as, provided that, otherwise* or *in case*. Write three before you begin.
+:::lines 4
+## Public notice (70–90 words)
+Tell the camp what has happened and what to do. Nobody must panic. Nobody must be blamed.
+:::lines 8
+
+@@T 5 | With the greatest respect
+| Minutes | What happens |
+|---|---|
+| 15 | Yearly turn. **Bad year:** Corvane harvests 1 salt, Ollamar 2 timber. Old contracts still count |
+| 20 | **What I think / what I write.** Turning anger into diplomacy |
+| 25 | **The forged letter** |
+| 25 | **A letter that repairs something** |
+| 5 | Slip Auction, three slips |
+
+## What I think / what I write
+Table pack 5 has eight angry thoughts. In turns, they make each one suitable for a king's breakfast table, without losing the message. Then play it backwards: read them a polite sentence, and they say what it really means.
+:::keyflow Possible answers
+"You're lying" → *I'm not sure that is quite accurate.* · "Pay me now" → *We would be grateful to receive the iron by Friday.* · "That's a stupid idea" → *That is an interesting idea, and I can see one or two difficulties.* · "No" → *I'm afraid that won't be possible at the moment.* · "You forgot, again" → *You may have been too busy to notice that…* · "I'm not sorry" → *We regret that you were disappointed.* · "I don't trust you" → *Perhaps we could put that in writing.* · "This is your fault" → *It seems that there has been a misunderstanding.*
+Notice the machinery: *a little, perhaps, would, seem, I'm afraid*, and the passive.
+:::
+## The forged letter
+Three letters from old Admiral Teague have arrived. One is a forgery, written to start a war. Player A has letter 1 and notes on **how he writes**; Player B has letters 2 and 3 and notes on **his life**.
+:::key
+Letter 3 is forged. He never shortens words (*don't, can't*), but letter 3 does. He always calls a ship "she"; letter 3 says "it". He lost two fingers and can't play the violin any more, but letter 3 says he played last night. And he ends "Yours, with wet boots", while letter 3 ends "Best wishes". In letter 2 "Low Bell has no clock" looks like an error, but it is true: it has a bell.
+:::
+Ask who gains if the islands fight. Leave it open: Year 6 answers it.
+
+## A letter that repairs something
+By Year 5 at least one promise has been broken or one feeling hurt. 100–120 words: say what happened, admit your part, propose something. No *but* after *sorry*.
+:::words
+diplomatic | careful not to upset people
+forge / forgery | make a false copy / a false copy
+tone | the feeling behind the words
+regret | be sorry (formal)
+grateful | thankful
+accurate | correct
+gain | get an advantage
+misunderstanding | when someone gets the wrong idea
+:::
+
+@@A 5 | With the greatest respect
+## The forged letter
+Three letters have come from Admiral Teague, the old sailor whom both islands trust. **One is false.** You have letter 1, and a page about how he writes. Your partner has two other letters.
+:::hand
+**Letter 1**
+To both rulers. I have watched your lights from my window for eleven years and I am glad that there are more of them now. The *Persimmon* is still on her rock. She does not complain. I cannot say the same for her crew. I do not know who will rule after you, so please be good at it while you can.
+Yours, with wet boots, Teague
+:::
+:::box How he writes (from his old secretary)
+- He never makes words short. He writes *I do not*, never *I don't*. He says that short words are for people who are running.
+- A ship is always *she*.
+- He ends every letter in the same five words.
+:::
+Ask your partner to read his letters aloud **slowly**. Which one is false? How many proofs can you find?
+:::lines 4
+## A letter that repairs something
+Something has gone wrong between the islands in five years. Say what happened, admit your part of it, and offer something. 100–120 words. You may not write *but* after *sorry*. (And remember your secret dreams.)
+:::lines 12
+
+@@B 5 | With the greatest respect
+## The forged letter
+Three letters have come from Admiral Teague, the old sailor whom both islands trust. **One is false.** You have letters 2 and 3, and a page about his life. Your partner has another letter.
+:::hand
+**Letter 2**
+To both rulers. I am told that Low Bell has no clock and that nobody there has ever been late. I would like to live in such a place, but I am too old to move my books. Last week I saw a fishing boat come home without a light. She was lucky. Luck is not a plan.
+Yours, with wet boots, Teague
+:::
+:::hand
+**Letter 3**
+To both rulers. I played my violin last night and thought of you. I must warn you that the other island is building a warship. I've seen it with my own eyes. Don't answer this letter and don't talk to each other about it, because spies are everywhere. Attack before it's finished.
+Best wishes, Teague
+:::
+:::box About his life (from a newspaper)
+Admiral Teague, 81, lives alone on the south coast with four thousand books. He was a fine musician until he lost two fingers in a storm eleven years ago.
+:::
+Read your letters aloud **slowly**, and ask your partner about the letter he has. Which one is false? How many proofs can you find?
+:::lines 3
+## A letter that repairs something
+Something has gone wrong between the islands in five years. Say what happened, admit your part of it, and offer something. 100–120 words. You may not write *but* after *sorry*. (And remember your secret dreams.)
+:::lines 12
+
+@@S 5 | What I think / what I write
+Cut them out. Take turns. The king is eating breakfast; he must understand your message and still finish his egg.
+:::cards 2 112pt
+### You're lying.
+---
+### Pay me. Now.
+---
+### That's a stupid idea.
+---
+### No.
+---
+### You forgot. Again.
+---
+### I'm not sorry.
+---
+### I don't trust you.
+---
+### This is all your fault.
+:::
+
+@@T 6 | A very generous company
+| Minutes | What happens |
+|---|---|
+| 15 | Yearly turn |
+| 10 | **The salesman** (you): a five-minute speech |
+| 30 | **Seven traps.** They read the small print; each has a different half |
+| 20 | **The hearing.** They question the company; you answer in the passive |
+| 15 | **The reply:** one letter, two signatures |
+
+## The salesman
+Smile the whole time. Use *amazing* a lot.
+:::say
+Rulers! Friends! May I call you friends? The Brightwater Company would like to give you a gift. Yes, a gift. Forty food. Each! Now. This afternoon! And all we ask in return is permission to look for a few little stones under your beautiful islands. You won't even notice that we're here. Everybody else has signed. There's just one tiny thing: the offer ends today.
+:::
+Forty food is more than they've seen in their lives. Do not wink.
+
+## Seven traps
+:::keyflow
+**In A's half:** (1) "a gift of up to 40 food": *up to* 40 can be zero. (2) "The Company may take what it finds **on, in or under** the islands": goats, houses, people's furniture. (3) "for a period of 99 years, starting when the work is finished": it can start never and end never. (4) "The Company will repair any damage **that it considers serious**": it decides.
+**In B's half:** (5) "The islands shall not discuss this agreement with anyone, **including each other**." (6) "If either island breaks a rule, **both** shall return the gift **twice**." (7) "This offer was explained to the rulers, and they were happy with it": signing means you agree that you were happy.
+Accept clause 3 (*during working hours*) and clause 10 (the holes) as traps too, if they can explain why. The numbers in brackets above only count the traps; they aren't the clause numbers.
+Extra: the letter is signed by the same hand that ends letters "Best wishes". So who forged the Admiral's letter?
+:::
+## The hearing
+Each prepares five questions. You answer like a company: *Mistakes were made. It was decided that… The matter is being looked into.* They must push you to name the person: **By whom? Who exactly decided?** That is the passive, learned as a way of hiding, which is why it's worth recognising.
+
+## The reply
+One letter, 120 words, signed by both rulers. Refuse, or accept with changes. If they accept without changes, **take everything**: both islands lose 8 of anything next year. If one signs secretly, clauses 7 and 9 begin to work. Lovely chaos.
+:::words
+small print | the details people don't read
+generous | giving more than is expected
+up to | as much as, but perhaps less
+consider | think, have the opinion
+period | a length of time
+permit / permission | allow / being allowed
+mislead | make someone believe something untrue
+reject | say no to an offer
+:::
+
+@@A 6 | A very generous company
+You have pages 1–2 of the contract. Your partner has pages 3–4. The company was "surprised" that the pages were separated.
+:::docflow BRIGHTWATER COMPANY · Agreement · pages 1–2 of 4
+**1.** The Company is happy to offer each island a gift of up to 40 food.
+**2.** In return, the Company may look for minerals anywhere on the islands and may take what it finds on, in or under them.
+**3.** The Company will respect the traditions of the islands at all times during working hours.
+**4.** This agreement is for a period of 99 years, starting on the day when the work is finished.
+**5.** The Company will repair any damage that it considers serious.
+**6.** The islands will provide the workers with fresh food. The workers will provide the islands with interesting conversation.
+:::
+There are **at least four real traps** on your pages. For each one, write what it *seems* to say and what it *really* says.
+| Clause | It seems to say… | It really says… |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+
+## The hearing
+Prepare five questions. When they say "mistakes were made", ask **by whom**.
+:::lines 6
+## Our reply
+Written together, signed by both. 120 words. (Unless one of you has a different idea.)
+:::lines 10
+
+@@B 6 | A very generous company
+You have pages 3–4 of the contract. Your partner has pages 1–2. The company was "surprised" that the pages were separated.
+:::docflow BRIGHTWATER COMPANY · Agreement · pages 3–4 of 4
+**7.** The islands shall not discuss this agreement with anyone, including each other.
+**8.** The Company's flag, which is yellow, may be used on all beaches, buildings and goats.
+**9.** If either island breaks one of these rules, both islands shall return the gift twice.
+**10.** The Company is not responsible for noise, dust, holes, or anything that falls into a hole.
+**11.** This agreement was explained to the rulers, and they were happy with it.
+**12.** We are always here to help.
+*Best wishes, The Brightwater Company*
+:::
+There are **at least three real traps** on your pages, and one strange detail that you may have seen before. For each one, write what it *seems* to say and what it *really* says.
+| Clause | It seems to say… | It really says… |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| Detail | | |
+
+## The hearing
+Prepare five questions. When they say "mistakes were made", ask **by whom**.
+:::lines 6
+## Our reply
+Written together, signed by both. 120 words. (Unless one of you has a different idea.)
+:::lines 10
+
+@@T 7 | The mountain wakes
+| Minutes | What happens |
+|---|---|
+| 10 | Yearly turn, interrupted by you: bang on the table |
+| 30 | **Seven hundred people.** Where will everybody sleep? |
+| 15 | **Three boats, one night** |
+| 25 | **If only.** Looking back at seven years |
+| 10 | Slip Auction |
+
+## Seven hundred people
+Old Meg is smoking. Everyone on Corvane must be moved to Ollamar tonight. Player A knows the six groups; Player B knows the four buildings.
+:::key There is exactly one solution (checked by computer)
+**Harbour Hall (220):** patients 60 + pupils 140. **Timber Sheds (200):** miners 120 + goatherds 80 (and goats). **Schoolhouse (200):** families 200. **Monastery (100):** elders 100.
+Steps: goats → only the Sheds; patients need the doctor → Hall; families can't be with patients and are too many for the Monastery; Sheds are already used by goats → Schoolhouse; pupils don't fit in the Monastery and may not be with the goats → Hall; elders fit only in the Monastery (Hall has 20 places left); miners → Sheds.
+:::
+## Three boats, one night
+Each trip carries 100 people; there is time for **six** trips, so 600 people. A **Fleet** doubles this. A **Lighthouse** gives one more trip. The map from crate 4 gives one more (it shows a safe beach). If they can move everybody: +3 Trust each. If not, who waits for morning? They must decide and say it to the group's leader (you), face to face. *I'm afraid I have to tell you that…*
+Those who wait are safe: Old Meg only coughs. But they'll remember.
+
+## If only
+Give each a slip with three real facts from **their own** ledger and letters ("In Year 3 you took the tea"). They say and then write: *If we **had built** the Fleet, nobody **would have waited**. If you **hadn't sold** me salt, we **might have lost** the fish.* Six sentences each: two about your own mistakes, two about his, two that are thanks.
+:::box Watch out
+*If I **would have** known* is common even among native speakers. In writing: *If I **had** known*.
+:::
+:::words
+erupt / eruption | (of a volcano) explode with fire
+evacuate | move people out of a dangerous place
+shelter | a safe place to stay
+elderly / the elders | old / the old people of a group
+refugee | someone who must leave their home to be safe
+capacity | how many a place can hold
+priority | the thing that must come first
+in hindsight | looking back, knowing what you know now
+:::
+
+@@A 7 | The mountain wakes
+Old Meg is smoking. By morning there must be nobody left on Corvane. These are your people. Your partner knows the buildings.
+| Group | People | What you know about them |
+|---|---|---|
+| Miners | 120 | They can sleep anywhere and they do |
+| Goatherds | 80 | They will not leave without their goats |
+| Families with babies | 200 | They can't share a building with people who are ill |
+| Patients | 60 | They must be near a doctor |
+| Pupils | 140 | One noisy school. They must not sleep near animals; half of them are allergic |
+| Elders | 100 | They have climbed a volcano every day of their lives. They like silence |
+
+**No group may be divided.** Find out about the buildings and place all six groups.
+:::lines 4
+## If only
+Your teacher will give you three facts from your own history. Then write six sentences: two about your mistakes, two about his, and two that are really a thank-you.
+*If we had …, we would / might / could have …*
+:::lines 10
+## Speech to the people who had to wait
+Short, honest, spoken. Three key words only:
+:::lines 2
+
+@@B 7 | The mountain wakes
+Corvane's mountain is smoking. Tonight seven hundred people are coming to Ollamar. These are your buildings. Your partner knows the people.
+| Building | Room for | What you know about it |
+|---|---|---|
+| Harbour Hall | 220 | The only doctor on the island lives next door |
+| Timber Sheds | 200 | The only place where animals are allowed |
+| Schoolhouse | 200 | Warm, dry, and far from everything |
+| Monastery | 100 | 312 steps. The monks ask for complete silence, so nobody under eighteen may stay |
+
+**No group may be divided.** Find out about the groups and give each of them a building.
+:::lines 4
+## If only
+Your teacher will give you three facts from your own history. Then write six sentences: two about your mistakes, two about his, and two that are really a thank-you.
+*If we had …, we would / might / could have …*
+:::lines 10
+## Speech to your own people
+Seven hundred strangers will eat your rice this winter. Tell Ollamar why. Three key words only:
+:::lines 2
+
+@@T 8 | Two histories
+| Minutes | What happens |
+|---|---|
+| 10 | Last yearly turn |
+| 30 | **Two history books.** Each writes the same eight years |
+| 20 | **The historians meet.** Find the disagreements |
+| 20 | **One island or two?** Final talks |
+| 10 | Dreams opened, points counted |
+
+## Two history books
+Before writing, put every letter, contract and notice on the table: these are their sources. 200–250 words each, for the schoolchildren of their own island. They may not lie. They **may** choose what to mention, what to leave out and which adjectives to use.
+
+## The historians meet
+They swap books and mark three things: a fact that is in both; something the other book *left out*; a word that isn't neutral ("*finally* paid", "*so-called* contract"). Then together they write a single paragraph (80 words) about the wreck of the *Persimmon* that both can sign. This is hard, and it is the best writing task in the campaign.
+Useful: *while, whereas, although, despite + -ing, according to*. Note for Chinese speakers: **although** or **but**, never both.
+
+## One island or two?
+The refugees want to stay. Should the islands become one country? Name, flag, capital, language on the signs, who rules? They have fifteen minutes and must finish with a signed page or a signed disagreement. Both are fine.
+
+## Counting
+Secret dreams + Trust + 1 point per building. Read the dreams aloud. The best moment is usually *"So THAT's why you never said please."*
+:::words
+source | where information comes from
+neutral | not on anybody's side
+leave out | not include
+so-called | a word that shows you don't believe the name
+whereas | but, when you compare two things
+despite | without being stopped by
+union | when two things become one
+heritage | what a people receive from their past
+:::
+
+@@A 8 | Two histories
+Write the history of these eight years for the schoolchildren of Corvane. 200–250 words. Use your letters and contracts as sources. You may not lie. You may choose what to leave out.
+- *While Ollamar was…, Corvane… / Although…, … / Despite having no…, … / According to the contract of Year 2, …*
+:::lines 24
+## Reading his book
+| The same fact in both | Something he left out | A word that isn't neutral |
+|---|---|---|
+| | | |
+| | | |
+## One island or two? Before the talks, write what you want most and what you'd give up for it.
+:::lines 3
+
+@@B 8 | Two histories
+Write the history of these eight years for the schoolchildren of Ollamar. 200–250 words. Use your letters and contracts as sources. You may not lie. You may choose what to leave out.
+- *While Corvane was…, Ollamar… / Although…, … / Despite having no…, … / According to the contract of Year 2, …*
+:::lines 24
+## Reading his book
+| The same fact in both | Something he left out | A word that isn't neutral |
+|---|---|---|
+| | | |
+| | | |
+## One island or two? Before the talks, write what you want most and what you'd give up for it.
+:::lines 3

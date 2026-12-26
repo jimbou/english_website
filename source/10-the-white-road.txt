@@ -1,0 +1,649 @@
+@num: 10
+@title: The White Road
+@tagline: Station Nine has been silent for forty days. Between you and the station lie eight days of ice, and the story of the journey is cut into two books. You hold one. He holds the other.
+@color: #274c8e
+@@T 0 | Before you start: one story, two books
+This is an adventure in which **every choice is made aloud**. The story has 46 numbered sections: Player A holds the odd ones, Player B the even ones. When an arrow says → 14, B turns to 14 and reads it **aloud**. Neither ever sees the whole road.
+A is the **Navigator** and has the map notes. B is the **Quartermaster** and has the field guide. For nearly every decision, the map *and* the guide are needed. If they choose badly, it's usually because someone didn't mention something. That's the lesson, and you don't have to say it.
+
+:::key Running the numbers (Table pack 1)
+**Each day costs 1 Food.** When there's no Food left, a day costs 1 Warmth. If Warmth reaches 0, nobody dies: they must stop, burn something from the sledge (cross out one item) and get 3 Warmth back. Items matter later, so every loss hurts.
+**When they reach Station Nine, set Day to 8**, whatever the sheet says: they'd miscounted, or a storm kept them in the tent. It costs no Food.
+Start: Food = 4 for each food box · Warmth 4, plus 2 for the tent, plus 2 for the stove (only with a fuel can), plus 2 for the blankets.
+:::
+| | Stage | Sections | Puzzle | Writing |
+|---|---|---|---|---|
+| 1 | Sixty kilos | 1–6 | packing: weights in one book, uses in the other | a list with reasons |
+| 2 | The singing lake | 7–14 | which ice will carry us? | logbook, by the Navigator |
+| 3 | The warm stove | 15–22 | putting a torn diary in order | a report on what must have happened |
+| 4 | White | 23–28 | an ice field, and a compass that lies | instructions |
+| 5 | The man on the ice | 29–34 | does his story fit? | two views of one stranger |
+| 6 | Sixteen minutes | 35–40 | four people, one lamp, one bridge | persuasive speech |
+| 7 | Station Nine | 41–46 | five votes and two new ones | description |
+| 8 | Thirty words | | what do we tell the world? | message, report, private page |
+
+:::keyflow The secret of Station Nine (don't reveal it before Session 7)
+Under the ice near the station, five scientists found a warm, dark lake full of small living lights, unlike anything known. If the world hears about it, companies and ships will come, and it will be gone in ten years. The five voted: three for silence, two for telling. They took the valve out of their radio so that nobody could break the agreement alone. **Halvard Moe**, the radio operator, who wanted to tell, left at night with photographs. **Dr Sunniva Aas** followed him in order to bring him back, taking the valve with her, and hid it in the hut.
+Both are decent people. Play them so that each is convincing.
+:::
+The logbook is written in turn: A after stages 2, 4, 6 and B after stages 3, 5, 7. Keep it in a real notebook. When the plan has no minutes for it, it's finished at home. After eight sessions it's a small book that they wrote themselves.
+
+@@T 1 | Sixty kilos
+| Minutes | What happens |
+|---|---|
+| 10 | Read sections 1 and 2 |
+| 40 | **The packing table** |
+| 10 | Sections 3 to 6: the first day |
+| 25 | **A list with reasons.** Writing |
+| 5 | Fill in the expedition sheet |
+
+## The packing table
+Cut out the item cards (Table pack 1). **A knows the weights, B knows what each thing is for** and which warnings go with it. The sledge carries 60 kg; everything together weighs 110. They have to give each other the information and argue for every kilo: *We can do without… · It's not worth taking… · What if…? · I'd rather have… than…*
+:::key
+There's no perfect answer. The dog food is necessary (8). A sensible sledge: dog food 8, tent 12, stove 5, one fuel can 8, two food boxes 20, rope 4, lamp 3 = 60. Then there are no blankets, no medicine and no radio. That hurts, and it should. Useful later: rope (stage 2), ice axe (2), skis (2), medicine (5), blankets (4), lamp (6), radio (7), violin (5).
+:::
+**Countable or not:** *a can of fuel, some fuel, two boxes of food, a piece of rope.* The cards force it.
+
+## A list with reasons
+A letter to the expedition office, 120 words: what you're taking and, more importantly, **what you left behind and why**. One sentence must begin *Although…* and one *In case…* (*We're taking the rope **in case** the ice **breaks**.* Not *will break*.)
+:::words
+sledge | a vehicle that slides over snow
+expedition | a long, organised journey with a purpose
+supplies | food and things you need for a journey
+blanket | a warm cover for a bed
+do without | manage although you haven't got something
+in case | because something might happen
+essential | completely necessary
+worth (+ -ing) | useful enough to do
+:::
+
+@@A 1 | Sixty kilos · Navigator
+You have the **odd** sections and the map notes. Read your sections **aloud** when the story calls for them, and no sooner.
+#### 1
+The letter is short. *Station Nine has not answered the radio for forty days. Five people work there. The aeroplanes cannot fly before spring. You know the ice better than anybody else. Will you go?* You're standing in the harbour of Port Varn, with two dogs called Biscuit and Major and a sledge that can carry exactly sixty kilos. It's the first of February. The sun rises at eleven and sets at two. → 2
+#### 3
+The first day is easy, and that's what worries you. The snow is hard, the sky is green in the south, and the dogs pull as if it were a game. By the evening the lights of the port are only a thin line behind you. Then they're gone. You can now ask yourselves the question that everybody asks on the first night: what did we forget? **[Day 1. Food −1]** → 4
+#### 5
+You take the marked road. The poles are old, but they're still standing, and each has a number burnt into the wood. At pole 40 there's a red scarf, tied in a careful knot. Nobody loses a scarf like that. Somebody wanted it to be seen. → 6
+:::box What only you know: the weights
+Tent 12 kg · stove 5 · fuel can 8 (there are two) · box of food 10 (there are three) · rope 4 · lamp 3 · radio 9 · medicine 3 · skis 7 · ice axe 2 · blankets 6 · chocolate 1 · book of maps 1 · dog food 8 · violin 3. **The sledge breaks at 61.**
+:::
+## A list with reasons
+A letter to the expedition office: what you're taking, what you're leaving behind, and why. 120 words. One sentence with *Although…*, one with *in case*.
+:::lines 14
+
+@@B 1 | Sixty kilos · Quartermaster
+You have the **even** sections and the field guide. Read your sections **aloud** when the story calls for them, and no sooner.
+#### 2
+Before you say yes, an old woman comes out of the harbour office and puts a book in your hand. It's a field guide. Half the pages are full of her own notes. "I did the White Road eleven times," she says. "People don't die there because they're weak. They die because one of them noticed something and was too polite to mention it." Then she looks at the sledge and says, "Sixty kilos. Choose well." **Pack now.** When you've finished: → 3
+#### 4
+In the tent (or under the sledge, if you left the tent behind) you listen to the ice. In the morning the road divides. On the left there's a line of wooden poles, the marked road. On the right somebody has made a new track with a single narrow sledge. The new track is shorter. Decide together. The poles: → 5. The track: → 6
+#### 6
+Now the two ways meet again, and there's the other sledge track, running beside the poles. You kneel down. The edges are still sharp, so it's less than two days old. But the feet beside it point **towards you**, not away from you. Somebody came from the direction of Station Nine, and didn't come to Port Varn. **End of stage 1.**
+:::box What only you know: what things are for
+**Dog food:** without it the dogs stop after two days. **Tent, blankets:** warmth. **Stove:** warmth, but useless without fuel. **Rope:** "for lakes, cliffs and arguments". **Lamp:** burns for only sixteen minutes at full light. **Radio:** heavy. *Station Nine has one of its own, but it isn't working.* **Medicine:** for frozen fingers; "not only for your own". **Skis:** make you twice as fast in deep snow. **Ice axe:** gets you out of water. **Violin:** "I took it nine times. Don't laugh." **Chocolate:** for the worst moment. **Book of maps:** "Your partner has copied the important pages. Take it only if you've got a kilo to spare."
+:::
+## A list with reasons
+A letter to the expedition office: what you're taking, what you're leaving behind, and why. 120 words. One sentence with *Although…*, one with *in case*.
+:::lines 14
+
+@@S 1 | The sledge
+**Expedition sheet.** Keep it on the table for all eight sessions.
+| | |
+|---|---|
+| Day | 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 |
+| Food (4 for each box) | 12 11 10 9 8 7 6 5 4 3 2 1 0 |
+| Warmth (4, tent +2, stove with fuel +2, blankets +2) | 10 9 8 7 6 5 4 3 2 1 0 |
+| Things we've learned about Station Nine | |
+
+Cut out the cards. **Sixty kilos, no more.**
+:::cards 4 58pt
+### Tent
+---
+### Stove
+---
+### Can of fuel
+---
+### Can of fuel
+---
+### Box of food
+---
+### Box of food
+---
+### Box of food
+---
+### Dog food
+---
+### Rope
+---
+### Lamp
+---
+### Radio
+---
+### Medicine
+---
+### Skis
+---
+### Ice axe
+---
+### Blankets
+---
+### Chocolate
+---
+### Book of maps
+---
+### Violin
+:::
+
+@@T 2 | The singing lake
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 15 | **What do we know?** Map notes and field guide, spoken only |
+| 30 | **Sections 7 to 14** |
+| 15 | **The council of two:** how do we decide when we disagree? |
+| 20 | Logbook (A writes, B dictates half of it) |
+| 5 | Slip Auction, three slips |
+
+:::key The ice
+The guide: clear, dark ice is the strongest; white ice with bubbles is about half as strong; snow keeps ice warm and thin; loud booming is only big ice shrinking in the cold and isn't a sign of danger. The map: on the west (left) side two streams run into the lake. Therefore the **dark, noisy way on the right (12)** is right, and the smooth white one on the left (11) is wrong. Going round (9) is safe but slow. These ice facts are real, but they're *not* enough to test real ice. Say so.
+:::
+## The council of two
+After the lake: did one of them just give in? Agree on a rule for the rest of the journey: *If we can't agree in three minutes, then…* Write it in the notebook. It'll be tested in stage 7.
+
+## The logbook
+Date, weather, what happened, what you were thinking, one thing that you **didn't** say to your partner. Past simple and past perfect. 100–120 words.
+:::words
+shore | the land at the edge of a lake or sea
+bubble | a small ball of air
+stream | a small river
+surface | the top of something
+shrink | become smaller
+crack | a thin line where something is broken
+booming | making a deep, loud sound
+treacherous | dangerous, but not looking dangerous
+:::
+
+@@A 2 | The singing lake · Navigator
+:::box Map notes · Lake Sorrel
+Six kilometres straight across; nineteen round the shore. Deepest in the middle and on the right (east) side. **Two streams run into it from the left (west) side.** Note by an earlier traveller: "Moving water makes thin ice."
+:::
+#### 7
+You hear Lake Sorrel before you see it. A deep *boom* runs from one shore to the other, and then a long, high note, like a whale. The dogs lie down. On the left the ice is smooth and white with a little snow on it, very pretty. On the right it's black and clear, and full of long cracks, and that's where the noise is coming from. You have three possibilities. Cross now, by day: → 8. Go round by the shore: → 9. Wait until night, when it's colder: → 10
+#### 9
+The snow on the shore is up to your waist. **[If you have skis: 1 day, Food −1. If you haven't: 2 days, Food −2.]** But you find something that you wouldn't have found on the ice: a glove, a very large one, and beside it an empty tin with a paper label. Somebody has written on the label: *Day 3. He walks fast for a man with one hand.* → 13
+#### 11
+For a hundred metres it's like walking on a cake. Then the cake opens. The back of the sledge goes down into black water, and Major is hanging in the air, barking. **[If you have the rope or the ice axe: you pull everything out, but the wet food is lost, Food −2. If you have neither: cross out one item, and Warmth −2.]** You lie on the ice and breathe. Neither of you mentions whose idea it was. **[Day +1, Food −1.]** → 13
+#### 13
+You reach the far shore. It's nearly dark, and that's why you see it: a light. It's small and yellow, on the hill, perhaps an hour away. According to the map there's an old hut up there. According to the map, nobody has used it for six years. **End of stage 2.**
+## Logbook (you write today)
+Date, weather, what happened, what you were thinking, and one thing you didn't tell your partner. 100–120 words.
+:::lines 13
+
+@@B 2 | The singing lake · Quartermaster
+:::box Field guide · Ice
+*Clear, dark ice* is the strongest. *White ice with bubbles in it* is only about half as strong. *Snow on ice* is a blanket: it keeps the ice warm, so the ice below stays thin. *Noise:* when a large piece of ice gets colder, it shrinks, and it booms and sings. **It sounds like the end of the world, and it means nothing.** It's silence near a river that you should be afraid of.
+:::
+#### 8
+You stand at the edge, and you have to choose your way. **Left:** white, smooth, quiet, with a thin blanket of snow. → 11. **Right:** black, clear, with cracks that run away under your feet, and a noise like a giant who's moving furniture. → 12. Tell each other everything that you know before you put a foot on it.
+#### 10
+You wait. It's the longest night of your lives. **[Day +1, Food −1, Warmth −1.]** The lake booms every few minutes, and each time you both say, "Did you hear that?", as if it were possible not to. In the morning the ice is thicker by the width of a finger, but you've still got to choose. White and quiet, on the left: → 11. Black and noisy, on the right: → 12
+#### 12
+It holds. You can see down through it as if through a window: green, then blue, then nothing. Every boom goes through your boots and into your teeth, but it holds. In the very middle there's a sheet of paper under the surface, frozen flat, like a picture behind glass. You lie down and read it: *Day 31. We voted again. Three against two. H. didn't say a word at supper.* **[Day +1, Food −1.]** → 14
+#### 14
+You're across before dark, and you've got time to look around. Beside the shore there's the narrow sledge track again. And now there's something new: a **second** pair of feet, smaller, which follows the first. In places the small feet have stepped exactly into the big ones. This person wasn't walking with him. This person was following him. On the hill there's a small yellow light. **End of stage 2.**
+## For the logbook
+Your partner is writing today. Dictate half of it to him. Here you may write **one sentence that you'd like to add, but won't tell him**:
+:::lines 3
+
+@@T 3 | The warm stove
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 25 | **Sections 15 to 22** |
+| 25 | **The torn diary.** Six pieces without dates |
+| 25 | **What must have happened here?** Report |
+| 10 | Logbook (B writes, or finishes at home) |
+
+## The torn diary
+A has pieces 1, 3 and 5; B has 2, 4 and 6. The numbers mean nothing. They must put them into order by reading details aloud.
+:::key The order: 4 – 1 – 6 – 3 – 2 – 5
+**4** (they arrive; the drill has just been started) → **1** (the drill has reached 200 metres; the coffee is finished) → **6** (since the coffee ran out we've been drinking hot water; the drill broke through into *something*) → **3** (we've seen the lights "for the second time") → **2** (first vote; the photographs are locked away) → **5** (the sixth vote; the photographs are gone, and so is H.).
+:::
+Good questions: *How do you know that this one comes later? Which word tells you?* (*still, already, again, since, the second time, no longer*). These little words are the real lesson.
+
+## What must have happened here?
+100 words for the logbook, in degrees of certainty: *Somebody **must have left** less than an hour ago, because the stove… They **can't have been** alone… He **may have**…*
+:::words
+hut | a small, simple house
+torn | pulled into pieces
+drill | a machine that makes deep holes
+valve | a part of an old radio
+run out (of) | have no more left
+stove | something that burns fuel for heat or cooking
+trace | a small sign that someone was there
+no longer | not any more
+:::
+
+@@A 3 | The warm stove · Navigator
+#### 15
+There's no smoke, and nobody answers when you knock. Inside there's a table, two cups and a chair which has been knocked over. You put your hand on the stove and pull it away again. It's hot. Somebody was here an hour ago, or less. Search the room: → 16. Sit down, call out and wait: → 17. Follow the footprints at once, before the wind covers them: → 18
+#### 17
+You wait politely. You share the last of the soup with the dogs, and you take turns to watch. Both of you will say later that you didn't fall asleep. **[Day +1, Food −1.]** In the morning there's a note under the door, in small, neat letters: *Please turn back. Nobody at Nine needs to be saved. Take some wood for your stove. I'm sorry about the biscuits.* The biscuits are gone. **[Food −1, but Warmth +1.]** → 16
+#### 19
+You take it. It's a small glass tube with silver legs, and it's been wrapped very carefully, by somebody who loved it, or who needed it to survive. **[Write on your sheet: RADIO VALVE.]** Now you've got two secrets in your pocket: the thing itself, and the question why anybody would carry a piece of radio away from a station that has gone silent. → 21
+#### 21
+There's a diary, too. Somebody has torn it up and tried to burn it, and then changed his or her mind. You collect six pieces from the ashes. **Put them in order (below).** Then you go on, before the light goes. Behind you, the stove is getting cold. **[Day +1, Food −1.] End of stage 3.**
+## Three pieces of the diary
+The numbers mean nothing. Read them aloud to each other; don't show them.
+:::hand
+**Piece 1** … two hundred metres now, and the drill is still turning day and night. We drank the last of the coffee this morning. Sunniva says that we'll all become better people without it. …
+:::
+:::hand
+**Piece 3** … for the second time. They were brighter, and they came to the lamp. I've no idea how long we lay there and looked. Nobody has mentioned coffee, or sleep. Next time we'll take the camera down with us. …
+:::
+:::hand
+**Piece 5** … a sixth vote, with the same result. But this morning the cupboard was open, and the photographs were no longer in it. Neither was H. …
+:::
+Our order, and the little words that prove it:
+:::lines 5
+## What must have happened here?
+100 words. *Somebody must have… / They can't have… / He or she may have… , because …*
+:::lines 11
+
+@@B 3 | The warm stove · Quartermaster
+#### 16
+You search. On the shelf there's half a loaf, and it's still soft. By the door there's a pair of boots, size 45, with a hole in the left one. On the wall somebody has drawn a picture in pencil: a black circle, and in it hundreds of small lights, which are all looking the same way. And in the stove-wood, wrapped in a woollen sock, there's a small glass tube with silver legs. It's a **valve**, a part from a radio. No radio can work without it. Take it with you: → 19. Leave it where it is, because it isn't yours: → 20
+#### 18
+You run out into the dark. For ten minutes the footprints are perfect. Then the wind comes over the hill, and it wipes them away in front of your eyes, one after the other, like a teacher cleaning a board. It takes you an hour to find the hut again. **[Warmth −1.]** → 16
+#### 20
+You put it back in its sock, and you put the sock back in the wood. Perhaps somebody is coming back for it. But you write a note and leave it on the table: *We have seen it. We haven't taken it. We're going to Station Nine. Come and talk to us.* You both sign it. **[Write on your sheet: WE LEFT THE VALVE.]** → 22
+#### 22
+Next to the door you find a diary. Somebody has torn it up and tried to burn it, and then changed his or her mind. You collect six pieces from the ashes. **Put them in order (below).** Then you go on, before the light goes. When you look back, somebody is standing at the window of the hut. **[Day +1, Food −1.] End of stage 3.**
+## Three pieces of the diary
+The numbers mean nothing. Read them aloud to each other; don't show them.
+:::hand
+**Piece 2** … so we voted, three to two, that nobody outside will ever hear of it. The photographs of the lights are in the cupboard, and Sunniva has the key. H. went out and stood in the snow. …
+:::
+:::hand
+**Piece 4** … five of us, eleven boxes, and one bad violin. The men started the drill this afternoon. I've made coffee for everyone. There's enough for months, I think. …
+:::
+:::hand
+**Piece 6** … hot water again; we've had nothing else since the coffee ran out. At four o'clock the drill suddenly fell by two metres, as if there were nothing below it. Nothing, or something. Tomorrow we'll let down a lamp. …
+:::
+Our order, and the little words that prove it:
+:::lines 5
+## What must have happened here?
+100 words. *Somebody must have… / They can't have… / He or she may have… , because …*
+:::lines 11
+
+@@T 4 | White
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 5 | Sections 23 and 24 |
+| 40 | **The ice field.** A sees the cracks; B moves; the compass lies |
+| 10 | Sections 25 to 28 |
+| 25 | **Instructions for the people behind us** |
+| 5 | Slip Auction, three slips |
+
+## The ice field
+A has the map with the cracks. B has an empty field and a compass. They sit back to back. A must bring B from START to CAMP, one square at a time. B may move only when he's understood; he **repeats** each instruction before he moves. When he enters a square with a crack, A shouts "Crack!", B goes back one square, and you make a mark.
+**The trap:** A's map uses real directions. B's guide says that near Mount Iron the needle of a compass points **east** instead of north. So if A says "Go north", B's compass must say **west**. They have to notice this, explain it to each other and decide who does the conversion.
+:::key
+One shortest way (22 squares): {{mazekey}}.
+What B's compass will say on that way: {{mazecompass}}.
+Conversion: real north = compass west · real east = compass north · real south = compass east · real west = compass south.
+:::
+**0–2 marks:** → 24 leads to 26. **3 or more:** → 25. If it's too hard, let them use *left, right, up, down* for the first five squares.
+
+## Instructions for the people behind us
+Another team will come in a week without a map. 100 words that will bring them across the ice field **with a compass that lies**. Then test it: you follow them literally on an empty grid.
+:::words
+compass | an instrument that shows north
+needle | the thin pointer on a compass
+crevasse | a deep crack in ice
+blizzard | a snowstorm with strong wind
+convert | change into another form
+reliable | that you can trust
+square | a shape with four equal sides
+instead of | in the place of
+:::
+
+@@A 4 | White · Navigator
+#### 23
+The next morning there's no morning. There's no sky, either, and no ground: only white, in every direction, so that you can't tell whether the thing in front of you is a mountain or a crumb on your eyelash. The map shows an ice field here, full of deep cracks. You can see them on the map. Your partner, who's walking in front with the compass, can't see anything at all. → 24
+:::box The ice field: only you can see the cracks
+Sit back to back. Bring your partner from START to CAMP, one square at a time. **Your map shows real directions.** He must repeat every instruction before he moves. If he steps on a crack, shout "Crack!", and he goes back one square.
+:::
+{{mazeA}}
+#### 25
+A crack opens under the left side of the sledge, slowly, almost politely. You throw yourselves on the sledge, and the dogs lie flat and dig in their claws. When it's over, everybody is still there, but something is missing. You hear it hit the ice, a long way down, and then hit it again. **[Cross out one item: you choose. Warmth −1.]** → 26
+#### 27
+You build a wall from blocks of snow, higher than your heads. It takes two hours, and your hands stop belonging to you. But when you sit down behind it, there's no wind, and the silence is so sudden that you both laugh. You sleep for ten hours. **[Day +1, Food −1, Warmth +2.] End of stage 4.**
+## Logbook (you write today)
+How does it feel when you can see the danger, and the other person can't? 100 words.
+:::lines 11
+## Instructions for the people behind us
+100 words. They have **no map** and a compass that lies.
+:::lines 11
+
+@@B 4 | White · Quartermaster
+:::box Field guide · Mount Iron
+"The mountain is full of iron, and compasses love it. For one day's walk around it **the needle that should point north points east.** Nobody tells you this in Port Varn. If you follow your compass there without thinking, you'll walk in a beautiful straight line, the wrong way."
+:::
+#### 24
+Your partner knows where the cracks are. You have the compass and your two feet. **Tell each other everything that your books say about this place before you start.** Then begin. When you arrive at the camp with no more than two cracks: → 26. With three or more: → 25
+:::box The ice field: you can't see any cracks
+Sit back to back. Start at START. You can only walk by **your compass**. Before you move, repeat the instruction, and say which way your compass will point. Draw your way.
+:::
+{{mazeB}}
+#### 26
+It's three o'clock, and dark. The wind is getting stronger. You can stop here and build a wall of snow, which will take all the strength that you've got left: → 27. Or you can go on in the dark, because Station Nine is only two days away: → 28
+#### 28
+You go on. It's the wrong decision, and you both know it after ten minutes, but nobody wants to be the first to say so. **[If you have blankets: Warmth −1. If you haven't: Warmth −3.]** Towards midnight Biscuit stops and refuses to go any further. She's staring at something on the ice. It moves. It's a man. **[Day +1, Food −1.] End of stage 4.**
+## For the logbook
+How does it feel when you can't see the danger, and you have to believe somebody? Tell your partner in three sentences. He'll write down one of them.
+:::lines 3
+## Instructions for the people behind us
+100 words. They have **no map** and a compass that lies.
+:::lines 11
+
+@@T 5 | The man on the ice
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 10 | Section 29. A and B compare what their books say |
+| 30 | **The man** (you) |
+| 10 | Sections 30 to 34 |
+| 30 | **Two views of one stranger.** Writing |
+| 5 | Slip Auction, three slips |
+
+## The man: Halvard Moe, 40, radio operator
+His right hand is wrapped in a shirt. He's cold, charming and exhausted, and he **doesn't tell the whole truth**. His first story:
+:::say
+Thank heaven. Moe is my name. I'm a trader. I left the coast this morning, and I walked all day in the sunshine, but at five o'clock, when the sun was going down, I lost my dogs. My hand? I burned it on a stove. I've never been to Station Nine. Is it far?
+:::
+:::key What doesn't fit
+**A's map:** the coast is about 90 kilometres away, so nobody walks that in a day. · **B's guide:** in February the sun sets at two, so there was no sunshine at five. White, hard, wax-like skin is **frostbite**, not a burn. · **From stage 3:** H.; boots size 45; the photographs. · He asks whether Nine is "far", but he's looking in exactly the right direction.
+:::
+He gives up one lie for each contradiction that's put to him **politely and precisely**. If they give him **medicine**, or play the **violin** (one of them hums), he tells them what he wants: "There's something up there that everybody should be allowed to see. They voted against it. Three to two. Is that how truth works? By voting?" He won't say what it is. He's carrying a flat packet inside his coat.
+
+**The choice** (section 30, 31 or 32) is theirs.
+
+## Two views
+A writes a paragraph in which everything Halvard does looks **suspicious**. B writes a paragraph in which exactly the same actions look **innocent**. Same facts, different adjectives and verbs: *He was clutching a packet / He was holding a packet.* 90 words each. Read them one after the other.
+:::words
+exhausted | extremely tired
+trader | a person who buys and sells things
+wax | what candles are made of
+clutch | hold very tightly
+stare | look for a long time without moving your eyes
+stranger | a person you don't know
+packet | a small parcel
+contradiction | two statements that can't both be true
+:::
+
+@@A 5 | The man on the ice · Navigator
+:::box Map notes · the White Road after Mount Iron
+From here to the coast: about **90 kilometres**. A good walker with skis manages 25 in a day. From here to Station Nine: 40 kilometres, straight towards the two black rocks. There are no villages, no huts, and nobody has ever bought or sold anything here.
+:::
+#### 29
+There's a man on the ice in front of you. He's lying on his side with one arm inside his coat. When you bend over him, he covers his eyes. He's alive, he's talking, and he's delighted to see you. The dogs aren't delighted. Major is growling very quietly, all the time, like a machine. **Talk to him now.** Your teacher is the man. When you've heard enough, decide: he comes with us: → 30. We leave him food and wood, and go on: → 31. We look into the packet while he's asleep: → 32
+#### 31
+You give him what you can spare, and you explain slowly where the hut is. **[Food −2.]** He looks at you for a long time. "You could've simply gone past," he says. "Most people would have." When you've walked a kilometre, you look back. He isn't going to the hut. He's coming after you. → 33
+#### 33
+In the last light you see the two black rocks, exactly where the map says. Between them there's a deep gorge, and over the gorge there's a bridge, which looks as if it had been built by somebody who was in a hurry and didn't like people. And on this side of the bridge somebody is waiting for you. It's a woman. She's sitting on a metal case. "I thought that you'd be older," she says. **[Day +1, Food −1.] End of stage 5.**
+## His story, and what doesn't fit
+| He says | My map says | He might mean |
+|---|---|---|
+| | | |
+| | | |
+## A suspicious man
+90 words. Only facts, but **everything he does must look guilty**. *He was clutching… / He claimed… / For some reason, …*
+:::lines 10
+
+@@B 5 | The man on the ice · Quartermaster
+:::box Field guide · Light and skin
+**February:** the sun comes up at eleven and goes down at two. After that it's dark, whatever anybody tells you. **Skin:** a *burn* is red and wet. *Frostbite* is white and hard, like a candle. Warm it slowly. Don't rub it. Give medicine if you've got it. "And listen to what people say while their hands are getting warm. That's when it hurts, and that's when they talk."
+:::
+#### 30
+You put him on the sledge under everything warm that you have. He says thank you so often that it makes you nervous. **[Day +1, Food −2: you're three now.]** During the night one of you wakes up. He's sitting up straight, wide awake, and he's looking at something in the light of a match. It's a photograph. His face is wet. You close your eyes again. → 34
+#### 32
+You wait until he's asleep. The packet is warm from his body. Inside there are nine photographs. They're almost completely black, and in the black there are lights, hundreds of them, like a city seen from an aeroplane, except that in the last one they've all moved closer. You put them back. In the morning he says, "You looked." It isn't a question. "Good," he says. "Then you understand." You don't, but you don't tell him so. → 34
+#### 34
+In the afternoon there are two black rocks and, between them, a gorge with a narrow bridge. Somebody is waiting on this side of it: a woman, who's sitting on a metal case. "Hello, Halvard," she says to the man beside you. "Hello, Sunniva," he says. They've clearly known each other for years. You've never heard two people say hello so carefully. **[Day +1, Food −1.] End of stage 5.**
+## His story, and what doesn't fit
+| He says | My guide says | He might mean |
+|---|---|---|
+| | | |
+| | | |
+## An innocent man
+90 words. Only facts, but **everything he does must look harmless**. *He was holding… / He explained… / Understandably, …*
+:::lines 10
+## Logbook (you write today)
+100 words. Did you do the right thing? Would you do it again?
+:::lines 11
+
+@@T 6 | Sixteen minutes
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 5 | Section 35. (If Halvard was left behind, he arrives now) |
+| 30 | **The bridge** |
+| 10 | Sections 36 to 40 |
+| 25 | **Two whispers.** Each hears one side in private |
+| 15 | **Speak for your side** |
+
+## The bridge
+Four people, one lamp, a bridge that carries **two at a time**. The lamp burns for only **sixteen minutes** (if they left theirs at home, Sunniva has one). Nobody can cross without light, so somebody has to carry it back each time. Two people walk at the speed of the **slower** one. A knows how fast two of the people are; B knows the other two. Use coins or buttons on the table.
+:::key
+Navigator 1 minute · Quartermaster 2 · Halvard 6 (his hand) · Sunniva 9 (the case).
+**1.** Navigator + Quartermaster cross: 2. **2.** Navigator comes back: 1 (3). **3.** Halvard + Sunniva cross **together**: 9 (12). **4.** Quartermaster comes back: 2 (14). **5.** Navigator + Quartermaster cross: 2 (**16**).
+The obvious plan, the fastest one bringing each person over, takes 6+1+9+1+2 = 19 minutes. The idea they need: the two slowest have to walk **together**. Halvard and Sunniva don't want to.
+:::
+Two serious attempts are allowed. Then section 36 (sixteen minutes) or 37 (longer).
+
+## Two whispers
+Take A aside as **Sunniva** and B aside as **Halvard**, four minutes each. Each speaks quietly and honestly and asks for support.
+**Sunniva (to A):** "There's something alive down there which has never met anybody. I've seen what we do with things like that. We love them, and we take photographs, and we build a hotel. Three of us said no. I walked eight days with one lamp to keep a promise."
+**Halvard (to B):** "Who are three people to decide what the whole world's allowed to know? If a doctor finds something and hides it, what do we call that? I'm not selling them. I just can't be the only one who has seen it and shut up about it for the rest of my life."
+## Speak for your side
+Two minutes each, standing, *for the person who whispered to you*. Then one question each. Then, only then: what do you think **yourself**?
+:::words
+gorge | a deep, narrow valley with steep sides
+at a time | together, at the same moment
+obvious | easy to see or understand
+whisper | speak very quietly
+support | help, agree with
+reluctantly | not really wanting to
+on behalf of | speaking for somebody else
+alive | living
+:::
+
+@@A 6 | Sixteen minutes · Navigator
+#### 35
+The bridge is as long as a football pitch and as wide as a door. Below it there's nothing that you'd like to describe. All four of you have to get across tonight, because the wind is coming back. The ropes will hold two people, not more. And there's one lamp, which burns for exactly sixteen minutes. "It took me nine, with this case," says the woman, "and I'm not leaving it here." **Solve the bridge.** Everybody across in sixteen minutes: → 36. If you can't find a way: → 37
+:::box What only you know
+**You** need **1 minute** to cross. **Sunniva Aas**, the woman with the metal case, needs **9 minutes**.
+When two people cross together, they walk at the speed of the slower one. Nobody may cross without the lamp, so somebody always has to bring it back.
+:::
+:::space 50mm
+#### 37
+The lamp goes out when the last two are in the middle. There's nothing but wind and the sound of somebody breathing. Then, from the far side, one of the others begins to hum, quite calmly, so that you'll know where the end is. You walk towards the tune. **[Warmth −2. Cross out one item: it fell.]** Nobody talks about it. → 38
+#### 39
+You ask for the truth, all of it. They look at each other. "They'll see it tomorrow in any case," says Sunniva. "It isn't something that you can tell," says Halvard. It's the first time that they've agreed about anything. Then each of them asks to speak to one of you **alone**. → 40
+## A whisper
+Somebody is talking to you in private. Note only key words. You'll have to speak for this person.
+:::lines 5
+## Logbook (you write today)
+100–120 words: the bridge, and the whisper. Do you believe what you heard?
+:::lines 12
+
+@@B 6 | Sixteen minutes · Quartermaster
+#### 36
+The last boot touches the rock, and the lamp goes out, not a moment earlier. Halvard and Sunniva had to cross together. They didn't want to. In the middle of the bridge he slipped, and she put down her case and held him by the collar. She didn't let go until they were across. Neither of them has said a word about it. **[Warmth +1.]** → 38
+#### 38
+You sit behind a rock, the four of you, and share what's left. If you've still got the chocolate, now would be the moment. The two strangers are sitting as far from each other as the rock allows. You could insist on hearing the whole truth now: → 39. Or you could leave them in peace and listen: → 40
+#### 40
+Later, when the fire is low, each of them comes to one of you, separately. They whisper. **Listen to your teacher now**, one of you at a time. In the morning you can see it, on the plain below you, quite small: five huts, a mast and a flag. There's smoke coming from the chimney. Station Nine isn't dead at all. It's just not talking. **[Day +1, Food −1.] End of stage 6.**
+:::box What only you know
+**You** need **2 minutes** to cross. **Halvard Moe**, the man with the injured hand, needs **6 minutes**.
+When two people cross together, they walk at the speed of the slower one. Nobody may cross without the lamp, so somebody always has to bring it back.
+:::
+:::space 50mm
+## A whisper
+Somebody is talking to you in private. Note only key words. You'll have to speak for this person.
+:::lines 5
+## My side, in two minutes
+Three reasons, one picture that nobody will forget, one honest weakness.
+:::lines 9
+
+@@T 7 | Station Nine
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 25 | **Sections 41 to 46.** Read slowly. Turn the lights down |
+| 15 | **Describe the lake** to someone who's blind |
+| 30 | **The seventh vote** |
+| 15 | Logbook (B writes) |
+
+## Describe the lake
+Eyes closed. One describes what's under the ice for two minutes, without the words *beautiful, amazing, like stars*. The other one opens his eyes and draws what he heard. Then both write five sentences, each with a different sense.
+
+## The seventh vote
+The five now want the two visitors to vote as well. The table was three to two for silence, so **their two votes can turn it**. (Both for telling: 4–3. Both for silence: 5–2. One each: 4–3 for silence.) You're the chairperson, **Old Ingrid**, who voted for silence and isn't sure any more. Give each of these one at a time, like cold water:
+- "If we say nothing, and somebody finds it in ten years, who'll protect it then?"
+- "If we tell, how many people have to know before it's too many?"
+- "My son thinks that I'm dead. Forty-eight days. What do I owe *him*?"
+- "Has anybody asked what *they* would like?" (the lights)
+There are more than two answers: telling a part; telling one person; telling in ten years; telling the danger, but not the place. Let them discover this.
+They vote **secretly**, on paper. The rule from stage 2 (*If we can't agree in three minutes…*) counts.
+
+**The valve:** if they've brought it, the radio can work tonight. If they left it in the hut, Sunniva smiles and takes it out of her pocket: she went back for it, and she read their note. If they packed their own radio, that works as well. In all cases the station can speak in Session 8.
+:::words
+mast | a tall pole for radio or flags
+ladder | steps for climbing up and down
+glow | give a soft light
+chairperson | the person who leads a meeting
+vote | choose officially
+protect | keep safe
+creature | a living thing that isn't a plant
+owe | have a duty to give
+:::
+
+@@A 7 | Station Nine · Navigator
+#### 41
+Nobody runs out to meet you. The door opens before you can knock, and there's an old woman in three sweaters. "Two," she says, looking at Halvard and Sunniva. "Two went out, and four come back. Wipe your boots." It's warm. There's a smell of soup. On the table there's a radio with its back open and a hole in the middle, where a part is missing. Two people get up slowly, and neither of them looks like somebody who's waiting to be rescued. → 42
+#### 43
+You climb down for a long time. The ice around you is white at first, then blue, then a colour that hasn't got a name. It gets **warmer**. At the bottom there's a small wooden platform. "Now put out the lamp," says Sunniva. You'd rather not. You put out the lamp. → 44
+#### 45
+Nobody speaks on the way up. In the hut the old woman, whose name is Ingrid, pushes two bowls of soup across the table. "We're five," she says, "and we've voted six times. It's always three to two. We're tired of each other's faces. You've walked for a week to get here, and you've seen them, so you've got a right to an opinion. We'd like you to vote." Halvard looks at one of you. Sunniva looks at the other. → 46
+## Under the ice
+Five sentences. In each one use a different sense: seeing, hearing, touching, smelling, and one for what your body felt. You can't use *beautiful, amazing* or *like stars*.
+:::lines 8
+## Before I vote
+| What I'd win by telling | What I'd win by silence | A third way |
+|---|---|---|
+| | | |
+**My vote (secret):** ____________________  because
+:::lines 4
+
+@@B 7 | Station Nine · Quartermaster
+#### 42
+"We're all very well, thank you," says the old woman. "We've been well for forty-eight days." Then she sees your faces, and she sits down. "Ah," she says. "They think that we're dead. My son thinks that I'm dead." She's quiet for a moment. "I suppose I knew that. I just didn't look at it." She stands up again and takes a key from a nail. "Come on, then. You've walked all this way. You'd better see it. Mind the ladder." → 43
+#### 44
+At first there's nothing, just your own heart. Then, far down in the black water, somebody turns on a very small light. Then another one, beside it. Then hundreds, blue and slow, and they don't move like fish, and they don't move like sparks. They move like people who've heard a noise. They come up, all together, until they're just under the platform, and they stop. You lift your hand. After a moment, some of the lights on the left side **go up a little, and down again**. Nobody has breathed for some time. → 45
+#### 46
+Outside, the wind has stopped for the first time in eight days. You two walk once around the hut, because you need to talk without anybody listening. The snow squeaks. Under your boots, under two hundred metres of ice, it's warm, and something down there now knows that you exist. **Talk. Then go in and vote. End of stage 7.**
+## Under the ice
+Five sentences. In each one use a different sense: seeing, hearing, touching, smelling, and one for what your body felt. You can't use *beautiful, amazing* or *like stars*.
+:::lines 8
+## Before I vote
+| What I'd win by telling | What I'd win by silence | A third way |
+|---|---|---|
+| | | |
+**My vote (secret):** ____________________  because
+:::lines 4
+## Logbook (you write today)
+100–120 words. The last page before the decision.
+:::lines 12
+
+@@T 8 | Thirty words
+| Minutes | What happens |
+|---|---|
+| 5 | **The radio works.** Port Varn is calling (you) |
+| 25 | **Thirty words** |
+| 30 | **The official report** and **the private page** |
+| 15 | **The journalist** (you), one year later |
+| 10 | **The epilogue** |
+| 5 | Close the logbook |
+
+## The radio works
+:::say
+Station Nine, Station Nine, this is Port Varn. For heaven's sake, is there anybody there? We have thirty seconds before the wind takes the signal. Say it in thirty words. Is everybody alive? What happened? What did you find? Over.
+:::
+**Thirty words, not one more.** Whatever they voted for, they have to live with it now, in one message that both sign. They'll see how hard it is to stay silent honestly: *"We found nothing"* is a lie; *"We're all well. We'll explain later"* isn't. Is leaving something out a lie? They've met that question before.
+
+Each also has a private message that pulls in one direction: A is offered fame, and B hears from Ingrid's son.
+
+## Report and private page
+**A:** the official report for the expedition office: 150 words, formal, passive where useful, true. **B:** the private page of the logbook: 150 words, everything that the report doesn't say. Then they swap, and each adds **one sentence** to the other's text.
+
+## The journalist
+One year later. You've heard rumours. *Is it true that…? People say that you've been hiding something. How do you explain the forty-eight days?* Ten minutes. They have to protect the decision, whatever it was, without telling a lie.
+
+## The epilogue (read the one that fits)
+:::keyflow
+**They told everything:** *In the first summer there were eleven ships. In the second, there were ninety. There's a law now, with your names in it, and a fence, and a café. Every night at closing time a guard puts out the lamp. Some nights the lights come. They stay further down than they used to.*
+**They kept silent:** *Nobody ever asked again. Ingrid wrote to her son. In the spring the drill hole froze over, and by the autumn you couldn't have found the place yourselves. Sometimes, in a warm room, one of you lifts a hand for no reason, and the other one knows why.*
+**They told a part, or found a third way:** *It was the most annoying answer, and both sides were angry with you for years. It needed letters and meetings, and a great many patient sentences. But there's one small platform, and one small lamp, and a list of the people who may go down. It's a short list. You're on it.*
+**If Food or Warmth had reached 0 on the way,** add: *Port Varn put up a sign at the start of the White Road. It has one sentence on it, and you wrote it.* (They write it.)
+:::
+:::words
+signal | a radio message or its strength
+rumour | a story that may or may not be true
+fame | being known by many people
+official | from people in power
+protect | keep safe from harm
+fence | a wall made of wood or wire
+patient | able to wait without getting angry
+decision | a choice after thinking
+:::
+
+@@A 8 | Thirty words · Navigator
+:::type SEALED LETTER FROM THE EXPEDITION OFFICE · for the Navigator only · open at Station Nine
+We are sure that something remarkable has been found at Station Nine. If you're the first to report it, the discovery will carry **your** name. There will be a medal, and a book. We would advise you not to discuss this letter with your colleague.
+:::
+## Thirty words
+Count them. Both of you sign.
+:::lines 4
+What did we leave out? Is that a lie?
+:::lines 3
+## The official report
+150 words. Formal and true. *The station was reached on… / All five members were found… / It was decided that… / With regard to…*
+:::lines 15
+One sentence that I'm adding to my partner's private page:
+:::lines 2
+## The sign at the start of the White Road
+One sentence for the next travellers:
+:::lines 2
+
+@@B 8 | Thirty words · Quartermaster
+:::hand
+**A radio message, written down for you. For the Quartermaster only.**
+I'm Ingrid's son. I don't know who will hear this. I've been told to wait, and I've waited for forty-eight days. I don't need to know what they found. I only want somebody to tell me the truth, even if it's short. If there's something that you can't say, then say that you can't say it. I could live with that. — Jon
+:::
+## Thirty words
+Count them. Both of you sign.
+:::lines 4
+What did we leave out? Is that a lie?
+:::lines 3
+## The private page
+150 words, for the logbook. Everything that the official report doesn't say. Nobody will read it. (Somebody always reads it.)
+:::lines 15
+One sentence that I'm adding to my partner's official report:
+:::lines 2
+## The sign at the start of the White Road
+One sentence for the next travellers:
+:::lines 2

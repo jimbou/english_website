@@ -1,0 +1,827 @@
+@num: 5
+@title: The Two Halves of Winter
+@tagline: A novel for two readers. Ines is trapped at the top of the mountain. Oskar is trapped at the bottom. Each of them tells you the truth. Neither of them tells you everything.
+@color: #35607d
+@@T 0 | Before you start: how to read a novel in two halves
+Player A reads only **Ines**. Player B reads only **Oskar**. Same days, same mountain, different information. By Chapter 3 each boy knows something that would solve the other narrator's worst problem, and the characters still don't know it. That's the engine: they'll *want* to tell each other what they've read.
+
+:::keyflow The whole plot (secret)
+Two hamlets are joined by a cable car. On 2 January a storm cuts them off. **Emil** (17, Oskar's brother) took the last car up alone, against the orders of the watchman, **Mr Pell**. As the car left, he saw Pell fall into the snow and not move. The car crashed at the top. Emil, injured, hides in Ines's hotel, believes that he has killed a man and makes Ines promise to tell nobody. But Pell is **alive**, in Oskar's grandmother's bakery, and knows that the cable was already damaged: the accident wasn't Emil's fault.
+Ines tells Oskar "there's nobody here". Oskar finds Emil's red glove in the basket and knows she's lying. The messages stop. Emil decides to leave at night across the Comb, a snowy ridge. Only Pell (so only Oskar) knows that the Comb falls when the weather suddenly gets warm; only Ines knows that it *is* getting warm. They get the message across by lamp. Oskar rings the bell signal for "found alive". Emil hears it, turns and runs back, and the Comb falls behind him.
+**The telescope:** each narrator blames the other for breaking the school telescope. Both are wrong. It was Emil.
+:::
+## How each session runs
+1. **Read** your chapter alone (8–10 minutes). Underline two sentences: one you'd like to have written, one you don't completely believe.
+2. **The trade.** You may tell your partner anything your narrator **knows**, but you may not read aloud. You decide what to tell him and what to keep back for now.
+3. The session's main task.
+4. **The wall:** a sheet of paper with two columns, *Ines knows / Oskar knows*. Add to it every time.
+
+| | Chapter | Main task | Language |
+|---|---|---|---|
+| 1 | The Last Car | two versions of the same accident | narrative tenses |
+| 2 | The Basket | notes of 25 words | shortening, *say more with less* |
+| 3 | Room Nine | a promise on trial | *should, ought to, had better* |
+| 4 | The Red Glove | chain of evidence; a letter not sent | *must have, can't have* |
+| 5 | What Mr Pell Said | the thing you want to shout | second conditional, *wish* |
+| 6 | Twelve Degrees | light signals | reading data, compressing |
+| 7 | The Comb | one scene in ten pieces, read aloud | reading aloud, pace |
+| 8 | Half Past Four | dinner with the author; chapter nine | *used to, would*, third conditional |
+
+Don't check comprehension with questions. The trade does it: if he has misunderstood his chapter, his partner's half won't fit, and they'll both notice.
+
+@@T 1 | The Last Car
+| Minutes | What happens |
+|---|---|
+| 10 | Look at the picture on Table pack 1. Who would live here? What happens if the line breaks? |
+| 10 | Read Chapter 1 |
+| 15 | **The trade**, and start the wall |
+| 25 | **The telescope:** act out both versions |
+| 25 | **The third version.** Writing |
+| 5 | Prediction in a sealed line: "I think that Emil…" |
+
+## The telescope
+Both narrators describe the same accident at school. Act out Ines's version with Player A directing (Player B must play Oskar exactly as told, however unfair). Then the other way round. Then ask: *Is anybody lying?* Best answer: nobody is. Each left out what he or she didn't see.
+Useful contrast: what **was happening** (background) and what **happened** (events). *I **was cleaning** the lens when he **came** in.*
+## The third version
+There was a third person in the room: the teacher, Mrs Dahl, who only heard the noise from the corridor. 120 words, her version, for the headmaster. She has to be fair to both.
+:::words
+valley | low land between mountains
+cable car | a cabin that hangs from a wire and carries people up a mountain
+isolated | far away from other people
+watchman | someone whose job is to guard a place
+hang (hung) | be fixed at the top, with nothing below
+blame | say that someone caused something bad
+lens | the round glass in a telescope or camera
+stubborn | not wanting to change your mind
+:::
+
+@@A 1 | Ines · The Last Car
+I'm going to write down only what happened. Dad says I leave out feelings, as if they were spelling mistakes. Very well. Here is a feeling: I was annoyed.
+
+It was the second of January, and the last car was late. There are nine rooms in our hotel, and in winter all nine are empty, so the last car usually brings only the post, some bread and a bill. Dad runs the top station. I keep the logbook. At four o'clock I wrote: *Wind from the north, 70 km/h. Minus eleven. Line should be closed.* I underlined *should*.
+
+At ten past four the big wheel began to turn. That was wrong. When the wind is over sixty, Mr Pell, the watchman at the bottom, locks the line. He has done it for thirty years, and he is more reliable than the sun. But the wheel was turning, so somebody was coming up.
+
+I ran to the window. I could see the yellow light of the car, swinging much too far to the left and then much too far to the right. Then there was a sound I had never heard before, like an enormous door being torn off, and all the lights went out, ours and the car's, and the wheel stopped.
+
+Dad took the big torch. "Stay here," he said, and he went out. I stayed. I'm not somebody who runs into storms.
+
+Twenty minutes later he came back on his hands and knees. He had slipped on the station steps and his leg was wrong. I don't want to describe it. He told me that the car had come off the cable and hit the platform. He had shouted and shone the torch through the broken window, but there was nobody in it. "An empty car," he said. "It must have started by itself." Cars don't start by themselves, but his face was grey, so I didn't argue.
+
+I put his leg between two pieces of wood from a chair, as it shows in the first-aid book. The telephone was dead. The radio was dead. The road has been under snow since November.
+
+"Nobody must know about my leg," Dad said. "If the company finds out that there's no one to run the station, they'll close it. And then where would we live?" So that is the first secret in this logbook, and I didn't even want one.
+
+I should explain about Lower Harrow, the village at the bottom. I go to school there. I don't have friends there, and the reason is Oskar Lind. Last September I was cleaning the school telescope after a lesson. I was being careful; I am always careful. Oskar came in talking, as usual, and waving his arms, as usual, and he walked behind me. The next moment the telescope was on the floor in two pieces. I had not touched the leg of it. He looked at it and said, "Oh no, Ines." *Oh no, Ines!* As if I had done it. Mrs Dahl came in at exactly that moment, and she heard only that. We had to pay for half of it. He has never said that he was sorry.
+
+At nine o'clock that night I went down to the kitchen to boil some water. The back door was closed, but there was snow on the floor inside it. It had not melted yet.
+
+I looked at it for a while. Then I did what I always do, and wrote it down.
+## The trade
+Three things that Ines knows and Oskar can't know:
+:::lines 3
+## The third version
+You are Mrs Dahl, the teacher. You heard a crash and one sentence. Write 120 words to the headmaster and be fair to both children.
+:::lines 13
+
+@@B 1 | Oskar · The Last Car
+The first thing you should know about me is that I talk a lot. The second is that when my brother disappeared, I stopped for almost an hour, and Gran thought that I was ill.
+
+We live over the bakery in Lower Harrow, the three of us: Gran, Emil and me. Emil is seventeen, and he can fix anything, except his own temper. He works at the cable-car station with old Mr Pell. Every winter the wind gets wild, and Mr Pell locks the line, and Emil says that Mr Pell is a frightened old man, and Mr Pell says that's how you get to be an old man.
+
+On the second of January the storm arrived like a train. I was carrying bread trays when the lights went out, first ours, then the whole street, one house after another, like someone blowing out candles. Gran lit the lamps. Emil wasn't back. "He'll be at the station," said Gran. She said it three times, and each time it was less true.
+
+At about six o'clock there was a bang on the door, and I ran. It wasn't Emil. It was the two Berg brothers, and they were carrying Mr Pell. They had found him in the deep snow under the platform, blue as a plum. He had fallen three metres. "He's breathing," said one of them, "but he's not making sense." They put him by the bakery oven, because it's the warmest place in the village, and Gran took off his boots and gave him soup with a spoon, like a baby.
+
+"Where's Emil?" I asked him. Mr Pell opened his eyes, looked straight at me and said, "Tell the wheel I'm sorry." Then he slept.
+
+So nobody knew anything. In the morning the men went to search the forest below the station, because Emil's tracks went that way. Well, somebody's tracks. The snow had covered nearly everything.
+
+You need to know about the bell. We've got a church bell, and in the mountains a bell isn't for telling the time. Slow, one by one: someone has died. Fast, without stopping: fire. And there's a third one, *one-two, pause, one-two, pause*, that means **found alive**. I've heard that one only once, when I was six. The whole village ran out into the street in slippers. All that day I listened for it. My ears hurt from listening.
+
+There's also the top. Upper Harrow is one hotel, one station and two people: Mr Varga, who runs the machine, and Ines, who's in my class and who has never been wrong in her life. Just ask her. In September she was cleaning the school telescope. I came in to say something funny; I don't remember what. She turned round quickly, because I'd surprised her, and the telescope fell and broke in two. I said, "Oh no, Ines," because I felt sorry for her! It's what you say! And she looked at me as if I'd pushed it. She told Mrs Dahl that I had been "waving my arms". Gran had to pay for half of it. That was the money for my skis.
+
+So I wasn't exactly planning to write to Ines Varga. But on the evening of the third of January, I was standing at the station, looking up into the dark, and I noticed the old goods line. It's just a thin rope on two wheels with a basket on it. They used it before I was born, to send up milk. You turn a handle.
+
+And when I put my hand on the rope, it was moving.
+## The trade
+Three things that Oskar knows and Ines can't know:
+:::lines 3
+## The third version
+You are Mrs Dahl, the teacher. You heard a crash and one sentence. Write 120 words to the headmaster and be fair to both children.
+:::lines 13
+
+@@S 1 | Harrow
+:::raw
+<svg viewBox="0 0 640 470" width="100%"><g fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round"><path d="M10 440L90 400L170 410L250 330L330 230L400 120L450 90L520 95L545 70L570 105L590 60L630 110"/><path d="M118 380L432 74" stroke-width="1.4"/><path d="M118 392L432 88" stroke-width=".8" stroke-dasharray="5 4"/><rect x="92" y="372" width="30" height="30"/><rect x="430" y="58" width="26" height="32"/><path d="M468 92V52L490 36L512 52V93"/><path d="M477 60h8M477 72h8M495 60h8M495 72h8"/><path d="M30 422V398L44 386L58 398V415M62 413V396L74 386L86 396V404"/><path d="M12 430V400L18 370L24 400V426"/><rect x="248" y="232" width="22" height="16" fill="#fff"/><path d="M259 232V242"/></g><g stroke="#444" stroke-width="1.3" fill="none"><path d="M180 404l7 -18l7 18zM200 388l7 -18l7 18zM222 366l7 -18l7 18zM164 412l6 -14l6 14z"/></g><g font-size="12.5" font-weight="600"><text x="632" y="20" text-anchor="end">Upper Harrow: the hotel (9 rooms) and the top station</text><text x="20" y="462">Lower Harrow: bakery, school, church, bottom station</text><text x="555" y="46">The Comb</text><text x="175" y="215">cable car</text><text x="345" y="290">old goods line (a basket on a rope)</text><text x="232" y="410">forest</text></g></svg>
+:::
+**The wall.** Copy this onto a big sheet and add to it in every session.
+| Ines knows | Oskar knows |
+|---|---|
+| | |
+| | |
+| | |
+| | |
+
+@@T 2 | The Basket
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt (short) |
+| 10 | Read Chapter 2 |
+| 15 | The trade; the wall |
+| 35 | **The basket game** |
+| 20 | **Unfold a note:** from 25 words to 100 |
+| 5 | Slip Auction, three slips |
+
+## The basket game
+Put a string across the table with a paper clip, or just an envelope that slides. They write to each other **in role**, in silence, at most **25 words per note**, about eight notes in twenty-five minutes. Each has a secret goal on his page. Count the words. A note of 26 words falls into the snow (you eat it, or tear it up).
+Notes drop small words: *Dad fine. Need bread, candles. Any news?* They discover which words can go (*the, is, I*) and which can't (*not!*).
+## Unfold a note
+Take the best note and write it as a full, polite letter of 100 words, with every missing word put back. The articles they need to restore are exactly the ones they normally forget.
+:::words
+handle | the part you hold or turn
+basket | something light for carrying things
+suspicious | feeling that something is wrong
+antibiotic | medicine that kills infections
+infection | an illness in a cut or part of the body
+scribble | write quickly and badly
+weigh | have a certain weight
+honest | telling the truth
+:::
+
+@@A 2 | Ines · The Basket
+On the third of January I had a list. *One: Dad. Two: wood for the stove. Three: food for two people for nine days, if I am sensible. Four: the snow on the kitchen floor.*
+
+I began with four, because it was the one that I liked least. There were wet marks on the back stairs. They went up and didn't come down. On the second floor I found a small red spot on the wallpaper, about as high as my shoulder. I stood in front of Room Nine and listened. I couldn't hear anything at all, which is not the same as hearing that nobody is there.
+
+I didn't open the door. I'm not proud of it. I went downstairs, and put a chair against the kitchen door, and sat on it.
+
+At six in the evening I remembered the goods line. It was built to carry milk, before the cable car existed. Dad keeps it oiled because he can't bear to see a machine die. It takes a basket, two kilos, no more, and it needs no electricity: you turn a handle and the rope goes round between us and the village. I put a note in the basket. I'm giving you the exact words:
+
+*Line broken. We are fine. Dad busy with repairs. Please tell Mr Pell. Need bread and candles. I. Varga.*
+
+There are two lies in that, if you're counting. I turned the handle for a quarter of an hour, and my arms shook. Then I waited, and then the rope pulled the other way. There was a loaf of bread, still warm. I hadn't known how hungry I was. And a note:
+
+*Ines! It's Oskar! Is my brother with you? Emil, 17, tall, red gloves. He's been missing since the storm. PLEASE.*
+
+I read it four times. Of all the people in Lower Harrow. I took a pencil, and I was going to write "No", because it was the truth. I hadn't seen anybody. And then I thought about the stairs.
+
+I took the lamp. I went up to Room Nine and I knocked, which was silly, because it's my own hotel. A voice said, "Please don't shout."
+
+He was sitting on the floor between the bed and the wall. He was holding his left arm against his body as if it belonged to someone else, and there was dried blood in his hair. He was wearing one red glove. "You're Varga's girl," he said. "Are you alone? Who knows that I'm here?" I told him that nobody did. I said that his brother was looking for him, and that I'd just had a letter from him.
+
+I expected him to smile. Instead he put his hand over his face.
+
+"You can't tell him," he said. "You can't tell anybody. Promise me first and I'll explain."
+
+I never promise first. It's a rule of mine. But his teeth were knocking together, and his arm smelled bad. So I said, "I promise," and he shut his eyes and said, very quietly, "I killed Mr Pell."
+
+I went back down to the kitchen. The pencil was still there. I'd like to tell you that I thought about it for a long time. I wrote: *Nobody here but us. Sorry. Have you got any antibiotics? They're for the dog.*
+
+I turned the handle. Halfway through I remembered that we haven't got a dog.
+## The basket game
+You are **Ines**. Secret goal: get **medicine**, find out **what people in the village are saying about Mr Pell**, and don't let Oskar know that Emil is here. Never write more than **25 words**. Never tell a lie that you could be caught in.
+:::lines 9
+## Unfold a note
+Choose your best note. Write it again as a full, polite letter of about 100 words. Put back every small word.
+:::lines 11
+
+@@B 2 | Oskar · The Basket
+If you ever want to feel your heart jump out through your ears, put your hand on a rope that's supposed to be dead and feel it pull.
+
+I turned the handle like a madman. The basket came down out of the dark, with a little hat of snow on it, and inside there was a note in handwriting so neat that it looked printed:
+
+*Line broken. We are fine. Dad busy with repairs. Please tell Mr Pell. Need bread and candles. I. Varga.*
+
+"I. Varga"! As if I might confuse her with all the *other* Vargas up there. I ran to the bakery, got the last loaf out of the oven and wrote an answer on a flour bag. I asked her about Emil. I wrote PLEASE in big letters, and I have never written that to anybody before.
+
+Now, about "please tell Mr Pell". He'd woken up at noon, and he was making a bit more sense, but only a bit. He knew his name and he knew mine. He knew that he had fallen off the platform. When I asked about Emil, he started to cough, and Gran sent me away. "He has a fever," she said. "You can ask him when he's a person again." So I didn't tell Ines that he was hurt. It seemed too long for a note.
+
+There was something else that I didn't tell her. The men came in from the forest at four o'clock with ice in their beards. They hadn't found a thing. And Mr Berg threw his hat on the table and said, "This is Varga's fault. He's in charge of that machine up there. He should have stopped it. When this is over, I want him out." And everybody *nodded*. I know that Ines isn't my friend. But I've seen her carry her father's lunch across the whole village, so that it would still be hot. I decided to leave that out as well.
+
+So those were two things I hadn't said, and I felt quite honest about it, because I hadn't actually lied.
+
+It was nearly eight when the rope moved again. I had been jumping up and down to keep warm. I'd already decided what the note would say. It'd say *Yes, he's here, he's eating all our food.* I could practically see it.
+
+*Nobody here but us. Sorry. Have you got any antibiotics? They're for the dog.*
+
+I read it under the lamp. Then I sat down in the snow.
+
+I don't know how long I sat there. After a while my brain began to work again, slowly, the way your fingers come back when they've been frozen, and it hurts in the same way. I read the note a second time, and I had the feeling you get when a stair is missing in the dark.
+
+I've been to Upper Harrow about fifty times. Emil used to take me along when he brought the post. I know that hotel. It's got nine rooms, a stuffed bear, a clock that's always wrong and a kitchen that smells of onions.
+
+It hasn't got a dog.
+
+So who was ill up there? And why didn't she want me to know? I thought about it all the way home. I took the antibiotics from Gran's cupboard, six white tablets left from when I had my bad ear. Gran was watching me. "Who are they for?" she asked.
+
+"A dog," I said. She raised one eyebrow, but she gave me a clean cloth to wrap them in.
+## The basket game
+You are **Oskar**. Secret goal: find out **who is ill** up there and **what happened to the last car**, and warn Ines that people blame her father, but kindly. Never write more than **25 words**. Never tell a lie that you could be caught in.
+:::lines 9
+## Unfold a note
+Choose your best note. Write it again as a full, polite letter of about 100 words. Put back every small word.
+:::lines 11
+
+@@T 3 | Room Nine
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt. Each reads aloud the best note from last time |
+| 10 | Read Chapter 3 |
+| 15 | The trade; the wall |
+| 30 | **A promise on trial** |
+| 20 | **Advice from a stranger.** Writing |
+| 5 | Slip Auction, three slips |
+
+By the end of this chapter Player A knows that Emil thinks Pell is dead, and Player B knows that Pell is alive and talking. When they trade, somebody will say "WHAT?" (unless it already happened in Session 2). Give that moment room. Then ask: "Who in the story knows what you two know?" Nobody. Only the readers.
+
+## A promise on trial
+Ines promised. Should she break it? Two chairs: *Keep it* and *Break it*. Each boy speaks for one minute from the first chair, then they swap chairs, and **must begin by repeating the other's best argument**. Do three rounds. New information is thrown in between rounds:
+1. The men will search the forest again tomorrow; one of them has frostbite.
+2. Emil's arm is getting worse.
+3. Oskar has stopped eating.
+Afterwards each writes one sentence that starts "A promise should be broken when…" Test it against a hard case of your own.
+
+## Advice from a stranger
+Ines (A) or Oskar (B) writes to a newspaper's advice page, without names. Partner answers as the newspaper: *If I were you, … · You'd better… · Have you thought of …ing? · Whatever you do, don't…* 80 words each way.
+:::words
+fever | a high body temperature when you are ill
+guilt / guilty | the bad feeling after doing something wrong
+frostbite | when fingers or toes are damaged by cold
+keep / break a promise | do / not do what you promised
+whisper | speak very quietly
+unconscious | not awake because of an injury
+confess | say that you did something wrong
+relief | the good feeling when something bad ends
+:::
+
+@@A 3 | Ines · Room Nine
+Emil told me everything between midnight and one o'clock, while I was cleaning his arm. I think that he talked because it hurt.
+
+He had quarrelled with Mr Pell. There was a parcel for the hotel, medicine for Dad's heart, and Emil wanted to bring it up before the storm got worse. Mr Pell said that the line was closed. Emil said that he was a scared old man. Mr Pell said, "Come here, boy, there's something I have to show you about that cable," and Emil said, "I've heard enough stories." When Mr Pell turned his back to lock the door, Emil jumped into the car and started it from the inside.
+
+"I saw him through the window," he said. "He ran after me. He was shouting something. He was holding on to the rail of the platform, and then he wasn't holding on. He just went down. It's three metres there. I pressed the button to stop, and it wouldn't stop. I watched him for as long as I could see. He didn't move, Ines. The snow was already covering him."
+
+I put the cloth in the water, and the water went pink.
+
+"Then I hit the top," he said. "I climbed out through the roof, before your dad came. I heard him call. I lay there under the platform, ten metres from him, and I didn't answer. And then I heard him fall." He looked at me for the first time. "So that's two."
+
+I told him that Dad was only injured. I told him that perhaps Mr Pell was, too. He shook his head. "Nobody comes to the station in a storm. Nobody would've found him until morning. It was minus eleven." He knows a lot about cold. We all do.
+
+I'm a logical person, so I made a table in my head. If I told Oskar, then Oskar would tell the village, and the village would come for Emil as soon as the road was open. If I didn't tell Oskar, he would go on thinking that his brother was dead. Both sides of the table were bad. I'd never seen a table like that before. In school there's always one side which is better.
+
+"They must be out there searching for you," I said. "In this weather. For you."
+
+"Let them stop, then," he said. "They'll stop after a week. They always do." And he turned his face to the wall.
+
+The antibiotics arrived the next morning. There were six, wrapped in a clean cloth that smelled of bread. There was no question about the dog. There was only a line at the bottom: *Give the dog one every eight hours, with food. Hope he feels better. O.*
+
+I read that several times. It wasn't what I'd expected from Oskar Lind. *He* knew there was no dog. He'd been here often enough. So he knew that I was lying, and he had sent the tablets anyway, and he'd even told me how to use them.
+
+Emil took one with some soup. Dad was calling from downstairs, asking who I was talking to. "Myself," I shouted. He believed me. That's what happens when you're always truthful: you can tell one enormous lie, and nobody looks at it.
+
+In the logbook I wrote: *4 January. Minus twelve. Wind has dropped. Two patients.* Then I took the rubber and changed *two* to *one*.
+
+I had never used the rubber in the logbook before.
+## A promise on trial
+Prepare both chairs. You'll have to sit on each of them.
+| She should keep it, because… | She should break it, because… |
+|---|---|
+| | |
+| | |
+A promise should be broken when…
+:::lines 2
+## Advice from a stranger
+You are Ines. Write to the advice page of a newspaper without giving any names. 80 words. Your partner will answer.
+:::lines 9
+
+@@B 3 | Oskar · Room Nine
+On the fourth of January, Mr Pell became a person again.
+
+I'd just come back from the rope. I had sent up the tablets, and I hadn't asked about the dog. I'd thought about it a lot. If you tell someone that you know they're lying, they build the wall higher. That's what Gran does with customers who say they've "forgotten" their money. She gives them the bread, looks them in the eye and says, "Tomorrow, then." They always come back.
+
+"Boy," said Mr Pell from beside the oven. "Is there any more of that soup?" His voice was like a gate, but it was *his* voice. Gran cried a bit and pretended that it was the onions.
+
+I asked him about Emil. I tried to do it slowly, but it all came out at once. He looked at the fire for a long time.
+
+"He took the car," he said. "He took it up by himself. I told him not to. I ran after it, like an old fool, and I slipped."
+
+"UP?" I said. "He went UP?"
+
+"He won't have got there, Oskar," said Mr Pell, and he put his hand on my arm. "That's what I was trying to tell him. I'd seen it that morning. The cable was damaged, near the top, three wires broken out of six. I was going to phone Varga, and then the phone died. It wasn't safe for a cat. It would've broken for anyone, that day or the next. It wasn't his fault. He'll have thought… well. I never got to tell him."
+
+So everybody was searching in the wrong place. I ran to Mr Berg's house without a coat. He listened to me with his arms folded. "The old man has had a fever for two days," he said. "He told my wife that he was a teapot. We found tracks in the forest." I said that Emil had gone up. He said, "If he'd gone up, Varga would have told us, wouldn't he? The girl wrote to you herself. *Nobody here.*"
+
+And I had no answer, because she *had* written that.
+
+I went and stood by the rope. It was very clear and terribly cold, and you could see one small yellow window at the top. I started to think properly, step by step, which isn't how I usually do it.
+
+If the car had fallen into the valley, we'd have seen it. If it had got to the top, she'd have known about it. She'd written, *Line broken*. She hadn't written, *There's a smashed car on our platform and there's nobody in it.* Wouldn't you mention that? I would. I'd have mentioned it first, with drawings.
+
+So there was something she'd left out. And somebody up there was ill. And it wasn't a dog.
+
+I could have written, *I know that he's there.* But what if I was wrong? What if he was there and he was so badly hurt that she was afraid to tell me? What if she'd found him, and he was… I didn't finish that thought. I put it back where I'd found it.
+
+So I sent a loaf with raisins in it, and wrote: *Mr Pell says hello. How's the dog?*
+
+Only I'm not sure that she got it. The wind came back that night. When I pulled the basket down in the morning, the loaf was gone, but my note was still there, frozen to the bottom, and the ink had run, and all you could read was *How's the dog?*
+## A promise on trial
+You know what Ines promised, because your partner has told you. Prepare both chairs. You'll have to sit on each of them.
+| She should keep it, because… | She should break it, because… |
+|---|---|
+| | |
+| | |
+A promise should be broken when…
+:::lines 2
+## Advice from a stranger
+You are Oskar. You think that someone is lying to you, but you're not sure. Write to the advice page of a newspaper without giving any names. 80 words. Your partner will answer.
+:::lines 9
+
+@@T 4 | The Red Glove
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 10 | Read Chapter 4 |
+| 15 | The trade; the wall |
+| 25 | **The chain.** Evidence, step by step, and where it breaks |
+| 25 | **The letter he/she didn't send** |
+| 5 | Slip Auction, three slips |
+
+## The chain
+Oskar finds a glove and reaches a conclusion that is **right about the fact and wrong about the reason**. Together they build two chains on paper strips: *what Oskar saw → what he thinks it means → what he feels → what he does*, and the same for Ines (she sees that the basket stops). Mark with a red cross the exact link where each of them goes wrong.
+Target language: *She **must have** known. · She **can't have** forgotten. · He **might have** thought that… · He **needn't have** been angry if…*
+Discuss: which is worse, a person who lies to you or a person who has made up his mind about you?
+
+## The letter not sent
+100–130 words. Each writes the letter that his narrator writes that night and doesn't put in the basket. It can be angry, unfair and honest. Then partner reads it and marks the sentence that the writer will be glad, tomorrow, that he didn't send.
+:::words
+glove | clothing for your hand
+furious | extremely angry
+trust | the belief that someone is honest
+betray | hurt someone who trusted you
+realise | suddenly understand
+proof | something that shows a thing is true
+crank | turn a handle round and round
+ashamed | feeling bad about something you did
+:::
+
+@@A 4 | Ines · The Red Glove
+*5 January. Minus nine. Emil's fever is lower.* I had decided to write the truth in the logbook, even if I couldn't write it anywhere else.
+
+There was raisin bread in the basket that morning. There was a bit of wet paper, too, stuck to the bottom, but when I pulled at it, it tore, and I could read only two words of it: *the dog*. So he was still being funny about the dog. I felt something that I couldn't put a name to. It was somewhere between grateful and sick.
+
+Emil ate the bread very slowly. "Gran puts lemon in it," he said. "You'd never guess. It's a secret." Then he didn't say anything for a while.
+
+He's not how I imagined Oskar's brother. He mended our clock with one hand. He asked Dad's name and how bad the leg was, and I told him, and he explained how to make a better splint, with a towel inside, so that it wouldn't cut. I did it, and Dad slept through the night for the first time. Dad thinks that I found it in the book. I'm getting quite good at this, and it frightens me.
+
+In the afternoon I washed the clothes. I hung them over the kitchen stove: my socks, Dad's shirts, Emil's sweater, his glove. Then I packed the basket. I was sending down the empty candle box and some of Mrs Lind's cloths, because you should always return a cloth. It was getting dark. I was tired. I took the pile from the chair, put it in the basket and turned the handle.
+
+I should like you to know that I check everything twice. I check the stove twice, and the door, and the numbers in the log. I've gone back in my mind to that moment again and again, the way you go back to a word that you've spelled wrong in a test, and every time I pick up the pile without looking.
+
+That evening nothing came. I thought that he must be busy.
+
+On the sixth, nothing came. I cranked the basket all the way down and all the way up again. It was empty. There wasn't a note, or bread, or even a joke. I wrote: *Is everything all right? I. V.* It came back exactly as I had sent it.
+
+"Perhaps the rope is stuck," said Emil, but he could see that it wasn't.
+
+Then he said: "Where's my other glove? I mean, the glove. I only had the one."
+
+I looked at the line over the stove. I counted. My socks. Dad's shirts. The sweater.
+
+I sat down on the floor. I'm not somebody who sits on floors.
+
+"He'll have recognised it," said Emil, after a very long time. "Gran knitted them. There's an E on the inside." He stood up, and he had to hold on to the table. "So he knows that I'm here. And he knows that you said I wasn't. And he hasn't written a word." He laughed, but it wasn't a laugh. "Well, that's my answer, isn't it? They've found the old man. They know what I did. He doesn't *want* to write to me."
+
+I told him that it wasn't logical, that there might be other explanations. But I couldn't think of one. I thought: *he hates me now, and this time he's right.* It's strange. I'd been perfectly comfortable when he was wrong.
+
+*6 January*, I wrote. *Minus nine. Line silent.*
+## The chain
+| What Ines sees | What she thinks it means | What it really means |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+## The letter she didn't send
+You are Ines, on the night of 6 January. Nobody will ever read this. 100–130 words.
+:::lines 13
+
+@@B 4 | Oskar · The Red Glove
+On the evening of the fifth, the basket came down with three clean cloths, an empty candle box and my brother's glove.
+
+It was folded inside a cloth, very neatly, as if it were a present. It was red, with a hole in the thumb. I turned it inside out, although I already knew. There was the E. Gran made it with yellow wool because she had run out of white.
+
+I wish I could tell you that I was happy. *He's alive, he got there, someone's washing his gloves!* That's what I should have felt, and I did, for about as long as it takes to breathe in. And then I breathed out, and I was so angry that I couldn't see.
+
+She'd known. She'd known since the first night. I had written PLEASE. I'd sat in the snow like an idiot, and Mr Berg had two toes black with frostbite from looking under trees for somebody who was sitting in a warm hotel eating *my raisin bread*. And she'd written, *Nobody here but us. Sorry.* She'd even written "sorry"!
+
+I went home and I put the glove in front of Gran. She didn't shout. She picked it up and held it against her cheek for a moment. Then she said, "Well, he's warm," and she started making bread as if it were any other evening. "Aren't you *angry*?" I asked. "I'll be angry when I've finished being happy," said Gran. "It's a long queue."
+
+I couldn't do it in that order.
+
+I wanted to run and ring the bell, *one-two, one-two*, found alive. But Gran said to wait. "If that girl has kept quiet, there's a reason," she said. "And if Emil has *let* her keep quiet, it's not a small one. Ask them." I said that I'd never ask Ines Varga for anything again as long as I lived. "That's a long time to be stubborn," said Gran. "Your grandfather managed eleven years, and all he got was a cold dinner."
+
+On the sixth, I stood there and watched the basket come down. I watched it go up. It was like not scratching when something itches. It came down a second time with a note in it. I saw the paper. I didn't touch it. I just turned the handle, and I sent it back to her with my own hands. I wanted her to know how it feels when you ask a question and nobody answers.
+
+It felt great for about three minutes.
+
+That night Mr Pell couldn't sleep, and neither could I, so we sat by the oven. I told him the whole thing, the note, the dog, the glove. I waited for him to say that I was right. He's old, and he doesn't hurry. He ate a biscuit.
+
+"So he's up there," he said, "and he won't let her tell you. Now, why would a boy hide from his own brother?"
+
+"Because he's selfish!" I said.
+
+"Mm," said Mr Pell. "What was the last thing he saw, do you suppose, from the window of that car?"
+
+I opened my mouth. For once in my life there was nothing in it. I looked at Mr Pell, sitting there in Gran's blanket with crumbs in his moustache, very much alive. And I thought about it from above. From the window. With the snow coming down.
+
+"Oh no," I said.
+## The chain
+| What Oskar sees | What he thinks it means | What it really means |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+## The letter he didn't send
+You are Oskar on the evening of 5 January, **before** the talk with Mr Pell. Nobody will ever read this. 100–130 words.
+:::lines 13
+
+@@T 5 | What Mr Pell Said
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 10 | Read Chapter 5 |
+| 15 | The trade; the wall. It should now be painful to look at |
+| 20 | **If they only knew** |
+| 25 | **Twelve words.** One last message |
+| 10 | Slip Auction |
+
+## If they only knew
+Use the wall. In turns: *If Emil **knew** that Pell was alive, he **would**…* · *If Oskar **could** see the thermometer, …* · *Ines **wishes** she **hadn't**…* Each sentence must use a fact that only the **other** narrator has. Ten sentences aloud, then each writes the best four.
+Notice: *If he **knew*** is past in form but now in meaning. A good explanation: English steps one pace **back** from reality, and uses the past to do it. That's true for *I wish I knew* as well.
+
+## Twelve words
+The rope is about to break. Each narrator can send exactly one message of **at most twelve words**. What is the most useful thing that Ines could say? And Oskar? They write five versions each, compare, cut. Then show a good pair, if they haven't already found one. Ines: *EMIL IS HERE. HE'S HURT. HE THINKS HE KILLED MR PELL. HELP.* Oskar: *PELL ALIVE. NOT EMIL'S FAULT. TELL HIM. STAY OFF THE COMB.* Discuss what was the hardest word to throw away.
+
+:::box A question that has no right answer
+Who is most responsible for this mess: Emil, Ines, Oskar, Pell, the fathers and grandmothers who say "don't tell anyone"? Put the five in order. They must agree on one order.
+:::
+:::words
+thermometer | an instrument that measures temperature
+ridge | the long narrow top of a mountain
+avalanche | a large amount of snow falling down a mountain
+melt | change from ice to water
+irony | when the reader knows something the character doesn't
+responsible | being the person who caused something
+wish | want something to be different
+rope | very thick, strong string
+:::
+
+@@A 5 | Ines · What Emil Said
+*7 January. Minus four.* I noticed that. I underlined it. It's not normal to go from minus nine to minus four in one night, in January.
+
+I'd been awake since five, turning the handle. Down, up. Down, up. On the fourth time there was something in the basket, and I nearly fell over my own feet. It was a page with writing on both sides. Oskar can't write anything short. But the snow had become wet during the night, and the basket had been through a cloud, and when I unfolded the page it came apart in my hands like cake. I dried the pieces on the stove. I put them together on the kitchen table, like a jigsaw puzzle, for an hour. This is everything I could read:
+
+*…Pell…  …told me what…  …tell Emil that he…  …fault…  …never…  …Oskar*
+
+I'm a careful person, and I knew that there were pieces missing. I said so. But Emil read it over my shoulder, and he didn't see any missing pieces. He read: *Pell. Tell Emil that he. Fault. Never.*
+
+"That's clear enough," he said.
+
+"It's eleven words out of about two hundred!" I said. "It could mean anything! It could say 'It's NOT his fault'!"
+
+"Then where's the 'not'?" said Emil.
+
+I looked for it. I looked on the floor, and I looked in the basket, and I looked in the stove. I have never wanted three letters so much in my life.
+
+After lunch he was very calm and very polite. He helped me with the wood, using his good arm. He taught me how to listen to a motor. He asked about the Comb, the ridge behind the hotel, and whether people used to walk across it to Saint Odile on the other side. I said yes, in summer; it takes five hours. He asked if there was still a police station in Saint Odile. I said that I supposed so.
+
+You will think that I'm stupid. I didn't see it. I thought that he was making conversation. Oskar would've seen it immediately, because he watches people's faces, while I listen to the words. I only noticed that he'd asked four questions in a row and hadn't listened to any of the answers except one.
+
+In the evening Dad called me. He had been thinking, he said. He wanted to know why there were three cups to wash up. I've never seen him look like that. He wasn't angry; it was more as if he were seeing me from a long way off. I sat on his bed and told him everything. It took ten minutes. He didn't interrupt.
+
+"You kept a promise," he said at last, "and I asked you to keep a secret, and the boy asked you to keep another one. That's three men's troubles that you're carrying, and you're thirteen." He took my hand. "I shouldn't have asked you. Go and get him. Bring him down here where it's warm, and we'll find a way to tell the village tonight. The truth, all of it. Mine as well."
+
+I was so happy that I ran up the stairs. I knocked on the door of Room Nine. I didn't wait.
+
+The bed was made. He'd folded the blanket. On top of it there was a note, only one line, and our clock was ticking beside it, exactly on time.
+
+*Thank you. You can stop lying now. E.*
+## If they only knew
+Four sentences. Use facts that only **Oskar** has.
+:::lines 6
+## Twelve words
+Ines can send **one** message of at most twelve words. Write five versions. Cross out four.
+:::lines 8
+## The order of guilt
+Emil · Ines · Oskar · Mr Pell · the adults who say "don't tell anyone". Who is most responsible for this mess? Agree on one order.
+:::lines 4
+
+@@B 5 | Oskar · What Mr Pell Said
+I wrote it at one o'clock in the morning, and it was the best letter I've ever written. It had two pages. I started with Mr Pell. I put that he was alive and that he was eating us out of house and home. I put that the cable had been broken before Emil ever touched it, and that it wasn't his fault, and never had been, and that Gran wasn't angry, she was only in a queue. I even said sorry about the basket. I put, *I sent your note back without reading it, and it was a horrible thing to do, and I'm good at horrible things when I'm frightened.* I signed it *Oskar*, and then I drew a dog.
+
+I sent it up before it was light. It was foggy, and for the first time in a week my nose wasn't frozen. I even took off my hat. I thought, lovely, spring!
+
+I waited for an answer the whole morning. I pictured them reading it. I pictured Emil laughing at the dog. By noon there was nothing. By two o'clock there was nothing. I thought, OK, I deserve that. I made her wait for a day and a half. She's probably got it in a little table: *He was silent for thirty-six hours, so I'll be silent for thirty-six hours.*
+
+Then I went in and told Mr Pell that it had got nice and warm.
+
+He'd been buttering a roll. He put down the knife. "How warm?" he said.
+
+"I don't know. Warm. My boots are wet."
+
+"*Wet?*" He got up. He hadn't stood up by himself since the fall, and he went straight to the window, holding on to the furniture, and he looked at the mountain. You couldn't see the top; it was all cloud. "Two metres of new snow," he said, not really to me. "Then a week of hard cold. And now a thaw." He tapped the glass. "Do you know what's behind the hotel?"
+
+"The Comb," I said. Everyone knows the Comb. It's a ridge, like the back of a thin animal, and it goes over to Saint Odile.
+
+"In sixty-one," said Mr Pell, "it was like this. Cold, and then warm, in one night. When it goes above zero up there, and it stays above zero after dark, the Comb comes down. All of it. It doesn't warn you. It just lets go." He was quiet for a bit. "There's no reason for anyone to be on it, of course. Not in January. You'd have to be mad, or in some kind of trouble."
+
+We looked at each other.
+
+I ran. I turned that handle until my hands bled. I had a new note, and it said only *DON'T LET HIM GO ON THE COMB*, in capitals, and it was halfway up, I could just see it, a small dark spot against the cloud. And then the handle went light. It spun round so fast that it hit me on the wrist. There was a sort of whisper above me, and then the rope came down out of the fog, metre after metre of it, and lay down in the snow at my feet, very gently, like something going to sleep.
+
+It was wet right through. It had simply been too heavy for itself.
+
+So now I knew what would happen if it got warmer. And the only person who had a thermometer was up there, with no idea what it meant.
+## If they only knew
+Four sentences. Use facts that only **Ines** has.
+:::lines 6
+## Twelve words
+Oskar can send **one** message of at most twelve words. Write five versions. Cross out four.
+:::lines 8
+## The order of guilt
+Emil · Ines · Oskar · Mr Pell · the adults who say "don't tell anyone". Who is most responsible for this mess? Agree on one order.
+:::lines 4
+
+@@T 6 | Twelve Degrees
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt |
+| 10 | Read Chapter 6 |
+| 10 | The trade |
+| 30 | **The lamps.** Decode what each narrator received |
+| 25 | **Your own signals,** across a dark room |
+| 10 | Slip Auction |
+
+## The lamps
+Each has the flashes his narrator **received**, and only half of the alphabet (A has A–M, B has N–Z). They need each other for nearly every word. Dots are short, dashes are long.
+:::key
+**Ines sees (Player A's page):** {{m:PELL ALIVE}} = PELL ALIVE · {{m:COMB FALLS IF WARM}} = COMB FALLS IF WARM
+**Oskar sees (Player B's page):** {{m:EMIL GONE TO COMB}} = EMIL GONE TO COMB · {{m:PLUS ONE HERE}} = PLUS ONE HERE
+:::
+Ask what each message *cost*: every letter was minutes in the cold. Why did Ines write *PLUS ONE HERE*? (Because Oskar has the rule and she has the number.) This is the moment when the two halves finally touch.
+
+## Your own signals
+Curtains closed, a torch or a phone light each, opposite ends of the room (or a corridor). Each sends one message of at most twenty letters in English about something in the room. Then **shorten**: what's the shortest version that can't be misunderstood? Ambiguity is dangerous: *FIRE NO WATER*, *SAVE HIM NOT WAIT*. Each writes three messages in which a missing comma or word might kill somebody.
+:::words
+flash | a short, bright light
+signal | a sign that gives information
+thaw | when ice and snow start to melt
+curtain | cloth that covers a window
+lantern | a lamp that you can carry
+desperate | having almost no hope left
+code | a system of secret or short signs
+urgent | needing to be done immediately
+:::
+
+@@A 6 | Ines · Twelve Degrees
+It was twenty to eight, and it was completely dark. I went from room to room, calling. Emil's boots were gone, and so was the lantern from the back door. There were footprints in the snow, one foot heavier than the other, and they went past the station and up, towards the Comb.
+
+I looked at the thermometer by the door, because that's what I do. I looked at it again with the torch. On the second of January it had been minus eleven. Now it was plus one. In the dark! I could hear water dripping from the roof. I knew it was strange, but I didn't know what it meant. I wrote it down, and then I thought: *what's the use of writing it down?*
+
+"Ring the village," said Dad from his bed. "Tell them that there's a boy on the ridge."
+
+"With what?" I said. I'm afraid that I shouted. "The telephone's dead. The radio's dead. The rope broke this afternoon, I saw it go. There's nothing, Dad! There's a hill and a cloud!"
+
+And then I noticed that there wasn't a cloud. I could see the lights in Lower Harrow, eight or nine of them, small and yellow. One of them was wrong. It was going on and off.
+
+I stood there with my mouth open. Short. Short, long. It stopped. It started again. It was the bakery, the top window, the one under the roof.
+
+Last winter we did a project at school about old ways to send messages. We had to learn the telegraph alphabet. Everybody said that it was pointless. Oskar said it the loudest, and he got into trouble for tapping rude words on the table with a ruler. I remembered thinking: *at least he's learned it.*
+
+"Dad," I said, "what letter is long, short, long, short?"
+
+I took the big torch, and the logbook, and I opened the window. The air was warm on my face like someone's breath. I couldn't write and look at the same time, so I called out the flashes, and Dad wrote them down on the back page. It took a very long time. Twice a piece of cloud came between us, and I had to wait, counting, with my nails in my hands.
+
+When he had finished, he repeated it from the beginning. I'll copy it here, just as we wrote it. You can work it out yourself. I can only tell you that, after the first two words, I had to sit down on the window seat, and that I was laughing, and that my face was wet.
+
+And after the second part I stopped laughing. I looked at the thermometer.
+
+I answered him. I had to choose. I had one torch and a battery that was going orange, and a head full of things to say: that I was sorry, that I'd promised, that I'd never had a dog. I sent him seven words. They were only facts. He needed one of them, and I needed him to know the other.
+
+Then I put on Dad's coat, his boots with two pairs of socks, and I took the brass bell from the reception desk, the one that guests used to ring.
+
+"Ines," said Dad. "You're not somebody who runs into storms."
+
+"There isn't a storm," I said. "It's a lovely warm night. That's the problem."
+## What Ines saw from her window
+**First:** {{m:PELL ALIVE}}
+
+**Then:** {{m:COMB FALLS IF WARM}}
+## Your half of the alphabet
+{{m1}}
+:::lines 4
+## Three dangerous messages
+Write three very short messages that could be understood in two ways, with a terrible result.
+:::lines 6
+
+@@B 6 | Oskar · Twelve Degrees
+I'm going to tell you about the worst idea I ever had that worked.
+
+It was half past seven. I'd been to Mr Berg, and this time he believed me, because Mr Pell had come with me, in his slippers, on Gran's arm, and he'd told Mr Berg that if he called him a teapot once more, he'd hit him with one. But Mr Berg only shook his head. "The road's closed. The line's broken. It's five hours on foot, in the dark, and the snow is rotten. I can't get a man up there before morning, Oskar. I'm sorry."
+
+So I was up in our bedroom, mine and Emil's, under the roof. I had my forehead against the window. The cloud had opened, and I could see the hotel, a single light, so small that I could cover it with one finger. I covered it. I uncovered it. Covered it. Uncovered it.
+
+I stopped breathing.
+
+Last winter we had to learn the telegraph alphabet at school. Everyone thought that it was pointless, and I was the loudest. I got into trouble for tapping something about the headmaster's nose on the table with a ruler. But Ines had learned it properly, because Ines learns everything properly. If there was one person in the world who would look at a light going on and off and think "that's a message", and not "that's a bad lamp", it was her.
+
+I got Gran's big lantern and a bread tray. Tray in front: dark. Tray away: light. It weighs a ton. Gran came up and saw what I was doing, and she didn't say anything. She just took the other end of the tray.
+
+"What do we tell her?" she said.
+
+I had about a thousand things. I wanted to say that I'd found the glove, and that I'd been angry, and that I'd stopped. But each letter is two or three flashes, and each flash is a whole tray. I've never had to pay for words before. It turns out that when you pay for them, you know at once which ones you need.
+
+"The two things that she doesn't know," I said.
+
+We sent it again and again. My arms were on fire. Nothing happened. The light up there just sat there and shone. And I thought, she isn't looking. Why would she look? *I* didn't answer *her*.
+
+And then it blinked.
+
+I can't describe it. I yelled so loudly that Mr Pell fell off his chair downstairs. Gran wrote the flashes down with flour on the table, dots and lines, and I held the tray and looked and looked. It was slow, and the light was getting weaker and more orange.
+
+When I read it, I went cold all over. She'd put it so exactly. She'd answered the question that I hadn't even asked. There were seven words, and not one of them was about her.
+
+"What does it say?" asked Mr Pell from the stairs.
+
+I read it to him. He took off his glasses. "Then it's coming down," he said. "Tonight. In an hour, or in a minute."
+
+"He won't know," I said. "He's up there in the dark, and he thinks that you're dead. He's got no reason to turn round. We can't shout. We can't call him. What does he *listen* to? What would *Emil* listen to?"
+
+And then I heard myself, and I looked at Gran, and I was already running, down the stairs, through the shop, out into the street, in my socks.
+## What Oskar saw from his window
+**First:** {{m:EMIL GONE TO COMB}}
+
+**Then:** {{m:PLUS ONE HERE}}
+## Your half of the alphabet
+{{m2}}
+:::lines 4
+## Three dangerous messages
+Write three very short messages that could be understood in two ways, with a terrible result.
+:::lines 6
+
+@@T 7 | The Comb
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt. What will Oskar do? What will Emil hear? They write a prediction |
+| 25 | **One scene, ten pieces.** Read aloud, in turn, cold |
+| 30 | **Perform it.** Rehearse and record |
+| 20 | **The missing voice:** Emil on the Comb |
+| 5 | Listen to the recording |
+
+## One scene, ten pieces
+This time there's only **one** chapter, and it's cut into ten pieces. A has the odd ones (Ines), B has the even ones (Oskar). They haven't seen each other's. They read aloud in turn, without stopping, the first time through. Do not interrupt for pronunciation. When it's finished, say nothing for a few seconds.
+
+## Perform it
+Now they mark their text: **/** for a pause, underline for the word that carries the weight, an arrow for faster or slower. Work on two things only: **final consonants** (*stopped, bell, held, ropes*) and **pauses before important words**. One boy adds a bell sound (a glass and a spoon: *one-two, pause, one-two*). Record it on a phone.
+
+## The missing voice
+Neither narrator knows what Emil thought. 150 words, present tense, first person: from the moment when he steps onto the Comb until he hears the bell. For what he remembers, use the past simple.
+:::words
+narrow | not wide
+edge | the line where something ends
+echo | a sound that comes back to you
+rhythm | a regular pattern of sounds
+tremble | shake because of fear or cold
+roar | make a very loud, deep sound
+bell-ringer | someone who rings a church bell
+pause | a short stop
+:::
+
+@@A 7 | The Comb · pieces 1, 3, 5, 7, 9
+Read aloud, in turn with your partner. He has the other pieces. Don't look at his. Don't stop.
+
+**1 · Ines.** The snow was the wrong kind of snow. It didn't squeak. It gave way under me like wet bread, and at every step I went in up to my knees. I followed the footprints. I called his name, and the fog, which was coming back, ate it. I rang the little brass bell from the reception desk, *ting, ting*. It sounded as if somebody very small wanted a room.
+
+**3 · Ines.** Then I saw the lantern. It was perhaps a hundred metres in front of me and it was moving slowly away. He was on it. He was already on the Comb. It's no wider than a corridor there, with nothing on the left and nothing on the right. I stopped at the beginning of the rock. I wanted to go on. I want to be truthful: my legs didn't. I shouted, "EMIL! PELL IS ALIVE!" and the wind turned it round and gave it back to me. The lantern didn't stop.
+
+**5 · Ines.** And then there was a sound from below. I thought at first that it was inside my head. *One-two.* It was deep and slow, and it came up through the fog as if the valley itself were speaking. *One-two.* I didn't know what it meant. I'd lived there for thirteen years, and nobody had ever told me, because I had never asked. It was only a bell to me. But I saw the lantern stop.
+
+**7 · Ines.** He turned round. I could see his face, a small pale thing over the light. He was listening with his whole body. Then he started to come back. He wasn't walking. He was running, on one good foot, on the Comb, in the dark. "Who is it?" he was shouting. "Who have they found? WHO IS IT?" And I screamed the only word I had left. I screamed, "PELL!"
+
+**9 · Ines.** He had just reached the rock. I'd got hold of his sleeve. Behind him the Comb sighed. That's the only word for it: it sighed, like somebody who has been standing for too long. And then it wasn't there. There was no crash, not at first. There was simply a place where a mountain had been, and a wind that pushed us both flat on our backs. And then the roar came, and it went on and on, and I held on to a red sweater with both hands. When it stopped, it was very quiet. And in the quiet you could still hear it, far down, going on and on, because nobody had told him that he could stop: *One-two. One-two.*
+## My notes for the performance
+Where do I pause? Which word carries the weight? Where am I faster?
+:::lines 3
+## The missing voice
+You are **Emil**. 150 words, present tense, from the first step on the Comb until you hear the bell.
+:::lines 14
+
+@@B 7 | The Comb · pieces 2, 4, 6, 8, 10
+Read aloud, in turn with your partner. He has the other pieces. Don't look at his. Don't stop.
+
+**2 · Oskar.** The church door was locked. Of course it was locked; it was eight o'clock at night. I hit it with both hands. I'd lost a sock somewhere near the school. "The key's at the priest's house," someone shouted, and I thought: *that's four minutes*. So I went in through the window. I'm not going to tell you which window. It was a very old one, with a saint on it, and I'm still paying for it.
+
+**4 · Oskar.** The rope is as thick as your arm. I'd never touched it before; you're not allowed to until you're sixteen. I jumped, and I held on, and nothing happened. I weigh forty-one kilos. That bell weighs nine hundred. I jumped again, and I hung there and kicked and shouted at it, and very, very slowly, somewhere over my head, something enormous began to think about moving.
+
+**6 · Oskar.** *One-two.* The first one nearly pulled my arms off. The rope went up, and I went up with it, three metres in the air, and then down again. *One-two.* I counted aloud, because if you get the pause wrong, it doesn't mean "found alive", it just means "noise". *One-two, breathe. One-two, breathe.* Downstairs the doors were banging. People were running into the church, in coats, in pyjamas. "Who is it?" they were shouting. "Who's been found?" And I couldn't tell them. Nobody had been found. I was ringing it for somebody who was still lost.
+
+**8 · Oskar.** Mr Berg came up the stairs with his bandaged foot and a face like thunder. "You can't ring that!" he shouted. "It isn't TRUE!" And I shouted back, "NOT YET!" He stopped. He looked at me, hanging there with one sock and blood on my hands. I think he looked for quite a long time. And then he spat on his palms, and he took hold of the rope above my hands, and he pulled.
+
+**10 · Oskar.** We felt it before we heard it. The floor trembled, and dust came down from the roof. Everybody in the church stood completely still. Someone said, "The Comb," and nobody said anything else. I didn't stop. Mr Berg stopped, and I didn't. I thought that if I stopped, it would be decided. *One-two.* My eyes were shut. *One-two.* And then Gran was there, and she put her hand over mine, quite gently, and said, "Oskar. Look." She had turned me towards the window. And up there, at the very top of the dark, next to the only light, there was a second light. It was small and it was orange, and it was going on and off.
+## My notes for the performance
+Where do I pause? Which word carries the weight? Where am I faster?
+:::lines 3
+## The missing voice
+You are **Emil**. 150 words, present tense, from the first step on the Comb until you hear the bell.
+:::lines 14
+
+@@T 8 | Half Past Four
+| Minutes | What happens |
+|---|---|
+| 10 | Read the last chapter |
+| 10 | Last trade. Who broke the telescope? |
+| 20 | **Dinner with the author** (you) |
+| 35 | **Chapter Nine.** Writing, in two halves again |
+| 15 | Read both halves aloud. Compare with the sealed predictions |
+
+## Dinner with the author
+You wrote this book. They may ask anything. Answer as a real author would: sometimes you know, sometimes you say "What do you think?", and **once you must defend a decision that they don't like**. They each prepare four questions, and one criticism that begins politely. (Questions they usually ask: Why didn't Ines just tell him? Why is Emil so stupid? Does Oskar really pay for the window? What happened to the parcel?)
+Push for: *If Ines **had told** him in Chapter 2, there **wouldn't have been** a story.* Is that a good reason for a character to keep quiet?
+
+## Chapter Nine
+It's six months later: July, and the first new car is going up. Together they decide **five facts** that will be true in both halves (three minutes). Then each writes 200–250 words as his own narrator, in that voice: Ines exact and dry, Oskar fast and full of comparisons. There must be **one thing which the two halves disagree about**. They should *not* tell each other what it is.
+Voice check: could you guess who's speaking if the names were covered?
+:::words
+voice | the way a writer or character sounds
+narrator | the person who tells the story
+ending | the last part of a story
+used to | did regularly in the past, but not now
+apologise | say sorry
+forgive | stop being angry with someone
+version | one way of telling something
+in the end | after everything that happened
+:::
+
+@@A 8 | Ines · Half Past Four
+*19 January. Minus six. Clear. Visibility excellent.*
+
+They came up on the ninth of January with skis and a stretcher, and took Dad down to the hospital, and Emil, and me, because apparently I can't be left alone. I said that I'd been alone for a week. The doctor said, "Exactly."
+
+The company sent a man with a briefcase. He asked Dad why he hadn't reported his injury, and Dad told him the truth. I waited for the man to say that we had to leave. But Mr Pell was sitting there, in his good jacket, and he put three pieces of broken wire on the table, and said that he'd written to the company about that cable in October, and in November, and in December, and did they still have his letters, or should he read out his copies? After that the man with the briefcase didn't say very much. The hotel stays. There will be a new cable by July.
+
+I have to write about the telescope.
+
+It was on the second day in the bakery. (They'd put me in the little room behind the shop. Everything smells of bread. I've stopped noticing, and I'm sorry about that.) Emil was peeling potatoes with one hand, and Oskar and I were not talking to each other very politely, and Emil said, without looking up, "By the way, I broke your telescope."
+
+Neither of us said anything.
+
+"I borrowed it in September," he said. "The night before. I wanted to look at Saturn. I dropped it on the stairs, and one of its legs cracked, and I put it back and stuck it together with glue. I thought that it'd hold. I heard that it had fallen, and that you two had had a fight about it. I was going to say something." He cut a potato in half. "It got later and later, and then it was too late. It's easy, that. You just wait."
+
+I looked at Oskar. He was as red as a glove. I suppose that I was, too. For four months I'd known for certain that it was him. I hadn't *seen* it. I had only seen him come in, and then I'd heard it fall, and I'd put the two together myself, and stuck them with glue.
+
+"You were waving your arms, though," I said.
+
+"I'm always waving my arms," said Oskar. "It's not evidence."
+
+I've thought a lot about what I'd do differently. I still think that you should keep a promise. But I think now that you're allowed to hold it up to the light sometimes, and check whether it's still the same promise. And I should have told Oskar one true thing, even a small one, in the first note. *I can't tell you everything.* That's five words. It would have been enough for him. He's cleverer than he sounds.
+
+He says that I should put a feeling at the end. Very well.
+
+When the last ski group left on the ninth, we were the last three on the platform, and it was half past four, half an hour after the time when I always write the log. And Oskar said, "Aren't you going to write it down?" And I noticed that I'd left the logbook on the kitchen table, on purpose or not, and that I didn't need to go back for it.
+## Questions for the author
+Four questions, and one polite criticism.
+:::lines 7
+## Chapter Nine: Ines, in July
+Five facts we have agreed on:
+:::lines 5
+Now 200–250 words in **her** voice: exact, dry, honest about small things.
+:::lines 18
+
+@@B 8 | Oskar · Half Past Four
+I'd like to tell you that when we finally met, Ines and I, there was a sunset, and we said something wonderful.
+
+It was about three o'clock on the ninth of January, on the platform at the top, and it was freezing again. I'd climbed for five hours behind the Berg brothers. I had a speech. I'd been practising it since the forest. She was standing next to the smashed car in a coat that was made for a giant, with a brass bell in her hand, and I opened my mouth and I said:
+
+"How's the dog?"
+
+And she said, "Dead," with that serious face, and then something happened at the corner of her mouth. I'd known her for seven years, and I'd never seen it before. She's got a terrible laugh. It sounds like a chair being dragged across a floor. It's the best thing I've ever heard.
+
+Then Emil came out of the hotel with his arm in one of our bread cloths. I'd planned to hit him. I'd planned it for days. I ran at him, and when I got there it turned into something else. He kept on saying, "Is it true? Is he really all right?" I told him, "He's eaten four kilos of biscuits. He's put Gran's cat on a diet. He's in love with our oven." And Emil sat down on the steps and cried like a little kid, and I held on to his good arm and looked at the view, so that he'd have some privacy.
+
+He'd thought that he was a murderer for a week. A WEEK. And I had the answer the whole time! It was sitting in our kitchen, asking for more butter! And I'd stood there with my hand on the rope and sent back her note, because I was *offended*. I've done the sums. If I'd read that note on the sixth, I would've written back on the sixth, when it was still cold and the paper was still dry, and Emil would've known. He wouldn't have gone up there. I think about that when I can't sleep. Gran says that it's good for me, in small amounts, like garlic.
+
+About the telescope: I suppose she's told you. I'd just like to say that I NEVER said that she'd done it on purpose. I may have said that to one or two people. I may have said it to the whole class. I've written to Mrs Dahl.
+
+You know what's funny? We're talking about it now as if we'd been together the whole time. "Remember when the rope broke?" But we weren't together. We were in two different stories. She was in one with a secret, and I was in one with a liar in it, and it was the same week. I asked Ines how many people do that all the time, sit in the next house, or at the next table, in a completely different story. She said that she'd need more data.
+
+She's staying with us at the bakery until her dad can walk. She's reorganised Gran's shelves by the alphabet. Gran can't find anything, and she's never been so happy.
+
+I still talk too much. But I've started doing this new thing, where I ask something, and then I shut up. It's really hard. You should see what comes out, though.
+## Questions for the author
+Four questions, and one polite criticism.
+:::lines 7
+## Chapter Nine: Oskar, in July
+Five facts we have agreed on:
+:::lines 5
+Now 200–250 words in **his** voice: fast, funny, full of comparisons, and one serious sentence.
+:::lines 18

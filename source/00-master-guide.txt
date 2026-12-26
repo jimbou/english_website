@@ -1,0 +1,145 @@
+@num: Start here
+@title: The Long Game
+@tagline: 120 planned hours of English for two players and a teacher, in ten campaigns. No quizzes, no gap-fills, no screens.
+@color: #222222
+@single: yes
+@@T 0 | Start here
+**The idea in one sentence:** the English is never the price you pay to play; it's the thing you play with. In *The Last Crossing* a clock thief is caught by one past perfect. In *Two Islands* two missing commas start an argument about who owns a ship. In *Do Exactly What It Says* a bad sentence breaks the game on the table.
+
+Three things are the same in all ten campaigns:
+1. **Different papers.** Player A and Player B hold different information. They *have to* talk, because neither can solve anything alone.
+2. **Things last.** A promise from Year 2 is still being enforced in Year 7. A verdict becomes the law. The envelope from Session 1 is opened in Session 8.
+3. **Somebody real is listening.** Rules are tested by a player, a radio play has listeners, the museum has visitors.
+
+## The ten campaigns
+| | Campaign | What it is | Strongest in | Your part |
+|---|---|---|---|---|
+| 1 | **The Last Crossing** | detective case on a night ferry | past tenses, questions, reading closely | six suspects |
+| 2 | **Two Islands** | each rules a nation; contracts, crises, letters | negotiating, conditionals, formal writing | a literal harbour master |
+| 3 | **The Drowned Library** | deciphering an invented language, then inventing one | grammar awareness, explaining, logic | keeper of the key |
+| 4 | **Do Exactly What It Says** | designing, testing and selling a real board game | precise writing, modals, feedback | a machine; a publisher |
+| 5 | **The Two Halves of Winter** | an original novel for two readers | reading, storytelling, empathy | the author |
+| 6 | **The Unreasonable Court** | eight impossible cases, whose verdicts become law | arguing, structured writing | judge, parrot, two lawyers |
+| 7 | **Dead Air** | night crew at a tiny radio station | pronunciation, listening, scripts | difficult guests |
+| 8 | **The Museum of True Lies** | true stories, famous fakes, a real exhibition | critical reading, style, presenting | a difficult visitor |
+| 9 | **The Argument Lab** | rival scientists at the kitchen table | cause, comparison, reports | shopkeeper, grandfather |
+| 10 | **The White Road** | an expedition told by two books | reading aloud, deciding, everything | a stranger on the ice |
+
+**The Drawer** is a separate book of twenty quick games for warm-ups and tired days.
+
+## How the hours add up
+Ten campaigns × 8 sessions × 90 minutes = **120 hours**, plus about five hours in The Drawer, much of which can be repeated. The minutes in every session plan are estimates; nobody has tested them with your two boys yet. Fast talkers will need less time, and careful writers more. If every session took only 75 minutes, it would still be 100 hours. If your lessons are 60 minutes, stop after the main task and do the writing at the beginning of the next one.
+
+===
+## Which one first?
+Start with **1, The Last Crossing**. It teaches them how the split papers work. After that, take whichever one they want. Let them choose from the ten titles and one-line descriptions; that's already a negotiation. Good rules of thumb:
+- Alternate a **talking** campaign (1, 2, 6, 7) with a **making** campaign (3, 4, 8, 9).
+- Keep **10** for the end. It uses everything.
+- **5** is good for a holiday, or for weeks with a lot of school exams: the reading is calm.
+- Two campaigns can run at the same time on different days.
+
+## What to print
+Each campaign has a folder with five PDFs. Everything is A4 and works in black and white.
+| File | Print it for | Notes |
+|---|---|---|
+| 1 Teacher book | you | page 2 explains the campaign; the answers are on the session pages |
+| 2 Player A | the first boy | **one session at a time** |
+| 3 Player B | the second boy | **one session at a time** |
+| 4 Table pack | the table | maps, cards, documents |
+| 5 Word cards | the word box | cut and fold |
+
+Pages for later sessions give away earlier answers, so don't hand over the whole book. Two folders of different colours and one envelope marked "Secret" are enough equipment. **Swap A and B between campaigns**, not within one.
+
+## Before each session (ten minutes)
+Read the session page in the Teacher book · print or take out the pages · cut the cards, if there are any · look at the people you'll have to play. You don't have to act well. You only have to answer *exactly the question that was asked*.
+
+===
+## Two habits that hold everything together
+:::boxflow Word Debt (at the beginning, 5–10 minutes)
+Every session has eight words (file 5, Word cards). At the **end** of a session, go through its eight words together, quickly.
+At the **beginning** of the next session, shuffle the word cards that have been used so far in this campaign. Each player, you too, draws **three** and keeps them secret: these are his debts. During the session he has to use each word **naturally**, in a real sentence, without anybody noticing.
+- If nobody notices, he shows the card afterwards: *paid*.
+- If somebody knocks on the table and names the word, the debt isn't paid, and he has to try again.
+- If somebody knocks and is wrong, he takes one extra card.
+Unpaid debts stay for the next time. It's a bluffing game, so they have to listen closely to each other. In the first session of a campaign there are no cards yet; start straight away.
+:::
+:::boxflow Slip Auction (at the end, 5–15 minutes)
+During the session, don't interrupt to correct. Write on **slips of paper** what they really said or wrote: about four sentences with a mistake and two that were excellent. No names.
+At the end, each has 100 coins. Read a slip aloud and auction the right to answer it. The highest bidder pays, and then says whether the sentence is **right or wrong, and repairs it**. If he's right, he gets back twice what he paid; if he's wrong, the other one can answer for free and take the slip.
+The sentences are their own, so the grammar matters to them, and because no one is named, no one loses face. **Keep the slips in a jar.** Every four weeks, auction the old ones again.
+:::
+## When to correct
+| When | What to do |
+|---|---|
+| During talk | Never interrupt a sentence. If you didn't understand it, say so honestly: "Sorry, do you mean he *did* it or he *was going to* do it?" |
+| When the mistake changes the facts | React to what was **said**, not to what was meant. The puzzle does the correcting |
+| In writing | Mark no more than three things: one that confused you, one that comes back again and again, one sentence that you loved |
+| Everything else | On a slip |
+
+## Chinese between the two of them
+They'll slip into Chinese when they get excited. Make it a move in the game: anyone may call "Time out", and they have **one minute** of Chinese in which to plan. Then the plan has to be explained to you in English. If they use Chinese without calling it, you simply don't exist and don't react.
+
+===
+## If it's too hard, too easy or unequal
+| Problem | Try this |
+|---|---|
+| The reading is too hard | Read the first paragraph aloud together. Allow five words to be asked for, not more: they have to choose which |
+| It's too easy | Take the paper away sooner. Halve the preparation time. Ask for a second solution |
+| One is much stronger | Give him the role that has to *explain*, and let the other one write the final version |
+| One talks all the time | Each has five coins; every turn costs one; when they're all gone, both get five new ones |
+| They finish early | "What would have happened if…?" or a card from The Drawer |
+| They hate the writing | Let him dictate the first half to you. Then he writes the second |
+| It's a bad day | Leave out the main task. Do the roleplay and the auction. A campaign survives a short session |
+| They want to change the story | Let them |
+
+## Typical trouble for Chinese speakers, and where it's trained
+| Trouble | Where |
+|---|---|
+| past endings, *had done* | 1 (Sessions 3–5), 5 |
+| *a / the / nothing* | 4 (Session 1), 5 (Session 2) |
+| *he / she* | 4 (Session 2), 1 |
+| *although … but* | 2 (Session 8), 6 (Case 3), 9 (Session 3) |
+| *if it **will** rain* | 2 (Sessions 2 and 4) |
+| countable / uncountable, plural *-s* | 2 (Session 1), 10 (Stage 1) |
+| word order in indirect questions | 1 (Session 2) |
+| final consonants, sentence melody | 7 (all), 5 (Session 7) |
+| *mustn't / don't have to* | 4 (Session 3) |
+| too direct in letters | 2 (Session 5), 4 (Session 7) |
+
+===
+## Skills across the ten campaigns
+●●● = the heart of it, ●● = in most sessions, ● = now and then
+| | Speaking | Listening | Reading | Writing | Vocabulary | Grammar |
+|---|---|---|---|---|---|---|
+| 1 The Last Crossing | ●●● | ●● | ●●● | ●● | ●● | ●●● |
+| 2 Two Islands | ●●● | ●● | ●● | ●●● | ●● | ●●● |
+| 3 The Drowned Library | ●● | ● | ●● | ●● | ● | ●●● |
+| 4 Do Exactly What It Says | ●● | ●● | ●● | ●●● | ●● | ●● |
+| 5 The Two Halves of Winter | ●● | ● | ●●● | ●●● | ●●● | ●● |
+| 6 The Unreasonable Court | ●●● | ●● | ●● | ●●● | ●● | ●● |
+| 7 Dead Air | ●●● | ●●● | ● | ●● | ●● | ●● |
+| 8 The Museum of True Lies | ●●● | ●● | ●●● | ●●● | ●● | ●● |
+| 9 The Argument Lab | ●● | ●● | ●● | ●●● | ●●● | ●● |
+| 10 The White Road | ●●● | ●●● | ●●● | ●● | ●● | ●● |
+
+## Seeing progress (without a test)
+- **Record one minute** of each boy talking in the first session of every campaign, always about the same thing: *what happened this week*. Play the first and the latest one after ten weeks.
+- **Keep the sealed envelope** from Campaign 1. They correct their own old English at the end.
+- **Look into the jar.** If a kind of mistake stops appearing on new slips, it's going away.
+- Every four weeks, ask each of them in writing: *What can you say now that you couldn't say before?*
+
+===
+## Record sheet
+Tick each session, and note one sentence that's worth remembering.
+| Campaign | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| 1 The Last Crossing | | | | | | | | |
+| 2 Two Islands | | | | | | | | |
+| 3 The Drowned Library | | | | | | | | |
+| 4 Do Exactly What It Says | | | | | | | | |
+| 5 The Two Halves of Winter | | | | | | | | |
+| 6 The Unreasonable Court | | | | | | | | |
+| 7 Dead Air | | | | | | | | |
+| 8 The Museum of True Lies | | | | | | | | |
+| 9 The Argument Lab | | | | | | | | |
+| 10 The White Road | | | | | | | | |

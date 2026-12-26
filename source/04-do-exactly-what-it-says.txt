@@ -1,0 +1,646 @@
+@num: 4
+@title: Do Exactly What It Says
+@tagline: Two rival game designers, one table, one rule: whatever is written on the paper is what happens. If your rules are bad, everybody will find out, loudly.
+@color: #b3441e
+@@T 0 | Before you start: the studio
+Each boy designs, writes, tests, repairs and finally sells a **real tabletop game**, one that someone who has never met him can play from the paper alone. Rule-writing is the most honest writing exercise there is: nobody needs to mark it. If the sentence is unclear, the game breaks on the table.
+
+:::key Your role
+In Sessions 1–5 you are **the Machine**. You do exactly what a text says, never what the writer meant. Don't smile. When something is missing, stop and say "The rules don't say." When something is ambiguous, choose the most annoying meaning. In Session 7 you are the publisher.
+:::
+| | Session | They produce | Language |
+|---|---|---|---|
+| 1 | The Machine | instructions that work | imperatives, position, *a / the* |
+| 2 | Four sick games | a diagnosis | pronoun reference, *if / when / unless* |
+| 3 | Tidewater | a game taught in two halves | *must, may, don't have to, mustn't* |
+| 4 | One mechanism, one world | prototype, rules v1 | *would, could*, pitching |
+| 5 | Shut up and watch | a bug list | past simple, feedback without pain |
+| 6 | Is it fair? | test results, rules v2, box text | comparison, numbers, persuasion |
+| 7 | The publisher | negotiated changes, a review | polite disagreement |
+| 8 | The fair | teaching the game to real visitors | presenting |
+
+**You need:** two dice, coins or buttons in two colours, blank cards (cut paper is fine), a big sheet of paper each, and a box for each finished game.
+
+@@T 1 | The Machine
+| Minutes | What happens |
+|---|---|
+| 15 | **Lunch order.** You are the Machine; they are the programmers |
+| 30 | **Blind drawings.** Two rounds each |
+| 30 | **The tower.** Written instructions, no talking |
+| 15 | Slip Auction |
+
+## Lunch order
+Put bread, jam (closed), a knife and a plate on the table, or pen, paper, tape and scissors for a paper hat. They must tell you how to make it. Do **only** what the words say. "Put the jam on the bread" → put the closed jar on the loaf. "Open it" → "Open what?" Ten minutes of this is worth a month of telling them to be precise.
+
+## Blind drawings
+Player A describes his first figure; B draws without showing or asking. Compare. Then the second round, with questions allowed. Swap. Afterwards ask what changed when questions were allowed, and point out that **written rules can never be asked a question**.
+
+## The tower
+Each builds a small structure from about eight objects (books, cups, pens) behind a screen, writes instructions for building it (80–100 words) and takes it apart. The partner builds from the paper, in silence. The writer may not speak, point, sigh or cough.
+:::box The a / the rule that suddenly matters
+"Put **a** cup on **the** book": any cup, but a book that we both already know. If "the book" appears before any book has been mentioned, the Machine stops: "Which book?" Collect three real examples from their instructions.
+:::
+:::words
+instruction | a sentence that tells you what to do
+upside down | with the top at the bottom
+edge / corner | where a surface ends / where two edges meet
+overlap | cover part of something
+parallel | going in the same direction, never meeting
+diagonal | going from corner to corner
+precise | exact
+facing | with the front towards something
+:::
+
+@@A 1 | The Machine
+## Blind drawings
+Describe figure 1 so that your partner can draw it. **He may not ask anything.** Then figure 2: this time he may ask whatever he likes.
+:::raw
+<svg viewBox="0 0 620 240" width="96%"><g fill="none" stroke="#222" stroke-width="2"><rect x="20" y="30" width="180" height="180"/><circle cx="65" cy="75" r="45"/><path d="M200 210L110 120L200 120"/><path d="M20 210L200 30" stroke-dasharray="6 5"/><rect x="50" y="165" width="26" height="26" fill="#222"/><path d="M380 30L480 210H280Z"/><circle cx="380" cy="150" r="60"/><rect x="350" y="120" width="60" height="60"/><path d="M520 30V210M520 60H580M520 120H560M520 180H600"/><circle cx="380" cy="30" r="7" fill="#222"/></g><g font-size="12"><text x="20" y="20">Figure 1</text><text x="280" y="20">Figure 2</text></g></svg>
+:::
+**After the drawings:** which three words or phrases would have saved you?
+:::lines 3
+## The tower
+Build something with about eight objects behind a screen. Write the instructions, then take it apart. 80–100 words. Your partner will follow them in silence, and you may not even cough.
+:::lines 12
+
+@@B 1 | The Machine
+## Blind drawings
+Describe figure 1 so that your partner can draw it. **He may not ask anything.** Then figure 2: this time he may ask whatever he likes.
+:::raw
+<svg viewBox="0 0 620 240" width="96%"><g fill="none" stroke="#222" stroke-width="2"><circle cx="110" cy="120" r="90"/><path d="M110 30V210"/><path d="M110 120H200"/><rect x="50" y="90" width="40" height="70"/><path d="M130 60L160 100H130Z" fill="#222"/><path d="M130 150H180M130 165H170M130 180H155"/><rect x="290" y="60" width="150" height="150"/><path d="M290 60L365 10L440 60"/><path d="M340 210V150H390V210"/><circle cx="380" cy="182" r="4" fill="#222"/><rect x="310" y="85" width="35" height="35"/><path d="M327 85V120M310 102H345"/><path d="M470 210Q480 120 540 130T600 40"/><circle cx="600" cy="40" r="12"/></g><g font-size="12"><text x="20" y="20">Figure 1</text><text x="290" y="20">Figure 2</text></g></svg>
+:::
+**After the drawings:** which three words or phrases would have saved you?
+:::lines 3
+## The tower
+Build something with about eight objects behind a screen. Write the instructions, then take it apart. 80–100 words. Your partner will follow them in silence, and you may not even cough.
+:::lines 12
+
+@@T 2 | Four sick games
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 55 | **The hospital.** Play each game exactly as written, then diagnose |
+| 20 | **The operation:** each repairs one game in writing |
+| 5 | Prize for the most beautiful bug |
+
+They play each game **as printed** (Table pack 2) until it breaks. The Machine watches and stops anything that isn't in the text. Then they fill in a medical card: name of the illness, symptoms, treatment.
+:::keyflow Diagnoses
+**1 Twenty-One Stones: it is already decided.** The second player can always win. Leave your opponent with 21, 17, 13, 9, 5, 1: whatever he takes (1, 2 or 3), take enough to make 4 together. Play them yourself, going second, and win five times in a row. Offer a prize to whoever finds out how. *Treatment:* change the number, let players choose the start, or change how many you can take.
+**2 Race to Twenty: it contradicts itself.** Two players on one square go back to 0… but players may never share a square… but they both *start* on 0. Under a strict reading the game can't begin. *Treatment:* "except on 0".
+**3 Dragon's Gold: nobody decides anything.** It's a coin that plays by itself. No choice means no game. *Treatment:* give players a decision (how much do you risk?).
+**4 The Spy Market: who is "he"?** "If he has a higher card, he gives it to him. Then he takes his turn." They should list the possible meanings; there are at least four, and each makes a different game. It's also not clear which card "it" is. *Treatment:* name the roles: *the Seller, the Buyer*.
+:::
+:::box Listen for
+"He" and "she" mix-ups are common for speakers of Chinese, where *tā* covers everyone. Game 4 lets you laugh about pronouns instead of correcting them. After today, "Which *he*?" is a legal question at this table for ever.
+:::
+:::words
+bug | a mistake in a program or a system
+diagnosis | saying what illness or problem something has
+treatment | what you do to make it better
+strategy | a plan for winning
+luck | good or bad things that happen by chance
+refer to | be about, point to
+loop | something that repeats without end
+fix | repair
+:::
+
+@@A 2 | Four sick games
+Play each game **exactly** as it's written. Then complete the medical cards. You are the chief doctor for games **1 and 4**: you speak first and your partner must agree or argue.
+| Patient | What's wrong? | How did you notice? | Treatment |
+|---|---|---|---|
+| 1 Twenty-One Stones | | | |
+| 2 Race to Twenty | | | |
+| 3 Dragon's Gold | | | |
+| 4 The Spy Market | | | |
+
+- *The rules say …, but they don't say what happens if … / It isn't clear whether … / "It" could refer to … or … / As soon as …, there's no reason to …*
+
+## The operation
+Rewrite the rules of **game 4** so that nobody on earth could misunderstand them. Don't use the words *he, him* or *it* at all.
+:::lines 14
+
+@@B 2 | Four sick games
+Play each game **exactly** as it's written. Then complete the medical cards. You are the chief doctor for games **2 and 3**: you speak first and your partner must agree or argue.
+| Patient | What's wrong? | How did you notice? | Treatment |
+|---|---|---|---|
+| 1 Twenty-One Stones | | | |
+| 2 Race to Twenty | | | |
+| 3 Dragon's Gold | | | |
+| 4 The Spy Market | | | |
+
+- *The rules say …, but they don't say what happens if … / It isn't clear whether … / "It" could refer to … or … / As soon as …, there's no reason to …*
+
+## The operation
+Rewrite the rules of **game 3** so that the players have a real decision in every turn. Keep the dragon, the gold and the coin.
+:::lines 14
+
+@@S 2 | Four sick games
+:::doc 1 · TWENTY-ONE STONES
+Put 21 stones on the table. Players take turns. On your turn, take one, two or three stones. The player who takes the last stone **loses**.
+:::
+:::doc 2 · RACE TO TWENTY
+Both players start on 0. Take turns to roll a die and move forward. The first player to land on 20 exactly is the winner; if your number is too high, don't move. If two players are on the same square, both go back to 0. If you roll a 6, roll again. Two players may never stand on the same square.
+:::
+:::doc 3 · DRAGON'S GOLD
+Each player starts with 10 gold coins. Take turns. On your turn, throw a coin. If it's heads, take 2 gold from the other player. If it's tails, give 2 gold to the other player. When a player has no gold, the dragon eats him.
+:::
+:::doc 4 · THE SPY MARKET
+Each player has five cards from 1 to 5, face down. The first player chooses a card and shows it to the other player. If he has a higher card, he gives it to him. Then he takes his turn. When a player has no cards, the player who has the most cards wins, unless he has shown it.
+:::
+
+@@T 3 | Tidewater
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 20 | **Half a rulebook each.** They build the complete rules by talking |
+| 35 | **Play.** Two games |
+| 15 | **Must, may, don't have to, mustn't:** the four-column chart |
+| 10 | Slip Auction |
+
+## Half a rulebook each
+Nobody has all the rules of *Tidewater*. Each explains his half; no showing. Before the first move, each must repeat the **other** boy's rules back to him. Don't correct their play during the game. If they break a rule, wait. When someone notices, they check the paper and rewind.
+:::key The complete rules
+Four boats each, starting on the four middle squares of your own harbour row (row 1 or row 6). **Turn:** you must move one boat one square: straight forward, diagonally forward or sideways, never backwards. A square holds only one boat. A boat directly in front of an enemy boat blocks it. **Ramming:** you may move diagonally forward onto an enemy boat; it goes back to any free square of its own harbour. You mustn't ram a boat in either harbour row, and you don't have to ram when you can. **Tide:** after both captains have moved, roll the die. 1–2: every boat in rows 3 and 4 moves one square left. 3–4: one square right. 5–6: calm. A boat pushed off the board returns to its own harbour. **Then the other captain moves first.** Boats that reach the enemy harbour stay there and are safe. **First to have three boats in the enemy harbour wins.** A game takes about 15 minutes. "Left" and "right" are printed on the board.
+:::
+The rule about who moves first after the tide looks unimportant. **Remember it.** In Session 6 you'll show them what happens without it.
+
+## Four columns
+Sort all the rules of Tidewater:
+| You must | You may / can | You don't have to | You mustn't |
+|---|---|---|---|
+| move one boat every turn | move sideways | ram an enemy | move backwards |
+
+*Mustn't* and *don't have to* are opposites in effect, but both look negative in Chinese (*bù néng / bú yòng* helps). Test with school rules: "You ____ wear a hat in class" (*mustn't*? *don't have to*?). They'll disagree, and that's the point.
+:::words
+harbour | a safe place for boats
+tide | the sea rising and falling, moving things with it
+ram | hit something hard with the front of your boat
+sideways | to the left or right, not forward
+block | stop someone from passing
+allowed | permitted
+optional | that you can choose to do or not
+calm | without wind or waves
+:::
+
+@@A 3 | Tidewater
+You have **half** of the rules. Explain them. Ask for the others. Before you start, repeat *his* rules back to him in your own words.
+:::doc TIDEWATER · your half
+**Boats.** Each captain has four boats. They start on the four middle squares of the captain's own harbour row.
+**Moving.** On your turn you must move one boat one square: straight forward, diagonally forward or sideways. You mustn't move backwards. There may never be two boats on one square.
+**The tide.** When both captains have moved once, roll the die. On 1 or 2, every boat in the two deep rows (3 and 4) moves one square to the left. On 3 or 4, they move one square to the right. On 5 or 6, nothing happens.
+**Winning.** The first captain who has three boats in the *enemy's* harbour row wins.
+:::
+Questions you need to ask (write three):
+:::lines 4
+## After the game
+| You must… | You may… | You don't have to… | You mustn't… |
+|---|---|---|---|
+| | | | |
+| | | | |
+## Captain's log
+Describe the most important moment of the game in 80 words. What did you do, what had he planned, and what should you have done?
+:::lines 9
+
+@@B 3 | Tidewater
+You have **half** of the rules. Explain them. Ask for the others. Before you start, repeat *his* rules back to him in your own words.
+:::doc TIDEWATER · your half
+**Ramming.** You may move diagonally forward onto an enemy boat. That boat goes back to any free square in its own harbour. You don't have to ram, even if you can. You mustn't ram a boat that is in a harbour row.
+**Blocking.** If an enemy boat is directly in front of yours, you can't move straight forward.
+**Over the edge.** If the tide pushes a boat off the board, it goes back to any free square in its own harbour.
+**Who goes first?** Roll the die to begin. After every tide, the captain who moved second now moves first.
+**Arriving.** A boat that reaches the enemy's harbour stays there. It's safe and doesn't move again.
+:::
+Questions you need to ask (write three):
+:::lines 4
+## After the game
+| You must… | You may… | You don't have to… | You mustn't… |
+|---|---|---|---|
+| | | | |
+| | | | |
+## Captain's log
+Describe the most important moment of the game in 80 words. What did you do, what had he planned, and what should you have done?
+:::lines 9
+
+@@S 3 | Tidewater
+Four coins or buttons each, in two colours, and one die.
+:::raw
+<svg viewBox="0 0 640 700" width="100%"><g id="b" fill="none" stroke="#222" stroke-width="1.6"><rect x="70" y="50" width="480" height="80" fill="#e9e9e4"/><rect x="70" y="450" width="480" height="80" fill="#e9e9e4"/><rect x="70" y="210" width="480" height="160" fill="#dbe6ee"/><path d="M70 50H550M70 130H550M70 210H550M70 290H550M70 370H550M70 450H550M70 530H550M70 50V530M150 50V530M230 50V530M310 50V530M390 50V530M470 50V530M550 50V530"/></g><g fill="none" stroke="#555" stroke-width="1.2"><path d="M80 252q10 -9 20 0t20 0t20 0M480 332q10 -9 20 0t20 0t20 0"/><circle cx="190" cy="90" r="22"/><circle cx="270" cy="90" r="22"/><circle cx="350" cy="90" r="22"/><circle cx="430" cy="90" r="22"/><circle cx="190" cy="490" r="22"/><circle cx="270" cy="490" r="22"/><circle cx="350" cy="490" r="22"/><circle cx="430" cy="490" r="22"/></g><g font-size="13" font-weight="650" text-anchor="middle"><text x="310" y="36">HARBOUR OF THE NORTH CAPTAIN · row 6</text><text x="310" y="555">HARBOUR OF THE SOUTH CAPTAIN · row 1</text><text x="595" y="256">deep</text><text x="595" y="336">deep</text><text x="38" y="256">4</text><text x="38" y="336">3</text><text x="38" y="176">5</text><text x="38" y="416">2</text><text x="150" y="600">◄ LEFT  (die 1, 2)</text><text x="470" y="600">RIGHT  (die 3, 4) ►</text><text x="310" y="630">calm (die 5, 6)</text></g></svg>
+:::
+
+@@T 4 | One mechanism, one world
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 15 | **Marriage bureau.** Mechanisms meet worlds |
+| 15 | **Two-minute pitch.** Partner and Machine ask |
+| 40 | **Build and write.** Prototype and rules v1 |
+| 10 | Two test moves only |
+
+## Marriage bureau
+Table pack 4: cut out ten **mechanisms** (how a game works) and ten **worlds** (what it's about). Each draws three of each and must marry one mechanism to one world and explain the marriage. *Because in a submarine you **can't** hear the others, players **mustn't** speak…* If the marriage has no reason, no wedding.
+
+## Two-minute pitch
+Structure on the board: *You are… You want… But… On your turn you…* The listeners must ask "What if…?" three times. Force the conditional: *What **would** happen if both players **chose** the same card?*
+
+## Build and write
+Ugly is good: pencil, paper, coins. One page of rules, maximum 250 words, in this order: Who can play · What you need · How to start · What you do on your turn · Special cases · How the game ends and who wins. The biggest danger is a game which is too big. Ask three times: "What could you remove?"
+
+:::words
+mechanism | the system that makes something work
+prototype | the first rough model of something
+pitch | a short speech to sell an idea
+theme | the subject or world of a game
+component | one of the parts of something
+rough | not finished, not exact
+remove | take away
+on your turn | when it is your time to play
+:::
+
+@@A 4 | One mechanism, one world
+## My marriage
+Mechanism: ________________________    World: ________________________
+**Why they belong together:**
+:::lines 3
+## Pitch (key words only)
+You are… / You want… / But… / On your turn you…
+:::space 32mm
+## The questions they asked ("What would happen if…?")
+:::lines 5
+## Rules, version 1
+At most 250 words. *Who can play · What you need · How to start · On your turn · Special cases · The end*
+:::lines 24
+
+@@B 4 | One mechanism, one world
+## My marriage
+Mechanism: ________________________    World: ________________________
+**Why they belong together:**
+:::lines 3
+## Pitch (key words only)
+You are… / You want… / But… / On your turn you…
+:::space 32mm
+## The questions they asked ("What would happen if…?")
+:::lines 5
+## Rules, version 1
+At most 250 words. *Who can play · What you need · How to start · On your turn · Special cases · The end*
+:::lines 24
+
+@@S 4 | The marriage bureau
+**Mechanisms:** how the game works
+:::cards 2 62pt
+### Secret orders
+Everybody chooses in secret. All choices are shown at the same moment.
+---
+### Push your luck
+You can stop now and be safe, or go on and risk everything.
+---
+### The shared enemy
+Players must work together, or everyone loses.
+---
+### Shrinking world
+The place where you can move gets smaller every turn.
+---
+### Half the information
+Each player can see something the other one can't.
+---
+### The honest price
+Players offer money or points for things. The highest offer pays.
+---
+### Memory theft
+You must remember where things were, but others may move them.
+---
+### Talk or lose
+You win by making the other person say or do something.
+---
+### Building
+What you place on the table stays there and changes what others can do.
+---
+### The timer
+Something bad happens after a certain number of turns. Nobody knows the exact number.
+:::
+**Worlds:** what the game is about
+:::cards 2 50pt
+### A submarine with a small hole
+---
+### Two chefs in one tiny kitchen
+---
+### Cleaners in a museum at night
+---
+### A school for young volcanoes
+---
+### Rubbish robots on the moon
+---
+### Rival umbrella sellers
+---
+### Ants who have found a picnic
+---
+### The last bus out of town
+---
+### Doctors for sick machines
+---
+### A library where the books escape
+:::
+
+@@T 5 | Shut up and watch
+| Minutes | What happens |
+|---|---|
+| 5 | Word Debt (short) |
+| 30 | **Blind test of game A.** Player B and you play it from the paper. The designer is silent |
+| 30 | **Blind test of game B** |
+| 20 | **Bug report and surgery** |
+| 5 | One sentence each: "I didn't expect that…" |
+
+## Blind test
+The designer sits with tape over his mouth (a real strip of paper tape makes it a party). He may only write. He records **what players did**, not what he thinks: *They read rule 3 twice. They forgot the die. He asked who starts.* This is past simple with a purpose.
+You play as the Machine: literally, slowly, and with an eye for holes. If a rule is missing, invent the worst possible one.
+
+## Feedback without pain
+Before the bug report: how do you tell a friend that his game is boring? They rebuild these: *"It's boring." → "I was waiting for something to happen between turn 4 and turn 7." · "It's too hard." → "I couldn't work out what I was supposed to do when…" · "It's unfair." → "The person who started had already won before I'd had a turn."* The rule: **describe what happened to you, not what is wrong with the game.**
+
+## Surgery
+Each picks the three worst bugs and rewrites those rules only. No new features. Designers hate this. Insist.
+
+:::words
+silent | without speaking
+record | write down what happens
+expect | think that something will happen
+feature | a special part of a product
+supposed to | what you should do according to the plan
+confusing | difficult to understand
+boring / bored | it makes you tired / how you feel
+get stuck | be unable to continue
+:::
+
+@@A 5 | Shut up and watch
+## While they play MY game
+I'm not allowed to speak, point, sigh or laugh. I write what they **do**.
+| Time | What they did or said | The rule that caused it |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+## While I play HIS game
+What happened to me, not what is wrong with it.
+- *I didn't know what to do when… / I had expected … to …, but … / I was enjoying … until …*
+:::lines 6
+## Surgery
+My three worst bugs, and the new rule for each one:
+:::lines 11
+
+@@B 5 | Shut up and watch
+## While they play MY game
+I'm not allowed to speak, point, sigh or laugh. I write what they **do**.
+| Time | What they did or said | The rule that caused it |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+## While I play HIS game
+What happened to me, not what is wrong with it.
+- *I didn't know what to do when… / I had expected … to …, but … / I was enjoying … until …*
+:::lines 6
+## Surgery
+My three worst bugs, and the new rule for each one:
+:::lines 11
+
+@@T 6 | Is it fair?
+| Minutes | What happens |
+|---|---|
+| 10 | **A strange result.** The Tidewater mystery |
+| 30 | **Ten fast games.** Test and count |
+| 20 | **Report the numbers** in words |
+| 25 | **The back of the box** |
+| 5 | Slip Auction, three slips |
+
+## A strange result
+Read aloud:
+:::say
+When Tidewater was invented, the same captain moved first in every round. A computer played it four thousand times against itself. The captain who moved first won seventy per cent of the games. Then the designer changed one single rule, and now it is fifty–fifty. Which rule?
+:::
+:::key
+"After every tide, the captain who moved second now moves first." (These are real results from the simulation used to balance this game: 70/30 before, 50/50 after.) Ask *why* going first is worth so much. Ask whether 70/30 is always bad. (A parent playing with a small child?)
+:::
+## Ten fast games
+They play their own two games, five rounds each (stop a slow game after five minutes and decide who was ahead). Count: who won, who started, how many turns, how many times someone laughed.
+
+## Report the numbers
+Six sentences without using any number twice: *nearly half, twice as many, the majority, far more often than, hardly ever, on average, one in three*. Note: ten games is a tiny test. *It **seems** that the first player has an advantage, but…*
+
+## The back of the box
+Two different kinds of writing about the same thing. The rules say *Roll the die*. The box says *Will the submarine hold for one more turn?* 60–80 words, then underline every word that has no information in it. Is it still honest?
+:::words
+advantage | something that helps you to win
+on average | usually, if you add and divide
+majority | more than half
+twice as many | two times the number
+hardly ever | almost never
+result | what you find out at the end
+persuade | make somebody want to do something
+honest | telling the truth
+:::
+
+@@A 6 | Is it fair?
+## Ten fast games
+| Game | Who started? | Who won? | Turns | Laughs |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+## The numbers in words
+Six sentences about **my** game. Use *on average, twice as … as, hardly ever, the majority, nearly half, it seems that*.
+:::lines 8
+## The back of the box
+60–80 words that make a stranger pick up the box. Then underline every word that gives no information.
+:::lines 9
+## One rule I'm going to change because of the numbers
+:::lines 3
+
+@@B 6 | Is it fair?
+## Ten fast games
+| Game | Who started? | Who won? | Turns | Laughs |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+## The numbers in words
+Six sentences about **my** game. Use *on average, twice as … as, hardly ever, the majority, nearly half, it seems that*.
+:::lines 8
+## The back of the box
+60–80 words that make a stranger pick up the box. Then underline every word that gives no information.
+:::lines 9
+## One rule I'm going to change because of the numbers
+:::lines 3
+
+@@T 7 | The publisher
+| Minutes | What happens |
+|---|---|
+| 10 | Word Debt |
+| 30 | **Two meetings** with a publisher (you), 15 minutes each |
+| 30 | **Rules, final version** |
+| 20 | **A review of the other game** |
+
+## The publisher: cheerful, busy, has not read anything
+You love the game and want to change it. Make **three demands**, one reasonable, one annoying and one terrible. For example: "Can we make it shorter?" · "Can we change the ants to princesses? Princesses sell." · "I'd like every player to win. Losing makes people sad." The designer must accept one, change one into a compromise and refuse one, **without ever saying "no" or "but" as a first word.**
+Useful on the wall: *I see what you mean. The problem is that… · What if we kept…, and changed… instead? · I'd be happy to…, as long as… · That's the one thing I can't change, because…*
+Whoever is not in the meeting is the designer's assistant and takes notes. Afterwards he sends a three-line email: *what was agreed*. If the designer disagrees with the email, they have to settle it.
+
+## Rules, final version
+Clean copy, including a FAQ with four questions. The FAQ is for cases that almost never happen: *What if both players run out of cards at the same time?*
+
+## Review
+120 words for a games magazine: what kind of game it is, who will love it, who won't, one criticism, a mark out of ten **with a reason**.
+:::words
+publisher | a company that makes and sells books or games
+demand | something you say must happen
+reasonable | fair and sensible
+compromise | when each side gives up something
+refuse | say that you won't do something
+edit | change a text to make it better
+criticism | saying what isn't good
+recommend | say that something is good for someone
+:::
+
+@@A 7 | The publisher
+## Before the meeting
+What I'd love to keep: ________________________
+What I could change: ________________________
+What I'll never change, and why: ________________________
+
+- *I see what you mean. The problem is that… / What if we kept … and changed … instead? / I'd be happy to …, as long as … / That's the one thing I can't change, because…*
+
+You may not begin a sentence with **no** or **but**.
+## Notes and email for my partner's meeting
+Three lines: what was agreed?
+:::lines 5
+## Four strange questions about my game (FAQ)
+Cases that almost never happen, and the answers.
+:::lines 9
+## Review of his game
+120 words. What is it, who will love it, who won't, one criticism, a mark out of ten with a reason.
+:::lines 12
+
+@@B 7 | The publisher
+## Before the meeting
+What I'd love to keep: ________________________
+What I could change: ________________________
+What I'll never change, and why: ________________________
+
+- *I see what you mean. The problem is that… / What if we kept … and changed … instead? / I'd be happy to …, as long as … / That's the one thing I can't change, because…*
+
+You may not begin a sentence with **no** or **but**.
+## Notes and email for my partner's meeting
+Three lines: what was agreed?
+:::lines 5
+## Four strange questions about my game (FAQ)
+Cases that almost never happen, and the answers.
+:::lines 9
+## Review of his game
+120 words. What is it, who will love it, who won't, one criticism, a mark out of ten with a reason.
+:::lines 12
+
+@@T 8 | The fair
+| Minutes | What happens |
+|---|---|
+| 15 | Set up two stands. Rehearse a 30-second welcome |
+| 50 | **Visitors.** Real ones |
+| 15 | **What the visitors taught me** |
+| 10 | Thank-you notes |
+
+## Visitors
+Invite anyone who can manage simple English: parents, cousins, another pupil, a friend on a video call. If nobody can come, you are three visitors in a row: a **grandmother** who doesn't understand games but wants to be kind, a **ten-year-old** who breaks every rule, and a **champion** who thinks this is too easy. Changing the explanation for each of them is the real exercise. If a visitor speaks only Chinese, the other boy is the interpreter and says everything in both languages, which is a wonderful exercise too.
+Each visitor fills in a card: *The best moment was… / I got confused when… / I'd play it again if…*
+
+## What the visitors taught me
+Two minutes each, spoken: one thing they did that you'd never imagined, one rule you'd now change, one thing you'd tell a beginner designer. Record it, and keep it with the game in its box.
+:::words
+stand | a table or place where you show something at a fair
+visitor | a person who comes to see something
+rehearse | practise before a performance
+interpreter | a person who changes speech into another language
+beginner | someone who is just starting to learn
+explain | make something easy to understand
+enthusiastic | showing that you like something very much
+imagine | make a picture in your mind
+:::
+
+@@A 8 | The fair
+## My 30-second welcome (key words only)
+:::space 30mm
+## The same rule, three ways
+Choose your hardest rule. Explain it to…
+| A grandmother who has never played a game | A noisy ten-year-old | A champion who thinks it's too easy |
+|---|---|---|
+| | | |
+## What visitors did that I'd never imagined
+:::lines 5
+## A thank-you note to one visitor
+Mention something that only he or she did.
+:::lines 6
+## Advice for a beginner designer
+Three sentences. No sentence may begin with *You should*.
+:::lines 5
+
+@@B 8 | The fair
+## My 30-second welcome (key words only)
+:::space 30mm
+## The same rule, three ways
+Choose your hardest rule. Explain it to…
+| A grandmother who has never played a game | A noisy ten-year-old | A champion who thinks it's too easy |
+|---|---|---|
+| | | |
+## What visitors did that I'd never imagined
+:::lines 5
+## A thank-you note to one visitor
+Mention something that only he or she did.
+:::lines 6
+## Advice for a beginner designer
+Three sentences. No sentence may begin with *You should*.
+:::lines 5
+
+@@S 8 | Visitor cards
+:::cards 2 170pt
+### Game: ____________________
+The best moment was…
+
+I got confused when…
+
+I'd play it again if…
+
+Fun: ____ / 10   Clear rules: ____ / 10
+---
+### Game: ____________________
+The best moment was…
+
+I got confused when…
+
+I'd play it again if…
+
+Fun: ____ / 10   Clear rules: ____ / 10
+---
+### Game: ____________________
+The best moment was…
+
+I got confused when…
+
+I'd play it again if…
+
+Fun: ____ / 10   Clear rules: ____ / 10
+---
+### Game: ____________________
+The best moment was…
+
+I got confused when…
+
+I'd play it again if…
+
+Fun: ____ / 10   Clear rules: ____ / 10
+:::
